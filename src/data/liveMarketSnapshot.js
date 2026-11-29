@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-11-28T19:12:47.322Z",
+  "generatedAt": "2026-11-29T01:43:11.567Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -99,11 +99,11 @@ export const liveMarketSnapshot = {
     "iskra": {
       "companyId": "iskra",
       "companyName": "ISKRA",
-      "sourceCount30d": 2,
-      "sourceCount7d": 1,
+      "sourceCount30d": 10,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 0,
+      "launchMentions": 1,
       "tractionMentions": 0,
       "latestPublishedAt": "Sat, 28 Nov 2026 10:00:16 GMT",
       "latestTitle": "АвтоВАЗ заменит 2400 дефектных 6-МКПП WLY для Lada Vesta, Iskra и Azimut: что известно - CenyAvto.com",
@@ -117,10 +117,28 @@ export const liveMarketSnapshot = {
           "sourceName": "CenyAvto.com"
         },
         {
-          "title": "АвтоВАЗ бесплатно доработает несколько тысяч автомобилей LADA Iskra: в чем причина - Автоновости дня",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KazZtckY0aHhqNVFrLW85Mmk0cldUbEUxb0xkT1psWGRlUkRENXN6SmcxQ3E2UFJCN1pvc2NPVlVvcW53a3AtbEt4SUZSeG4xU2g4WnBkNGx6dno1aURtSGgtOWoxRDJ0ZHlqQjRnY9IBdEFVX3lxTE92ZG5UaEhLMUtFT1dkUWo0NVlyenh0bFVTVDBrbjJwRW1vT1ZteEQ2VExYY29GQ2tpZlBycm1LZndKMEJMaWpmeVpicVFnVjZvQmhCdkF2RzhlNk9uNDdQV0tmcXd4UEdwMXFRdFVWQXNTR0hh?oc=5",
-          "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "sourceName": "Автоновости дня"
+          "title": "Крупнейший зимний турнир по футболу Iskra Cup проходит в Хабаровске (ФОТО) - Новости Хабаровска",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ycFY2M2YtQjFUNzdwRS0zTzllSG1BbFZTRndCS05MSEZYa2V1SjN2NFoxUl9xWThYWE1za1N0SnZGVXpxbjhzZ0E2Q1pFUHNZeGlRdFBvdE50OGdqSEE?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 09:15:00 GMT",
+          "sourceName": "Новости Хабаровска"
+        },
+        {
+          "title": "АВТОВАЗ запустил 1,5-километровую систему доставки колес для Granta и Iskra - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNG81a01SSFY2MzJxOS0yU05nb2dfbmRaaWxnNDItRFVtdVctWmVuQldWMFgtc2tOMkFLRzZRNV9sdlpWaF9NRzVrU0VTenplY1hVa3poRWZUUFp1UElYSl81SzBvdWU2cW1rWUE4YkxJMzZma0kyd05Wck1qaXJRWEJfaS1xb0F5UGQwbU5jR1A4enpNUlg3SE5vbHNYXzBiazNFWE9SVWVqRWhRWjNXWTFyaHhPMVhaY25ySmJKeGd2aktqQ0tyRnZTamMzTzByM1laWg?oc=5",
+          "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
+          "sourceName": "Лада.Онлайн"
+        },
+        {
+          "title": "Lada Iskra против Granta: разница 150 тысяч, одинаковый двигатель и платформа — что не так с новой моделью зимой - 110km.ru",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWTUyQVZHUlJpcm5pZy1FTW5iT0RiYVdveHlTSS1BN0syNGVrZWg0VlM1U3RHalBlY2gxRTBoaDZCNzBBVlBNdU4xa1cybGstOFMtelh6dE5FV2Y4MHFNZXdiRVNvcWUySHFyaldsM2RpdzNEMTdLamk0UWczRk9rMy1TMC1DZlJ2YXdlXzBURUl2bTluaHF1elc4OWswZw?oc=5",
+          "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+          "sourceName": "110km.ru"
+        },
+        {
+          "title": "Полицейский на Lada Iskra сбил насмерть пешехода под Выборгом и скрылся - Телеканал ЛенТВ24",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejdZT0xqc0oyZFQyN0VSYjhDQzdmQVFOWkY5MzZXdDRLT3VaQTFEME9YVmQ3Wm80eVZ5Nmw3ajExR2ZzN3kzWVA0SGVRV1hubTllODRMQlphZW5TQ1pFVmhMWm1ZaFZ4NlBpN2NKNS1tcmVvUU1xaW9KYVdWRlJ6YWFiUU1ET2VfRThuN05VSG8yM0F3LWQyaXV3?oc=5",
+          "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
+          "sourceName": "Телеканал ЛенТВ24"
         }
       ]
     },
@@ -398,7 +416,7 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -414,12 +432,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONl9PX0ZZY0xwdzNZZ0NFbjJCU3l5MEN2blV3b0pnN254QWJwVW50X1lnR3d5U1l0TVhkRUtKYWpzWTlGWWtPdXNxc3NDM2hYNklkR3JneWdTT3I3NG1qRUp5MlZfa2tBWEZJMHdMZGkxTjVETXJ1bDdOQkJWb2tzUW5vX1ZJdzRZWmJtRExSRzNrUQ?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 14:23:09 GMT",
           "sourceName": "Webiomed"
-        },
-        {
-          "title": "ИИ-сервис федерального масштаба на РЕД ОС: платформа Webiomed связала тысячи медорганизаций в единую сеть - ICT-Online.ru",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVzVjc3NnQXhNOTMwQU1UZlNiR3RWYmV5eTRsaFBzeGxhbkdYdXBnUXJTYXR0bEpoRC1yUWtGWHZEQkE3djV5dnMyU2NOTjNSbVR1TW16MEpJR0pRaWtSekpFck5GVDVraGM1WUVYcC16aC1aUS1rN1lTVnROa2s4SVFiTG5DeXBRa3dJNlFvZmVlNkowSGF3TTJwdDJpd1dJYzR1WGZtcWx6ZkJvZ24tNTJhdHgwN3Rka2F0N05BMHBRejZKMjUxakRNd1JIdlZ2SkVVNVhnb1Ryd2VV?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 12:22:28 GMT",
-          "sourceName": "ICT-Online.ru"
         },
         {
           "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
@@ -588,23 +600,17 @@ export const liveMarketSnapshot = {
     "flyvi": {
       "companyId": "flyvi",
       "companyName": "Flyvi",
-      "sourceCount30d": 4,
-      "sourceCount7d": 2,
+      "sourceCount30d": 3,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 26 Nov 2026 15:08:41 GMT",
-      "latestTitle": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-      "latestUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-      "latestSourceName": "Новостное издание Vostok.Today",
+      "latestPublishedAt": "Wed, 25 Nov 2026 16:46:58 GMT",
+      "latestTitle": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
+      "latestSourceName": "Хабр",
       "sources": [
-        {
-          "title": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 15:08:41 GMT",
-          "sourceName": "Новостное издание Vostok.Today"
-        },
         {
           "title": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
@@ -1149,7 +1155,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 2,
       "launchMentions": 0,
       "tractionMentions": 2,
-      "latestPublishedAt": "Fri, 20 Nov 2026 08:05:35 GMT",
+      "latestPublishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
       "latestTitle": "Как маркетинговому агентству находить клиентов: 7 рабочих каналов - Т—Ж",
       "latestUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ra01yS0JkQmhoc1Nma2FUNUplVnVmcnN0Z2xTRkI0SnYzOU9GMFJLR25zcmxwNG1jWFcwOF9Feml5U2lQWW1EN21aZk04LXV3LVB4OGFRTXowN0JpNFM3YnZrbmlwcVJ5Z05mYThQbw?oc=5",
       "latestSourceName": "Т—Ж",
@@ -1157,7 +1163,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Как маркетинговому агентству находить клиентов: 7 рабочих каналов - Т—Ж",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ra01yS0JkQmhoc1Nma2FUNUplVnVmcnN0Z2xTRkI0SnYzOU9GMFJLR25zcmxwNG1jWFcwOF9Feml5U2lQWW1EN21aZk04LXV3LVB4OGFRTXowN0JpNFM3YnZrbmlwcVJ5Z05mYThQbw?oc=5",
-          "publishedAt": "Fri, 20 Nov 2026 08:05:35 GMT",
+          "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
           "sourceName": "Т—Ж"
         },
         {
@@ -1297,12 +1303,12 @@ export const liveMarketSnapshot = {
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
-      "latestTitle": "После хайпа ИИ-агенты оставят рутину коду / Хабр - Хабр",
+      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
       "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
       "latestSourceName": "Хабр",
       "sources": [
         {
-          "title": "После хайпа ИИ-агенты оставят рутину коду / Хабр - Хабр",
+          "title": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
           "publishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
           "sourceName": "Хабр"
@@ -1377,16 +1383,16 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 28 Nov 2026 11:18:06 GMT",
-      "latestTitle": "Пивоваров: Матч с ФК «10» заметно превзошел ожидания «Динамо» по охвату - Рейтинг Букмекеров",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlnSGxLTUxfek5hTHRfNzhuZFdsaXd6SkRXYVZYVVg0RzZOR2xYRmh5TGJjQTBuWWhZU3JYcjc0cjdtNk5rV1BSS29xWWVFc0hpdzcxODc3OTRZWlpLTy1heDFxT2lzTHZzbmFWZ1VTek1MLS1hSmxKZU55cGZsNXlJejNLTDFmQlFRTGgzclYyaEZ5R1FPX3l0dkJOMnBTdGlxLUJfLVk?oc=5",
-      "latestSourceName": "Рейтинг Букмекеров",
+      "latestPublishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
+      "latestTitle": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
+      "latestSourceName": "president.uz",
       "sources": [
         {
-          "title": "Пивоваров: Матч с ФК «10» заметно превзошел ожидания «Динамо» по охвату - Рейтинг Букмекеров",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRVlnSGxLTUxfek5hTHRfNzhuZFdsaXd6SkRXYVZYVVg0RzZOR2xYRmh5TGJjQTBuWWhZU3JYcjc0cjdtNk5rV1BSS29xWWVFc0hpdzcxODc3OTRZWlpLTy1heDFxT2lzTHZzbmFWZ1VTek1MLS1hSmxKZU55cGZsNXlJejNLTDFmQlFRTGgzclYyaEZ5R1FPX3l0dkJOMnBTdGlxLUJfLVk?oc=5",
-          "publishedAt": "Sat, 28 Nov 2026 11:18:06 GMT",
-          "sourceName": "Рейтинг Букмекеров"
+          "title": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
+          "sourceName": "president.uz"
         },
         {
           "title": "Гайд по площадкам для SMM в 2026 году: где быть бренду и зачем? - Sostav.ru",
