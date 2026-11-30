@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-11-30T02:17:14.188Z",
+  "generatedAt": "2026-11-30T12:30:01.765Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -247,51 +247,38 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount30d": 0,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 26 Nov 2026 02:49:00 GMT",
-      "latestTitle": "Городские камеры начнут автоматически штрафовать за незаконные свалки - RTVI",
-      "latestUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZHdIcTB1Tk5nR1FnQTMwWE5JQ1BfNlJiUzZNR3l3a3pIMEZ2NTN5Tm55Z3NBYmdINGdkUC1GaXhLNm1YZ3ZrQjNzSVI5Q2JabERRLUE2SmRtT0d1X2JLbG1FU05VbkVYWEZGLW1za04tbmsxY0F0YmxHazBMQTRoQ1Rpd1ZIS1FxZzBGMUhYZUhPS2pTMEZMdUxNY1pwVnM?oc=5",
-      "latestSourceName": "RTVI",
-      "sources": [
-        {
-          "title": "Городские камеры начнут автоматически штрафовать за незаконные свалки - RTVI",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZHdIcTB1Tk5nR1FnQTMwWE5JQ1BfNlJiUzZNR3l3a3pIMEZ2NTN5Tm55Z3NBYmdINGdkUC1GaXhLNm1YZ3ZrQjNzSVI5Q2JabERRLUE2SmRtT0d1X2JLbG1FU05VbkVYWEZGLW1za04tbmsxY0F0YmxHazBMQTRoQ1Rpd1ZIS1FxZzBGMUhYZUhPS2pTMEZMdUxNY1pwVnM?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 02:49:00 GMT",
-          "sourceName": "RTVI"
-        },
-        {
-          "title": "В Обнинске внедрена инновационная система видеоаналитики на основе ИИ - RTVI",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcDgwenMtSnBub1BPSms3TWhUVVhUT1dUQmpOU2o0cDdmS2VrZHJ3N00waHlCZUxWZGtWUWxyZURGYlpDOTBBMkU5TjVZUmpRRC0ydGFJVDR2b09UTm1VRnNydWM2MzdXN3NCRWJLV0thYVBpS0xOS0hISXQ1RnVXU1lVVzBjNVY1dnl6aGZhZmc3NkJoVlY3SFBTM2Z1dGs?oc=5",
-          "publishedAt": "Mon, 23 Nov 2026 18:12:09 GMT",
-          "sourceName": "RTVI"
-        },
-        {
-          "title": "ИИ NtechLab поможет не пускать дебоширов в рестораны и торговые центры - RTVI",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRZSXJmRkRxRlI1amZqOHZjaHdYSDA0c2xKV3phZWVKMkFrV1FqeW1KTl9wSDJOenRVenZ0elZ0elJSakJBbXhQZmdVa0JvSXo4Ukt6QW9jOHdXVEJReGR4cmVXc3FqWmNZTXBvYzdCSlZ6cFQwSTJBcjlNNkZMM2tTaFJiSFprSk9FdzVjYmh4QzBtaTRXaFZmeHVSVVYwaFE?oc=5",
-          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "sourceName": "RTVI"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 2,
+      "sourceCount30d": 3,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 23 Nov 2026 04:00:00 GMT",
-      "latestTitle": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
-      "latestUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
-      "latestSourceName": "Форпост Северо-Запад",
+      "latestPublishedAt": "Mon, 30 Nov 2026 11:31:42 GMT",
+      "latestTitle": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
+      "latestSourceName": "prospect.com.ru",
       "sources": [
+        {
+          "title": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
+          "publishedAt": "Mon, 30 Nov 2026 11:31:42 GMT",
+          "sourceName": "prospect.com.ru"
+        },
         {
           "title": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
@@ -619,23 +606,17 @@ export const liveMarketSnapshot = {
     "flyvi": {
       "companyId": "flyvi",
       "companyName": "Flyvi",
-      "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount30d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 26 Nov 2026 15:08:41 GMT",
-      "latestTitle": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-      "latestUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-      "latestSourceName": "Новостное издание Vostok.Today",
+      "latestPublishedAt": "Wed, 25 Nov 2026 16:46:58 GMT",
+      "latestTitle": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
+      "latestSourceName": "Хабр",
       "sources": [
-        {
-          "title": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 15:08:41 GMT",
-          "sourceName": "Новостное издание Vostok.Today"
-        },
         {
           "title": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
@@ -1230,24 +1211,17 @@ export const liveMarketSnapshot = {
     "wunjo": {
       "companyId": "wunjo",
       "companyName": "Wunjo",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
-      "dealMentions": 1,
+      "dealMentions": 0,
       "launchMentions": 0,
-      "tractionMentions": 1,
-      "latestPublishedAt": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "latestTitle": "Книга мертвых стартапов. Выпуск 2026: До последнего клиента - Хабр",
-      "latestUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sWEFoNzJhZGt3WnJVS3ZLekE5WERJT1RnV25kay05eU5qTEhGakhfVjVZNFRrX19JNlhBRkpYMV96VjNwSk84b0tjZm9BNjQwNk1EWm5fUGxWR09VVm9CZ0tyYU9Zc2dzUl9Wc9IBWEFVX3lxTFBLUVUxaU1fQnZ2NDJuYlBKVDVxVzdKTFdJOEdBYXdHQkdfanA2bnVtMkpZYk5hNHhuNXBRZms3NDlrdEViYlY2QTNsckZoak1GZ2luYndyTEM?oc=5",
-      "latestSourceName": "Хабр",
-      "sources": [
-        {
-          "title": "Книга мертвых стартапов. Выпуск 2026: До последнего клиента - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sWEFoNzJhZGt3WnJVS3ZLekE5WERJT1RnV25kay05eU5qTEhGakhfVjVZNFRrX19JNlhBRkpYMV96VjNwSk84b0tjZm9BNjQwNk1EWm5fUGxWR09VVm9CZ0tyYU9Zc2dzUl9Wc9IBWEFVX3lxTFBLUVUxaU1fQnZ2NDJuYlBKVDVxVzdKTFdJOEdBYXdHQkdfanA2bnVtMkpZYk5hNHhuNXBRZms3NDlrdEViYlY2QTNsckZoak1GZ2luYndyTEM?oc=5",
-          "publishedAt": "Sat, 31 Oct 2026 07:00:00 GMT",
-          "sourceName": "Хабр"
-        }
-      ]
+      "tractionMentions": 0,
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "wwchat": {
       "companyId": "wwchat",
@@ -1325,7 +1299,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 26 Nov 2026 11:48:04 GMT",
+      "latestPublishedAt": "Sat, 28 Nov 2026 16:00:00 GMT",
       "latestTitle": "Спектакль \"Провинциальные анекдоты\" - Piter.tv",
       "latestUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLWMyTUo2TV9pbzZDX21FZzRRbDdPRktRU0NuZFlZT2ctMkl5alNKR1NzUldPNE9YOHZpMUpCeFFtY3ZvTWpZTUgwNlBMdHl5NHh5UGUxS0s1ZWNqbnFENzVHRm1EWW5BVzJr?oc=5",
       "latestSourceName": "Piter.tv",
@@ -1333,7 +1307,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Спектакль \"Провинциальные анекдоты\" - Piter.tv",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLWMyTUo2TV9pbzZDX21FZzRRbDdPRktRU0NuZFlZT2ctMkl5alNKR1NzUldPNE9YOHZpMUpCeFFtY3ZvTWpZTUgwNlBMdHl5NHh5UGUxS0s1ZWNqbnFENzVHRm1EWW5BVzJr?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 11:48:04 GMT",
+          "publishedAt": "Sat, 28 Nov 2026 16:00:00 GMT",
           "sourceName": "Piter.tv"
         }
       ]
@@ -1378,34 +1352,22 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
-      "sourceCount7d": 5,
-      "fundingMentions": 1,
+      "sourceCount30d": 6,
+      "sourceCount7d": 2,
+      "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 0,
+      "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
-      "latestTitle": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
-      "latestSourceName": "president.uz",
+      "latestPublishedAt": "Mon, 30 Nov 2026 08:44:00 GMT",
+      "latestTitle": "Башкирия готовит 30 тысяч новогодних событий с охватом двух миллионов жителей - Молодёжная газета",
+      "latestUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW5NTVRaa0RpOUlDa0NnclVXNWR4R2h0ZWtsSTVWMG5DUGVIaXhSVG11VW50ejVJX0NXdjNzTHB6aUlEdjZrbG81NENyMi1LTjVKN24zOEpvNHBJOHhobjNvWWV1MUdQS0E4ekJHdkNWWlNEMEtfaFNMTG5ZMWZKb3hXS1drRW15dnlmY1BVc3p0Zk5HTVVwTEFBdllSOFlZWWZ4b1JNUHBGXzJIYjQwVVdTY1JDMTcyU0xJNG13ZDg0TmhkUWQ4N19lbUtTNzg?oc=5",
+      "latestSourceName": "Молодёжная газета",
       "sources": [
         {
-          "title": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
-          "sourceName": "president.uz"
-        },
-        {
-          "title": "Гайд по площадкам для SMM в 2026 году: где быть бренду и зачем? - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XbTVkZUdpOFBnNU9NRm55cEhsSnlDeU1lX20wR0FpVExHVzV1WXdsUGhrMFdiLW5uQzFRMnpic2RZRHBHbkJ1SHc1dEliSzc2Smc?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 02:49:51 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "От детализации до глобального охвата: представлен новый спутник Freetail 5 - Naked Science",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsWXVGMW1TNmxWbVhkU0cyUWY1OEYtNjhSMjctVWFrWjRtMDZZNlZIbFpyQTlwVGhxNThoUzd3akg2Z21Vc1M3Zm1EblBIT1BURThHeA?oc=5",
-          "publishedAt": "Wed, 25 Nov 2026 04:48:41 GMT",
-          "sourceName": "Naked Science"
+          "title": "Башкирия готовит 30 тысяч новогодних событий с охватом двух миллионов жителей - Молодёжная газета",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbW5NTVRaa0RpOUlDa0NnclVXNWR4R2h0ZWtsSTVWMG5DUGVIaXhSVG11VW50ejVJX0NXdjNzTHB6aUlEdjZrbG81NENyMi1LTjVKN24zOEpvNHBJOHhobjNvWWV1MUdQS0E4ekJHdkNWWlNEMEtfaFNMTG5ZMWZKb3hXS1drRW15dnlmY1BVc3p0Zk5HTVVwTEFBdllSOFlZWWZ4b1JNUHBGXzJIYjQwVVdTY1JDMTcyU0xJNG13ZDg0TmhkUWQ4N19lbUtTNzg?oc=5",
+          "publishedAt": "Mon, 30 Nov 2026 08:44:00 GMT",
+          "sourceName": "Молодёжная газета"
         },
         {
           "title": "Туркменистан намерен обеспечить охват всех населенных пунктов связью 4G и 5G - Интерфакс",
@@ -1414,9 +1376,21 @@ export const liveMarketSnapshot = {
           "sourceName": "Интерфакс"
         },
         {
-          "title": "Охват 98%, а риск не изменился: как измерять Security Awareness - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UzVrZmtsSXBURFRwZlJsSlZjS0ZKc0dFWEZiZy1lRTB0OV9SekNFTFJTU0Q2VXN4RGc2M1VaTUs2RmI2QzJuNlAybTRIb1FzNC1CV0ZxMDhpWDFmamxyaWtn0gFYQVVfeXFMTlpNaTBWVm5ROEJPNTh5RWdXejJsUTFfMlRpZlVJZzIwME5LRHVUZmxZYjcxQmQ5VmtZOVJfMHJDOXdDR2kyWjhwX0h5bVZXY0VEY0tiU0VWYQ?oc=5",
-          "publishedAt": "Tue, 24 Nov 2026 07:49:47 GMT",
+          "title": "Максимальный охват Okko: усиление премьеры «Полураспада» с продуктом «Все включено» - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcmFhWnpFTUJ1NFBpd3BwZnFYekI2cjl4WHZrRWIyUjg0cFJxeDF5U0xfVHM0MTRtOE9xN1lCazJnX2xLVUk2Y2xwM1JFMW15OGRWN0ZZaDNSRnlpalgxc3JUZ2lyMlRGWDdBM3BrZmpVVEdUaG9uRFQ3aFVNdFVBSDJ3b2ZaOTZZdkotRGNIZXQzWVJZbzlVY0RTMUZZTDRzMlp1RmFkSHVFUU1OakptalZMSG1mLTRvY25FVWpZbzQ1bWRH?oc=5",
+          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "CTV-реклама на Smart TV: охват и конверсии в одном канале - Т-Бизнес секреты",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fUG12OUVJLVB4U1FBX00yMWJHbldKVVVmN1pJajY1UlJYOGNnNENURVRrRFoxalFyZExIRk9jSlM3Tm15SXdtX0didlktZzhOX1ZPUXNxajB6WWVaUXJXTWdZbTRSWkhndVJNc2Fadm5CUQ?oc=5",
+          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "sourceName": "Т-Бизнес секреты"
+        },
+        {
+          "title": "Как работают розыгрыши в Телеграме: как обеспечить лучший охват и честные результаты - Хабр",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PenR6YXV3NTBBUGdLaG5FOXpoUlY0S0V5LW92TTF6ZXczUXhQOFcteThiVDRpTTdOdWNXRGtPdE05NlVvaXc2OU5IYUVaUdIBWEFVX3lxTE5YdHkwSXNHUWZJdWUtYzR4MkgteGdDTlNDX0NuUFhfNkVLb2U4b2hINFpMZlQ1Q1ZuandBMUJ4V1gtWFRKeXlsSGdQQkFmOTNOOGxBRTFYeWU?oc=5",
+          "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
           "sourceName": "Хабр"
         }
       ]
