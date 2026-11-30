@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-11-29T19:36:53.632Z",
+  "generatedAt": "2026-11-30T02:17:14.188Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,17 +24,24 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "latestTitle": "Как агротехнологии повлияют на урожаи будущего - Эксперт",
+      "latestUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VVZIUFhwM2JIUmxnenY0b3YtczFWQk5xWWRxWFphQUw4QVpNXy1nalM3bGp0TnN4RnVQbGl0eG1JbjhlbThMTlY0ek1HREg2TTE0TGV6Wk1ISGF4ZkY4d25BUWtUT1V5cjk1bjRUNVo?oc=5",
+      "latestSourceName": "Эксперт",
+      "sources": [
+        {
+          "title": "Как агротехнологии повлияют на урожаи будущего - Эксперт",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40VVZIUFhwM2JIUmxnenY0b3YtczFWQk5xWWRxWFphQUw4QVpNXy1nalM3bGp0TnN4RnVQbGl0eG1JbjhlbThMTlY0ek1HREg2TTE0TGV6Wk1ISGF4ZkY4d25BUWtUT1V5cjk1bjRUNVo?oc=5",
+          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "sourceName": "Эксперт"
+        }
+      ]
     },
     "datamola": {
       "companyId": "datamola",
@@ -274,7 +281,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -290,12 +297,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
           "publishedAt": "Mon, 23 Nov 2026 04:00:00 GMT",
           "sourceName": "Форпост Северо-Запад"
-        },
-        {
-          "title": "ЦБ и \"Просвещение\" договорились развивать финансовую грамотность школьников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblg3TzBHbnJJVTF3N2FjVkp6bW9oVWplQXhxTFVNUmFmUjBzeFk0b1RfdEc3NGJLX0JRX1FENEFxN2ZndzktUW9iOXI5dzJPRUE3b25ZQlROMFp3bHF0QWpodTlwU1FlblcycjE4ODBBck43OVJ6cUpzQVdHNU5xZTRVV1V3UDlKSDlUbndfaG1PQWxBY2R0YllIa1lhRl95MTByVERwYU44Wk15MmF5NEppS0VfRzg?oc=5",
-          "publishedAt": "Thu, 12 Nov 2026 18:51:23 GMT",
-          "sourceName": "prospect.com.ru"
         },
         {
           "title": "Piklema и Горный университет договорились о сотрудничестве - RUБЕЖ",
@@ -712,23 +713,17 @@ export const liveMarketSnapshot = {
     "gradius": {
       "companyId": "gradius",
       "companyName": "Gradius",
-      "sourceCount30d": 5,
-      "sourceCount7d": 1,
+      "sourceCount30d": 4,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 1,
+      "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 23 Nov 2026 17:14:49 GMT",
-      "latestTitle": "AdTech-компания Gradius запустила инструмент глубокой аналитики «ПромптСтат» - CNews.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRGVSWWdscldEWUJ3bGQ4eW02RG5xNVNVWUFKeVkzSU1nVUo2YkQtaFdLLVhXdkR1bGN5Z1JBZ19KTm9JS2RlWEJlUlJfX3lOOHJLTldNOFpXeXZUVEdOc1FaOVN4TXFYQ2taQ2NQTFJGVVRwVmU2OEJaWWVMNlFwU0Nn?oc=5",
-      "latestSourceName": "CNews.ru",
+      "latestPublishedAt": "Tue, 17 Nov 2026 18:34:00 GMT",
+      "latestTitle": "Gradius сообщил о более чем 1200 рекламных кампаний в ИИ-сервисах - www.innov.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CYWI2c2puWFdGcUc4XzNZMG91SDE2X1J1eVhHaWxQa2Vja29lX0FsOVAtYkZjNU1pN2xMM0FkVFBzUzFhamZGc0k4MG52eHhSWURKRTZGd2MzbVlEd3Z1cGxVZk9Odw?oc=5",
+      "latestSourceName": "www.innov.ru",
       "sources": [
-        {
-          "title": "AdTech-компания Gradius запустила инструмент глубокой аналитики «ПромптСтат» - CNews.ru",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRGVSWWdscldEWUJ3bGQ4eW02RG5xNVNVWUFKeVkzSU1nVUo2YkQtaFdLLVhXdkR1bGN5Z1JBZ19KTm9JS2RlWEJlUlJfX3lOOHJLTldNOFpXeXZUVEdOc1FaOVN4TXFYQ2taQ2NQTFJGVVRwVmU2OEJaWWVMNlFwU0Nn?oc=5",
-          "publishedAt": "Mon, 23 Nov 2026 17:14:49 GMT",
-          "sourceName": "CNews.ru"
-        },
         {
           "title": "Gradius сообщил о более чем 1200 рекламных кампаний в ИИ-сервисах - www.innov.ru",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CYWI2c2puWFdGcUc4XzNZMG91SDE2X1J1eVhHaWxQa2Vja29lX0FsOVAtYkZjNU1pN2xMM0FkVFBzUzFhamZGc0k4MG52eHhSWURKRTZGd2MzbVlEd3Z1cGxVZk9Odw?oc=5",
@@ -773,8 +768,8 @@ export const liveMarketSnapshot = {
     "health-hero": {
       "companyId": "health-hero",
       "companyName": "Health Hero",
-      "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount30d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -789,12 +784,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTNLVTNkSHM5blVpZE9pQVlRek83bTBpQWF3aXkxY1BSREJnRkpPYTJ4RW91QnJLeHF6aDdBUExBMWszY0MxV2IyZV83RXUwUlBJSXBoSUgtemRzem5EaWR3dkQyc1IwZ2R0NEdrWjhDcVFLZGtJMHIyNmlOX29JUzFJWHVLeW82LTBCOHBjRVZBY0hEVnB2ZmdmTlp2WVBPZi1URnBfbVVlc2RIM05YVThBdw?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 16:40:41 GMT",
           "sourceName": "1obl.ru"
-        },
-        {
-          "title": "ИИ-стартап из Челябинска занял первое место на федеральном конкурсе предпринимателей - DK.RU",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwRUtydTFkMms0TDV1VXlWeVdxSkNEQ3pURFBmOC1lVmxWLWNhTXJPQUlnZVVHVTVxa2NlRDJpTG5WSmYxWGZXaENwVWpfUdIBTkFVX3lxTFBwRUtydTFkMms0TDV1VXlWeVdxSkNEQ3pURFBmOC1lVmxWLWNhTXJPQUlnZVVHVTVxa2NlRDJpTG5WSmYxWGZXaENwVWpfUQ?oc=5",
-          "publishedAt": "Mon, 23 Nov 2026 06:40:00 GMT",
-          "sourceName": "DK.RU"
         },
         {
           "title": "Биолог из Челябинска выиграла премию молодых предпринимателей с персональным медицинским ИИ-ассистентом - Хорошие новости Челябинской области",
@@ -1155,7 +1144,7 @@ export const liveMarketSnapshot = {
     "trigga": {
       "companyId": "trigga",
       "companyName": "Trigga",
-      "sourceCount30d": 2,
+      "sourceCount30d": 3,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 2,
@@ -1177,6 +1166,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PM3ZDNzdUTDhpaEc3STRFekR0Mk1zS2NUWjZybWRYLWpjN09vc0x0cm5Mb1dhOUc3ZXhVTWNHZVRFZGg4cG1QN3JsT3dueU14akNz?oc=5",
           "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
           "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "Где искать IT-компании для B2B продаж: пять источников - Т—Ж",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11dTZScldtVG9TelVGNjB6MjJ1NGxtQmJrVFgtdnc5c0lVZmtyVzR2OVNwaHR6cXdvdlMtQ0ZTdUt4MVBRZXZUMUpkd3RkcnNUS1BRcWFXNzJLS3ktRVZDcnNWSUg?oc=5",
+          "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
+          "sourceName": "Т—Ж"
         }
       ]
     },
@@ -1383,17 +1378,29 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 6,
-      "sourceCount7d": 2,
-      "fundingMentions": 0,
+      "sourceCount30d": 9,
+      "sourceCount7d": 5,
+      "fundingMentions": 1,
       "dealMentions": 0,
-      "launchMentions": 1,
+      "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 25 Nov 2026 04:48:41 GMT",
-      "latestTitle": "От детализации до глобального охвата: представлен новый спутник Freetail 5 - Naked Science",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsWXVGMW1TNmxWbVhkU0cyUWY1OEYtNjhSMjctVWFrWjRtMDZZNlZIbFpyQTlwVGhxNThoUzd3akg2Z21Vc1M3Zm1EblBIT1BURThHeA?oc=5",
-      "latestSourceName": "Naked Science",
+      "latestPublishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
+      "latestTitle": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
+      "latestSourceName": "president.uz",
       "sources": [
+        {
+          "title": "Рассмотрены меры по повышению качества охранных услуг и расширению их охвата - president.uz",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sbDNQbmNmZER1aDRCMEpYOXlUTllhN0ZSUUdQc0JfSWczNHNRQzk4cXp1SWNjQzhhbVlSei1sOW9TVEdGaEYwWWpwTllYMl9X?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 11:47:45 GMT",
+          "sourceName": "president.uz"
+        },
+        {
+          "title": "Гайд по площадкам для SMM в 2026 году: где быть бренду и зачем? - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XbTVkZUdpOFBnNU9NRm55cEhsSnlDeU1lX20wR0FpVExHVzV1WXdsUGhrMFdiLW5uQzFRMnpic2RZRHBHbkJ1SHc1dEliSzc2Smc?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 02:49:51 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "От детализации до глобального охвата: представлен новый спутник Freetail 5 - Naked Science",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsWXVGMW1TNmxWbVhkU0cyUWY1OEYtNjhSMjctVWFrWjRtMDZZNlZIbFpyQTlwVGhxNThoUzd3akg2Z21Vc1M3Zm1EblBIT1BURThHeA?oc=5",
@@ -1407,21 +1414,9 @@ export const liveMarketSnapshot = {
           "sourceName": "Интерфакс"
         },
         {
-          "title": "Максимальный охват Okko: усиление премьеры «Полураспада» с продуктом «Все включено» - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcmFhWnpFTUJ1NFBpd3BwZnFYekI2cjl4WHZrRWIyUjg0cFJxeDF5U0xfVHM0MTRtOE9xN1lCazJnX2xLVUk2Y2xwM1JFMW15OGRWN0ZZaDNSRnlpalgxc3JUZ2lyMlRGWDdBM3BrZmpVVEdUaG9uRFQ3aFVNdFVBSDJ3b2ZaOTZZdkotRGNIZXQzWVJZbzlVY0RTMUZZTDRzMlp1RmFkSHVFUU1OakptalZMSG1mLTRvY25FVWpZbzQ1bWRH?oc=5",
-          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "CTV-реклама на Smart TV: охват и конверсии в одном канале - Т-Бизнес секреты",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fUG12OUVJLVB4U1FBX00yMWJHbldKVVVmN1pJajY1UlJYOGNnNENURVRrRFoxalFyZExIRk9jSlM3Tm15SXdtX0didlktZzhOX1ZPUXNxajB6WWVaUXJXTWdZbTRSWkhndVJNc2Fadm5CUQ?oc=5",
-          "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "sourceName": "Т-Бизнес секреты"
-        },
-        {
-          "title": "Как работают розыгрыши в Телеграме: как обеспечить лучший охват и честные результаты - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PenR6YXV3NTBBUGdLaG5FOXpoUlY0S0V5LW92TTF6ZXczUXhQOFcteThiVDRpTTdOdWNXRGtPdE05NlVvaXc2OU5IYUVaUdIBWEFVX3lxTE5YdHkwSXNHUWZJdWUtYzR4MkgteGdDTlNDX0NuUFhfNkVLb2U4b2hINFpMZlQ1Q1ZuandBMUJ4V1gtWFRKeXlsSGdQQkFmOTNOOGxBRTFYeWU?oc=5",
-          "publishedAt": "Sun, 15 Nov 2026 08:00:00 GMT",
+          "title": "Охват 98%, а риск не изменился: как измерять Security Awareness - Хабр",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02UzVrZmtsSXBURFRwZlJsSlZjS0ZKc0dFWEZiZy1lRTB0OV9SekNFTFJTU0Q2VXN4RGc2M1VaTUs2RmI2QzJuNlAybTRIb1FzNC1CV0ZxMDhpWDFmamxyaWtn0gFYQVVfeXFMTlpNaTBWVm5ROEJPNTh5RWdXejJsUTFfMlRpZlVJZzIwME5LRHVUZmxZYjcxQmQ5VmtZOVJfMHJDOXdDR2kyWjhwX0h5bVZXY0VEY0tiU0VWYQ?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 07:49:47 GMT",
           "sourceName": "Хабр"
         }
       ]
