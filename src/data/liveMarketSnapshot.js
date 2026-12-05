@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-05T14:47:47.287Z",
+  "generatedAt": "2026-12-05T22:03:20.405Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -214,7 +214,7 @@ export const liveMarketSnapshot = {
     "neiry": {
       "companyId": "neiry",
       "companyName": "Neiry",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -238,15 +238,9 @@ export const liveMarketSnapshot = {
           "sourceName": "Kursiv Media"
         },
         {
-          "title": "В России впервые установили нейроимплант в мозг пациента с депрессией - CNews.ru",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZ0J3ZWxtNjh5UWY4RFJiR1FTR0I4VEEtTVpHRGdYeFI3TENXNjljaU1nSjhMeUdOMU82c2Y5bW0ycmJVSWctMGtQbE12a1hWdjNQckI5UWJsSTdJc0QwSVJETS1vWmZPUkpyR0lhbTk3d0l0QTJN?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "sourceName": "CNews.ru"
-        },
-        {
           "title": "Российские голуби-биодроны готовы к коммерческим полётам: Neiry начала принимать заказы на птичью аэрофотосъёмку - 3DNews",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSDZydlhFR1FWek5rZXpsYVlaTkJGUlNBeWRkM3J2Qk1HRXBubW5UQlQ3d0JDbzdYM1Z3ZGVMTnlmQzJzUTI1Q3hKWndCYm5uSHpyQVIwMUdFNEFZQ3M0UjJ6Mk5yMVk2SEk5VXhCcEt4YlBYbjJTdkRiNnJTNGt4eDJuS281OW1CRm93VzZKb1lrdHg1SW92Rkh5blpjX1NLSjk3c285aldDZUNrRWFpTkpRU2tXWlRJVjZZbHo5eHZ5d3FzSW1QeGpmMkdKQjF5RFhlUlR30gHbAUFVX3lxTE1RaHJwU2Y4Z0dZRDhMcEtIUUtlZGo1dTkwU1FTLWlFazBZTEItU1pIVmJncjRqZVpEMm9UaXItX2w4Rl9TekpRcEJ1Q0ttaTk2LXpBQ3F2a1RXVzhhek04MW5JbERTWTZTcnExZDlodFdPZmRJb21FYk5ONEVGM2dncHhhM3AwQTVmNjlWQmlWNlBHUFEzQVU3SlFXZXp6NFJiaEZJNDdVeWhXSHljby1qd1hueW51cVBhMUxFdVhPNEZveUJnbGYxRE1FcEZmSElPTkpLRlhRbWlhaw?oc=5",
-          "publishedAt": "Wed, 25 Nov 2026 19:00:00 GMT",
+          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
           "sourceName": "3DNews"
         }
       ]
@@ -300,7 +294,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -328,6 +322,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5yUEx1ZEYtS0tDbWMzc3o3bDNOcjZUR1FaOW05b1Rvd2hUeTFGeFh3ZS0wOUNwS1UyaGlEbWM5cVp5QjdjT2h4MVVyeW01NjBWR1IzeTZiVlNkSUp0Y210c0x5QmR5QnpPQ0VGcU9kMHhYQy14UjI2N1RTNGhqLS1JVHhxT0YtZkE?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 11:03:39 GMT",
           "sourceName": "dprom.online"
+        },
+        {
+          "title": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
+          "publishedAt": "Mon, 23 Nov 2026 04:00:00 GMT",
+          "sourceName": "Форпост Северо-Запад"
         },
         {
           "title": "Piklema и Горный университет договорились о сотрудничестве - RUБЕЖ",
@@ -991,15 +991,15 @@ export const liveMarketSnapshot = {
       "launchMentions": 1,
       "tractionMentions": 0,
       "latestPublishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "latestTitle": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab",
+      "latestTitle": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
-      "latestSourceName": "SecurityLab",
+      "latestSourceName": "SecurityLab.ru",
       "sources": [
         {
-          "title": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab",
+          "title": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
           "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "sourceName": "SecurityLab"
+          "sourceName": "SecurityLab.ru"
         }
       ]
     },
@@ -1058,24 +1058,17 @@ export const liveMarketSnapshot = {
     "qmonitoring": {
       "companyId": "qmonitoring",
       "companyName": "QMonitoring",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
-      "fundingMentions": 1,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
-      "latestTitle": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
-      "latestSourceName": "Агентство стратегических инициатив",
-      "sources": [
-        {
-          "title": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
-          "publishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
-          "sourceName": "Агентство стратегических инициатив"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "readabee": {
       "companyId": "readabee",
@@ -1338,12 +1331,12 @@ export const liveMarketSnapshot = {
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
-      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
+      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду - Хабр",
       "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
       "latestSourceName": "Хабр",
       "sources": [
         {
-          "title": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
+          "title": "После хайпа ИИ‑агенты оставят рутину коду - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
           "publishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
           "sourceName": "Хабр"
@@ -1354,7 +1347,7 @@ export const liveMarketSnapshot = {
       "companyId": "metranpazh",
       "companyName": "Метранпаж",
       "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1412,8 +1405,8 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
-      "sourceCount7d": 7,
+      "sourceCount30d": 8,
+      "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1428,12 +1421,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0Q2cEtUelczMHdnLVZXbGNIZ290VFREOGZwSU92XzY4TFlMRkRuYnlXYWp4S09GWU96LVdGZXZ3b2hZeVhSZmd4TENZQUlDN2d0YTMtUlIxWEh3VncwVUJIb1ltZzhNNlZPRXl2R2xjdmR5NnR3cFAtWVZiX3BocWJhUHdrRENwcGVHZExGSUJrcVRyNUxRRm1IdmNfbE5wd2hOcmozX2QwTkUydGhEaTBrQQ?oc=5",
           "publishedAt": "Fri, 04 Dec 2026 06:29:52 GMT",
           "sourceName": "ВК Пресс» Краснодар"
-        },
-        {
-          "title": "Instagram ограничит охваты публикаций с ИИ-контентом без маркировки - 365Info.kz",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTFaaTZTc3RheVBLTUwzUzdsRHV2dndOVHBUT195RXEtb3AtLW1lWEFnWnVIUmFlMGJXV0tqSWh6V29WTUhrU0ZrNnM2UzhaSDQ5MGE5dFZUa3lqdVJUWHZYV2ZwZkgxbDBxbU9Ia09GeTh6TFVhcXVlVHVWU0hIcXFYcXR0R3Zr?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 13:36:40 GMT",
-          "sourceName": "365Info.kz"
         },
         {
           "title": "От охвата к посещениям: кейс «Особняка-Небылицы» и Kokoc Performance - Sostav.ru",
@@ -1452,6 +1439,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMExfdFM4Wm9fQkxiVmk0NDdLdXRCckNnMDJoZERQSlBsN25xR2NRSHpsZEY1M0JvUlhQcjl0NUw0VWxDajg4dFNCb252bDU0UmpyUEVvR2swZHIzdVhWOFV0Sl9zbWhfMWlNQkM1ZXZGWTVVakl5TEtIUVV6bTA0QUJ1M1hfMkU2Q1I1ZXFOd1FPNVBPel9r?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 06:57:43 GMT",
           "sourceName": "Masa Media"
+        },
+        {
+          "title": "Instagram начнет лишать охватов посты с немаркированным ИИ-контентом - NUR.KZ",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUp6dTR3bHNvbWJqNTZ5U1d4VnNrZUpiZFpSeUJYRHlxNHk0aHg1b1ZJTWtJWnBxRzhpVE9XWW1VWkdBcnMxMVZHN1F0VVZtLVJfZTZRQWVnMmR4aGNnMWlnTkE5Mm1VTlNGbnphRlhNdUpoT1pjbGFvNTJQeHdiQW93WG5laTc3Z0JDcjhuX2xBQ1prSzVkNzRSX3dGV1ZZUmdYemg4a21WVjlHSE1tOEZ4Rl9Uam10TjhJ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 05:32:00 GMT",
+          "sourceName": "NUR.KZ"
         }
       ]
     },
