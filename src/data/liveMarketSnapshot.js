@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-05T04:53:00.233Z",
+  "generatedAt": "2026-12-05T14:47:47.287Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,17 +24,24 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Fri, 20 Nov 2026 12:30:35 GMT",
+      "latestTitle": "ФНС подала заявление о признании банкротом разработчика автопилотов Cognitive Pilot - glavpahar.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3pNdWI0QUdUNy1YWDN5cVJXeVFDbXNTMFh2aWNXb2hGWk5RM0gwb2tYZUU3QWxid1A1dmlxNUhUNkFvbG9uS1RVM2p3SzE3TDU4NHlWeXBfZGRpekZCM3BjcFd1Q043MXIxVGh6RE1oTjdHTjhpWHNZbGIxVnhkVFhROGtoRFRWWDB3STVUcWhFc3dWd0FLajQ1UXVnYXlNTE50TVFuMVp4WmhnWng0MA?oc=5",
+      "latestSourceName": "glavpahar.ru",
+      "sources": [
+        {
+          "title": "ФНС подала заявление о признании банкротом разработчика автопилотов Cognitive Pilot - glavpahar.ru",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3pNdWI0QUdUNy1YWDN5cVJXeVFDbXNTMFh2aWNXb2hGWk5RM0gwb2tYZUU3QWxid1A1dmlxNUhUNkFvbG9uS1RVM2p3SzE3TDU4NHlWeXBfZGRpekZCM3BjcFd1Q043MXIxVGh6RE1oTjdHTjhpWHNZbGIxVnhkVFhROGtoRFRWWDB3STVUcWhFc3dWd0FLajQ1UXVnYXlNTE50TVFuMVp4WmhnWng0MA?oc=5",
+          "publishedAt": "Fri, 20 Nov 2026 12:30:35 GMT",
+          "sourceName": "glavpahar.ru"
+        }
+      ]
     },
     "datamola": {
       "companyId": "datamola",
@@ -293,7 +300,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 3,
+      "sourceCount30d": 4,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -315,6 +322,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
           "publishedAt": "Mon, 30 Nov 2026 12:31:35 GMT",
           "sourceName": "prospect.com.ru"
+        },
+        {
+          "title": "Piklema расскажет о новых «цифровых советчиках» - dprom.online",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5yUEx1ZEYtS0tDbWMzc3o3bDNOcjZUR1FaOW05b1Rvd2hUeTFGeFh3ZS0wOUNwS1UyaGlEbWM5cVp5QjdjT2h4MVVyeW01NjBWR1IzeTZiVlNkSUp0Y210c0x5QmR5QnpPQ0VGcU9kMHhYQy14UjI2N1RTNGhqLS1JVHhxT0YtZkE?oc=5",
+          "publishedAt": "Tue, 24 Nov 2026 11:03:39 GMT",
+          "sourceName": "dprom.online"
         },
         {
           "title": "Piklema и Горный университет договорились о сотрудничестве - RUБЕЖ",
@@ -804,17 +817,23 @@ export const liveMarketSnapshot = {
     "health-hero": {
       "companyId": "health-hero",
       "companyName": "Health Hero",
-      "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount30d": 4,
+      "sourceCount7d": 3,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 03 Dec 2026 15:12:00 GMT",
-      "latestTitle": "Страны ЕС договорились сократить выдачу виз россиянам «до минимума» - Эксперт",
-      "latestUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2FKaWVnQTV4RHE2VTVvZEtaWWF6MWhiODlLaGlYUDZZb3J1ZzR3cU5wckx1VDdKc2tPeHVMakttSmhVN2lvT05ZRmpzTWU0ald6bVNqZ0U4SnZXTFo2LUE3alh0VnZaa3FaX0Z5NWgzbG1EOGpPWk4wdmtrbnRhNXk3WEp5VmtNcTRYS1dHQlJYdw?oc=5",
-      "latestSourceName": "Эксперт",
+      "latestPublishedAt": "Sat, 05 Dec 2026 05:12:00 GMT",
+      "latestTitle": "Юлия Чумачева: «Я полностью пересобрала внутреннюю модель стартапа Health Hero» - BFM74",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
+      "latestSourceName": "BFM74",
       "sources": [
+        {
+          "title": "Юлия Чумачева: «Я полностью пересобрала внутреннюю модель стартапа Health Hero» - BFM74",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 05:12:00 GMT",
+          "sourceName": "BFM74"
+        },
         {
           "title": "Страны ЕС договорились сократить выдачу виз россиянам «до минимума» - Эксперт",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2FKaWVnQTV4RHE2VTVvZEtaWWF6MWhiODlLaGlYUDZZb3J1ZzR3cU5wckx1VDdKc2tPeHVMakttSmhVN2lvT05ZRmpzTWU0ald6bVNqZ0U4SnZXTFo2LUE3alh0VnZaa3FaX0Z5NWgzbG1EOGpPWk4wdmtrbnRhNXk3WEp5VmtNcTRYS1dHQlJYdw?oc=5",
@@ -972,15 +991,15 @@ export const liveMarketSnapshot = {
       "launchMentions": 1,
       "tractionMentions": 0,
       "latestPublishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "latestTitle": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
+      "latestTitle": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab",
       "latestUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
-      "latestSourceName": "SecurityLab.ru",
+      "latestSourceName": "SecurityLab",
       "sources": [
         {
-          "title": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
+          "title": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab",
           "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
           "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "sourceName": "SecurityLab.ru"
+          "sourceName": "SecurityLab"
         }
       ]
     },
@@ -1237,24 +1256,17 @@ export const liveMarketSnapshot = {
     "wikibot": {
       "companyId": "wikibot",
       "companyName": "Wikibot",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "latestTitle": "5 российских платформ для автоматизации поддержки с помощью ИИ-ботов и агентов - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aVDk2VndHc2RfYVR5bWhpMjJ5VHBRVGJtYmFSYTQyUHdEX2I4VnZFekhGNWN1VnQ4NEViWGxVX0trNTRUYnl2RFVnSzlIRlRhajZ3?oc=5",
-      "latestSourceName": "Sostav.ru",
-      "sources": [
-        {
-          "title": "5 российских платформ для автоматизации поддержки с помощью ИИ-ботов и агентов - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aVDk2VndHc2RfYVR5bWhpMjJ5VHBRVGJtYmFSYTQyUHdEX2I4VnZFekhGNWN1VnQ4NEViWGxVX0trNTRUYnl2RFVnSzlIRlRhajZ3?oc=5",
-          "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "sourceName": "Sostav.ru"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "wunjo": {
       "companyId": "wunjo",
@@ -1320,7 +1332,7 @@ export const liveMarketSnapshot = {
       "companyId": "integram-ai",
       "companyName": "Интеграм",
       "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1401,27 +1413,27 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 9,
-      "sourceCount7d": 8,
+      "sourceCount7d": 7,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 04 Dec 2026 10:41:00 GMT",
-      "latestTitle": "Турция и Азербайджан ведут работу по расширению охвата Соглашения о преференциальной торговле — Омер Болат (Эксклюзив) - Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lUk5mMld0QWUybzdpZWpPcF83RmM5WW5ONnN6SklfZU1RLVctTHJWd29VUDQ2T2ZKRzZMc0RPd01xbkVQNHo4SU9aSzhuZjN1MVlv?oc=5",
-      "latestSourceName": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
+      "latestPublishedAt": "Fri, 04 Dec 2026 06:29:52 GMT",
+      "latestTitle": "Натиск на укрепрайон и охват: зимние сюрпризы на Запорожском направлении - ВК Пресс» Краснодар",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0Q2cEtUelczMHdnLVZXbGNIZ290VFREOGZwSU92XzY4TFlMRkRuYnlXYWp4S09GWU96LVdGZXZ3b2hZeVhSZmd4TENZQUlDN2d0YTMtUlIxWEh3VncwVUJIb1ltZzhNNlZPRXl2R2xjdmR5NnR3cFAtWVZiX3BocWJhUHdrRENwcGVHZExGSUJrcVRyNUxRRm1IdmNfbE5wd2hOcmozX2QwTkUydGhEaTBrQQ?oc=5",
+      "latestSourceName": "ВК Пресс» Краснодар",
       "sources": [
-        {
-          "title": "Турция и Азербайджан ведут работу по расширению охвата Соглашения о преференциальной торговле — Омер Болат (Эксклюзив) - Trend - Новости Азербайджана. Турция, Иран, Центральна Азия",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lUk5mMld0QWUybzdpZWpPcF83RmM5WW5ONnN6SklfZU1RLVctTHJWd29VUDQ2T2ZKRzZMc0RPd01xbkVQNHo4SU9aSzhuZjN1MVlv?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 10:41:00 GMT",
-          "sourceName": "Trend - Новости Азербайджана. Турция, Иран, Центральна Азия"
-        },
         {
           "title": "Натиск на укрепрайон и охват: зимние сюрпризы на Запорожском направлении - ВК Пресс» Краснодар",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0Q2cEtUelczMHdnLVZXbGNIZ290VFREOGZwSU92XzY4TFlMRkRuYnlXYWp4S09GWU96LVdGZXZ3b2hZeVhSZmd4TENZQUlDN2d0YTMtUlIxWEh3VncwVUJIb1ltZzhNNlZPRXl2R2xjdmR5NnR3cFAtWVZiX3BocWJhUHdrRENwcGVHZExGSUJrcVRyNUxRRm1IdmNfbE5wd2hOcmozX2QwTkUydGhEaTBrQQ?oc=5",
           "publishedAt": "Fri, 04 Dec 2026 06:29:52 GMT",
           "sourceName": "ВК Пресс» Краснодар"
+        },
+        {
+          "title": "Instagram ограничит охваты публикаций с ИИ-контентом без маркировки - 365Info.kz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTFaaTZTc3RheVBLTUwzUzdsRHV2dndOVHBUT195RXEtb3AtLW1lWEFnWnVIUmFlMGJXV0tqSWh6V29WTUhrU0ZrNnM2UzhaSDQ5MGE5dFZUa3lqdVJUWHZYV2ZwZkgxbDBxbU9Ia09GeTh6TFVhcXVlVHVWU0hIcXFYcXR0R3Zr?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 13:36:40 GMT",
+          "sourceName": "365Info.kz"
         },
         {
           "title": "От охвата к посещениям: кейс «Особняка-Небылицы» и Kokoc Performance - Sostav.ru",
