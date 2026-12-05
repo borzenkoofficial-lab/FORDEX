@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-04T22:13:48.274Z",
+  "generatedAt": "2026-12-05T04:53:00.233Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -191,7 +191,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 04 Dec 2026 17:30:06 GMT",
+      "latestPublishedAt": "Fri, 04 Dec 2026 20:29:44 GMT",
       "latestTitle": "УК «Первая» и «СберИнвестиции» устроили экспедицию на Енисей, унеся триллионы «Сбера» в частные руки - ЧелПро",
       "latestUrl": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE14RVpHTWVGdFE3QjM5R0lzUWdwVmpTSU41V3o3VDU3R2M2YnIwM0JKWUd4ZnZwMHRh?oc=5",
       "latestSourceName": "ЧелПро",
@@ -199,7 +199,7 @@ export const liveMarketSnapshot = {
         {
           "title": "УК «Первая» и «СберИнвестиции» устроили экспедицию на Енисей, унеся триллионы «Сбера» в частные руки - ЧелПро",
           "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE14RVpHTWVGdFE3QjM5R0lzUWdwVmpTSU41V3o3VDU3R2M2YnIwM0JKWUd4ZnZwMHRh?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 17:30:06 GMT",
+          "publishedAt": "Fri, 04 Dec 2026 20:29:44 GMT",
           "sourceName": "ЧелПро"
         }
       ]
@@ -208,7 +208,7 @@ export const liveMarketSnapshot = {
       "companyId": "neiry",
       "companyName": "Neiry",
       "sourceCount30d": 4,
-      "sourceCount7d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 1,
@@ -225,10 +225,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Techora.ru"
         },
         {
-          "title": "Neiry: киборг-голубям не нужны разрешения на полеты в воздушном пространстве - Cryptopolitan",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50M2ppR200bzc5LVFLZ3lMcHI0VmtpeVdiMVdXT3FueHBxRkRnb0p4SjBmNDJPTWRjckZwc1NTVzZhcXg3YVJaSXdFWUlfZTFtUWtwem8zUGJjUmNOVFh4SFZPSlgzbWd1NjlwbDZsa01NTldQaE1TNEUxSXpXbEU?oc=5",
-          "publishedAt": "Sat, 28 Nov 2026 20:42:15 GMT",
-          "sourceName": "Cryptopolitan"
+          "title": "Голубей превратили в биодроны с чипами в мозгу для аэрофотосъемки в России - Kursiv Media",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFdabVFTRWdvbWczVXlTQjl4SEJUUTFMcW9EUndFcEVzNVBBWElrZ21jRXdoTzFja2VyVkZrOUtFMkN0TUViTkdzdFRmTWNKNC1kWGNkd3NkWVpINjBKaUdta054Zld0dnZTLTNnZFVZOUI1MWw1RVA5bkhOS0hyTy0yT0JJekZTZXpTS1BfSHYxRTBCVHFQNTlLRDZKQUs4cmFvbWJzMklTaGpZaU1EcXVuOVMxTXky?oc=5",
+          "publishedAt": "Thu, 26 Nov 2026 10:43:25 GMT",
+          "sourceName": "Kursiv Media"
         },
         {
           "title": "В России впервые установили нейроимплант в мозг пациента с депрессией - CNews.ru",
@@ -247,8 +247,8 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 4,
-      "sourceCount7d": 3,
+      "sourceCount30d": 5,
+      "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -263,6 +263,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
           "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
           "sourceName": "Runet.news"
+        },
+        {
+          "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 18:01:17 GMT",
+          "sourceName": "AKM.RU"
         },
         {
           "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
@@ -655,23 +661,17 @@ export const liveMarketSnapshot = {
     "flyvi": {
       "companyId": "flyvi",
       "companyName": "Flyvi",
-      "sourceCount30d": 4,
-      "sourceCount7d": 1,
+      "sourceCount30d": 3,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 30 Nov 2026 19:50:00 GMT",
-      "latestTitle": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-      "latestUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-      "latestSourceName": "Новостное издание Vostok.Today",
+      "latestPublishedAt": "Wed, 25 Nov 2026 16:46:58 GMT",
+      "latestTitle": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
+      "latestSourceName": "Хабр",
       "sources": [
-        {
-          "title": "В Бурятии подружили восточную медицину с интеллектом ЭМЧИ - Новостное издание Vostok.Today",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
-          "publishedAt": "Mon, 30 Nov 2026 19:50:00 GMT",
-          "sourceName": "Новостное издание Vostok.Today"
-        },
         {
           "title": "Как оплатить Flyvi из России в 2026 году: карты, СБП и тарифы - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44R1JqZjFpMFhaaVF5VFY4WkZmVThfR2VRQ0dQTmlCVzRwV0g2WGhzOUJpS2diZTRkWjJOQk93ZGt5WjBXSjJJakRaTHJ5Z9IBWEFVX3lxTE8tNFl2YXNKcWI4ak82X1FWUlZ3M3BKX0tsMW91MmlvdlNvRFQ5TWhtVEhsTkZHMk5iVTdrUTNEaWFIVzZVS1UteXl5RVVxZ3c3blpZbGNHcC0?oc=5",
@@ -1039,17 +1039,24 @@ export const liveMarketSnapshot = {
     "qmonitoring": {
       "companyId": "qmonitoring",
       "companyName": "QMonitoring",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
-      "fundingMentions": 0,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
+      "latestTitle": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
+      "latestSourceName": "Агентство стратегических инициатив",
+      "sources": [
+        {
+          "title": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
+          "publishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
+          "sourceName": "Агентство стратегических инициатив"
+        }
+      ]
     },
     "readabee": {
       "companyId": "readabee",
@@ -1069,8 +1076,8 @@ export const liveMarketSnapshot = {
     "reels-boss": {
       "companyId": "reels-boss",
       "companyName": "Reels Boss",
-      "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount30d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1084,12 +1091,6 @@ export const liveMarketSnapshot = {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 15:54:48 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 05:56:28 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1399,9 +1400,9 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 10,
+      "sourceCount30d": 9,
       "sourceCount7d": 8,
-      "fundingMentions": 1,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
