@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-05T22:03:20.405Z",
+  "generatedAt": "2026-12-06T04:29:41.793Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -130,16 +130,16 @@ export const liveMarketSnapshot = {
           "sourceName": "E-osetia"
         },
         {
-          "title": "АВТОВАЗ раскрыл жесткость кузова LADA Azimut: сравнили с Vesta, Iskra и иномарками - Лада.Онлайн",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc3dXRUQzMkFuVl9qZ0NjXzlRWkpIaUxMbmU2MEVOLVFSajNraXFjbWJkeDRYclNwZi1GaUFMV3Zrd3ZjdkVRRjBPQm92V0lIeFZ2eGxkekswdG1nNlRnNGlMYzNYSUVzMGJaU2I3OTB1MksyUGljRzJvOTNwRzg5V3dMbjFXaVZOUHU5YXF1ZXg4U1REYVlPeVVHeTZvTWppdHdFbTJsa3hvME9ERXl2ak0yal9Hb2t4Nnk5UlBqbWlzOUxuSkcza1QtUzdFd0NFU2NlaDlBNk5Zdw?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 12:41:05 GMT",
-          "sourceName": "Лада.Онлайн"
-        },
-        {
           "title": "«АвтоВАЗ» раскрыл жесткость кузова LADA Azimut: 22 700 Нм/градус и на 25,4% лучше Iskra SW - CenyAvto.com",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsSjZMbVVTYV9NY21yaEZUQWMybFJWeHJDR3YzbGE1UjM2aWhka19uVE85OUFhNkhFQVUwbXBVckROQnAzZlJaSFlIcmJsZUcza2FsVnBCVWgwd0NfTncwZzAya1pXOHMwX0Zma0NZVEtxVlhHajhaLTRoN05qdw?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 06:50:46 GMT",
           "sourceName": "CenyAvto.com"
+        },
+        {
+          "title": "АВТОВАЗ раскрыл жесткость кузова LADA Azimut: сравнили с Vesta, Iskra и иномарками - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOc3dXRUQzMkFuVl9qZ0NjXzlRWkpIaUxMbmU2MEVOLVFSajNraXFjbWJkeDRYclNwZi1GaUFMV3Zrd3ZjdkVRRjBPQm92V0lIeFZ2eGxkekswdG1nNlRnNGlMYzNYSUVzMGJaU2I3OTB1MksyUGljRzJvOTNwRzg5V3dMbjFXaVZOUHU5YXF1ZXg4U1REYVlPeVVHeTZvTWppdHdFbTJsa3hvME9ERXl2ak0yal9Hb2t4Nnk5UlBqbWlzOUxuSkcza1QtUzdFd0NFU2NlaDlBNk5Zdw?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 05:58:10 GMT",
+          "sourceName": "Лада.Онлайн"
         },
         {
           "title": "Полицейский на Lada Iskra сбил насмерть пешехода под Выборгом и скрылся - Телеканал ЛенТВ24",
@@ -152,7 +152,7 @@ export const liveMarketSnapshot = {
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -180,12 +180,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWNIbzN0U2NfNkU1eHlLYkZfSzB0MkVFOGVoSFh3MWczXy1wQTQ2Z3RSR0tPUjBVWFZtRW5TYmgxakIzaHRRNlR4eERUM21tTVhRRWtoVnRLQnMtM3hpWDFyclZUQjhPaEdxQzY0bWFGRHc0Z3RDY3NFLTdMRjBQZllHTzBEOHphSkFIX0FhM3duVkpfWlNMLWRsOUE5VV9RU0pqNXFsSE1aMk4wRVpycENLa2c4ek9nMDVtMkhsaV9LSlQtODNmQ3FicWZwZkk?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "ICT-Online.ru"
-        },
-        {
-          "title": "Just AI открыл командный доступ к Jay Flow - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXNQbVI2ZHkxcjhBLVBPTnFlcmwwZU05cmhHMWlfRVVuY2N1RjBFYnRhMFVZZnJoN2VRQUJ2WExROEEzbmtINUV1YWdULXR2WG9mZ1ZoVUlRU0Y4YjdKYkpKT292NlZOZDJiNEQxZVduUEFBeEs3aG5XSGFQaHA3R0JGREx6WnQ5SkdOdWtucTM?oc=5",
-          "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "sourceName": "Sostav.ru"
         }
       ]
     },
@@ -234,7 +228,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Голубей превратили в биодроны с чипами в мозгу для аэрофотосъемки в России - Kursiv Media",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFdabVFTRWdvbWczVXlTQjl4SEJUUTFMcW9EUndFcEVzNVBBWElrZ21jRXdoTzFja2VyVkZrOUtFMkN0TUViTkdzdFRmTWNKNC1kWGNkd3NkWVpINjBKaUdta054Zld0dnZTLTNnZFVZOUI1MWw1RVA5bkhOS0hyTy0yT0JJekZTZXpTS1BfSHYxRTBCVHFQNTlLRDZKQUs4cmFvbWJzMklTaGpZaU1EcXVuOVMxTXky?oc=5",
-          "publishedAt": "Thu, 26 Nov 2026 10:43:25 GMT",
+          "publishedAt": "Thu, 26 Nov 2026 08:00:00 GMT",
           "sourceName": "Kursiv Media"
         },
         {
@@ -248,7 +242,7 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -282,19 +276,13 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1g4TnRCcHRJc3BQeXRBN1hOdlh0YzFiZ0JYNWV1VDVHYnRvOGFEUEJKdnlQR1ZwenY2MEIyUERJWG00aUlHejFvU1AySkNPYi0tdnVub2ZCaTN1eTREczNfd2hhNUhUNW5Jd2tGU01Fc3F4N3MyaXk5VkFSUXJ5T0JRemtlY1REWjJ0TVBzR2djUzVfSmJyNnZWMlVhdldBMWdqQQ?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 06:04:08 GMT",
           "sourceName": "Ростех"
-        },
-        {
-          "title": "ИИ NtechLab поможет не пускать дебоширов в рестораны и торговые центры - RTVI",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNXzRZSXJmRkRxRlI1amZqOHZjaHdYSDA0c2xKV3phZWVKMkFrV1FqeW1KTl9wSDJOenRVenZ0elZ0elJSakJBbXhQZmdVa0JvSXo4Ukt6QW9jOHdXVEJReGR4cmVXc3FqWmNZTXBvYzdCSlZ6cFQwSTJBcjlNNkZMM2tTaFJiSFprSk9FdzVjYmh4QzBtaTRXaFZmeHVSVVYwaFE?oc=5",
-          "publishedAt": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "sourceName": "RTVI"
         }
       ]
     },
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -322,12 +310,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5yUEx1ZEYtS0tDbWMzc3o3bDNOcjZUR1FaOW05b1Rvd2hUeTFGeFh3ZS0wOUNwS1UyaGlEbWM5cVp5QjdjT2h4MVVyeW01NjBWR1IzeTZiVlNkSUp0Y210c0x5QmR5QnpPQ0VGcU9kMHhYQy14UjI2N1RTNGhqLS1JVHhxT0YtZkE?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 11:03:39 GMT",
           "sourceName": "dprom.online"
-        },
-        {
-          "title": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
-          "publishedAt": "Mon, 23 Nov 2026 04:00:00 GMT",
-          "sourceName": "Форпост Северо-Запад"
         },
         {
           "title": "Piklema и Горный университет договорились о сотрудничестве - RUБЕЖ",
@@ -419,7 +401,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "latestPublishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
       "latestTitle": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
       "latestUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
       "latestSourceName": "Webiomed",
@@ -427,7 +409,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -498,7 +480,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -933,12 +915,12 @@ export const liveMarketSnapshot = {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
       "sourceCount30d": 1,
-      "sourceCount7d": 0,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 24 Nov 2026 14:19:58 GMT",
+      "latestPublishedAt": "Fri, 04 Dec 2026 13:45:56 GMT",
       "latestTitle": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDZyTnpZY3VWWWJjcGYzV2NUMjBZWFRMRl9VOVVJaEZFWENSMFpLRDFXRU1HVWNWVUFUb1ctV3RWazdFMEVVcGRybEMySklRaWQ4?oc=5",
       "latestSourceName": "Sostav.ru",
@@ -946,7 +928,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDZyTnpZY3VWWWJjcGYzV2NUMjBZWFRMRl9VOVVJaEZFWENSMFpLRDFXRU1HVWNWVUFUb1ctV3RWazdFMEVVcGRybEMySklRaWQ4?oc=5",
-          "publishedAt": "Tue, 24 Nov 2026 14:19:58 GMT",
+          "publishedAt": "Fri, 04 Dec 2026 13:45:56 GMT",
           "sourceName": "Sostav.ru"
         }
       ]
@@ -1058,17 +1040,24 @@ export const liveMarketSnapshot = {
     "qmonitoring": {
       "companyId": "qmonitoring",
       "companyName": "QMonitoring",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
-      "fundingMentions": 0,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
+      "latestTitle": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
+      "latestSourceName": "Агентство стратегических инициатив",
+      "sources": [
+        {
+          "title": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
+          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
+          "publishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
+          "sourceName": "Агентство стратегических инициатив"
+        }
+      ]
     },
     "readabee": {
       "companyId": "readabee",
@@ -1094,7 +1083,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 02 Dec 2026 15:54:48 GMT",
+      "latestPublishedAt": "Sat, 05 Dec 2026 01:30:28 GMT",
       "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
@@ -1102,7 +1091,7 @@ export const liveMarketSnapshot = {
         {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 15:54:48 GMT",
+          "publishedAt": "Sat, 05 Dec 2026 01:30:28 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1405,9 +1394,9 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 8,
+      "sourceCount30d": 9,
       "sourceCount7d": 6,
-      "fundingMentions": 0,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
