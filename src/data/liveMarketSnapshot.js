@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-06T04:29:41.793Z",
+  "generatedAt": "2026-12-06T14:46:46.084Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -176,10 +176,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Ведомости"
         },
         {
-          "title": "Just AI открывает командный доступ к Jay Flow — платформе для работы с нейросетями на одном холсте - ICT-Online.ru",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOWNIbzN0U2NfNkU1eHlLYkZfSzB0MkVFOGVoSFh3MWczXy1wQTQ2Z3RSR0tPUjBVWFZtRW5TYmgxakIzaHRRNlR4eERUM21tTVhRRWtoVnRLQnMtM3hpWDFyclZUQjhPaEdxQzY0bWFGRHc0Z3RDY3NFLTdMRjBQZllHTzBEOHphSkFIX0FhM3duVkpfWlNMLWRsOUE5VV9RU0pqNXFsSE1aMk4wRVpycENLa2c4ek9nMDVtMkhsaV9LSlQtODNmQ3FicWZwZkk?oc=5",
+          "title": "Just AI открыл командный доступ к Jay Flow - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXNQbVI2ZHkxcjhBLVBPTnFlcmwwZU05cmhHMWlfRVVuY2N1RjBFYnRhMFVZZnJoN2VRQUJ2WExROEEzbmtINUV1YWdULXR2WG9mZ1ZoVUlRU0Y4YjdKYkpKT292NlZOZDJiNEQxZVduUEFBeEs3aG5XSGFQaHA3R0JGREx6WnQ5SkdOdWtucTM?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "ICT-Online.ru"
+          "sourceName": "Sostav.ru"
         }
       ]
     },
@@ -209,7 +209,7 @@ export const liveMarketSnapshot = {
       "companyId": "neiry",
       "companyName": "Neiry",
       "sourceCount30d": 3,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 1,
@@ -242,23 +242,17 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 4,
-      "sourceCount7d": 4,
+      "sourceCount30d": 3,
+      "sourceCount7d": 3,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
-      "latestTitle": "«Яковлев» внедряет ИИ-видеоаналитику NtechLab на заводе SJ-100 в Комсомольске-на-Амуре - Runet.news",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
-      "latestSourceName": "Runet.news",
+      "latestPublishedAt": "Wed, 02 Dec 2026 18:01:17 GMT",
+      "latestTitle": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
+      "latestSourceName": "AKM.RU",
       "sources": [
-        {
-          "title": "«Яковлев» внедряет ИИ-видеоаналитику NtechLab на заводе SJ-100 в Комсомольске-на-Амуре - Runet.news",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
-          "sourceName": "Runet.news"
-        },
         {
           "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
@@ -273,7 +267,7 @@ export const liveMarketSnapshot = {
         },
         {
           "title": "Медиа - Новости - ИИ-видеоаналитика будет использоваться при создании российских самолетов - Ростех",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1g4TnRCcHRJc3BQeXRBN1hOdlh0YzFiZ0JYNWV1VDVHYnRvOGFEUEJKdnlQR1ZwenY2MEIyUERJWG00aUlHejFvU1AySkNPYi0tdnVub2ZCaTN1eTREczNfd2hhNUhUNW5Jd2tGU01Fc3F4N3MyaXk5VkFSUXJ5T0JRemtlY1REWjJ0TVBzR2djUzVfSmJyNnZWMlVhdldBMWdqQQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZE1ESEhVdHpBZjdha1hlczVmTWtGWkdDVnNXaWhJZ0NZZE13QzJfMEVqRHFZOWNtNnJ4RncyQUlYdE9WeEFlNExDYlBvSWhQaTRHeE9MY2xaVFZhcFp5eHNibGNoWVBHSWxhSVRJVWx4enp4bHFwZEQ2NmhwUXRGV0ZhNkE4ZEEyOWlHS09BQkJ3X285Mm9pQWRFbVNLZEtMLUlqdFZ5YV90QQ?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 06:04:08 GMT",
           "sourceName": "Ростех"
         }
@@ -283,22 +277,16 @@ export const liveMarketSnapshot = {
       "companyId": "piklema",
       "companyName": "Piklema",
       "sourceCount30d": 4,
-      "sourceCount7d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 01 Dec 2026 02:12:00 GMT",
-      "latestTitle": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+      "latestPublishedAt": "Mon, 30 Nov 2026 12:31:35 GMT",
+      "latestTitle": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
-        {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 02:12:00 GMT",
-          "sourceName": "prospect.com.ru"
-        },
         {
           "title": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
@@ -310,6 +298,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5yUEx1ZEYtS0tDbWMzc3o3bDNOcjZUR1FaOW05b1Rvd2hUeTFGeFh3ZS0wOUNwS1UyaGlEbWM5cVp5QjdjT2h4MVVyeW01NjBWR1IzeTZiVlNkSUp0Y210c0x5QmR5QnpPQ0VGcU9kMHhYQy14UjI2N1RTNGhqLS1JVHhxT0YtZkE?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 11:03:39 GMT",
           "sourceName": "dprom.online"
+        },
+        {
+          "title": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
+          "publishedAt": "Mon, 23 Nov 2026 04:00:00 GMT",
+          "sourceName": "Форпост Северо-Запад"
         },
         {
           "title": "Piklema и Горный университет договорились о сотрудничестве - RUБЕЖ",
@@ -750,7 +744,7 @@ export const liveMarketSnapshot = {
     "gradius": {
       "companyId": "gradius",
       "companyName": "Gradius",
-      "sourceCount30d": 3,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -772,6 +766,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CYWI2c2puWFdGcUc4XzNZMG91SDE2X1J1eVhHaWxQa2Vja29lX0FsOVAtYkZjNU1pN2xMM0FkVFBzUzFhamZGc0k4MG52eHhSWURKRTZGd2MzbVlEd3Z1cGxVZk9Odw?oc=5",
           "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
           "sourceName": "www.innov.ru"
+        },
+        {
+          "title": "Gradius сообщил о более чем 1200 рекламных кампаний в ИИ-сервисах - CNews.ru",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0hrZ2cyd2UxQzBmdW9BQmZ6eERvT3AzZGZ1NDJCUFpMTmM0enFmMjZLMXlEcGhmeFJhZXBQOHZrLWlGZ0o4WlEzc0VsNjVnNWN2Q0hCVWprMkFLRExtVm11QXNveVdNUlU5N3pnSzBIbXpxY2JOWkZkaWRKLTZKMG9aVjU?oc=5",
+          "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
+          "sourceName": "CNews.ru"
         },
         {
           "title": "«Билайн Adtech» и Gradius договорились о сотрудничестве в сфере рекламных технологий - Sostav.ru",
@@ -966,24 +966,17 @@ export const liveMarketSnapshot = {
     "nexara": {
       "companyId": "nexara",
       "companyName": "Nexara",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 1,
+      "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "latestTitle": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
-      "latestSourceName": "SecurityLab.ru",
-      "sources": [
-        {
-          "title": "Скачали свежий сканер безопасности с GitHub? Поздравляем, троян запустился ещё до компиляции проекта - SecurityLab.ru",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yQ05paVdOX0lTaUdYUDlMZDBsREZqYmM1UUZFWkFHa0QxSFMzQnZFbUR5QTZoR0hLSGtPUF95ZC1QdTVnanlFTnl3Nk5wTlAwdVFOZg?oc=5",
-          "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "sourceName": "SecurityLab.ru"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "pitchy-pro": {
       "companyId": "pitchy-pro",
@@ -1320,12 +1313,12 @@ export const liveMarketSnapshot = {
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
-      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду - Хабр",
+      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
       "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
       "latestSourceName": "Хабр",
       "sources": [
         {
-          "title": "После хайпа ИИ‑агенты оставят рутину коду - Хабр",
+          "title": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
           "publishedAt": "Sat, 28 Nov 2026 14:33:53 GMT",
           "sourceName": "Хабр"
@@ -1395,26 +1388,26 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 9,
-      "sourceCount7d": 6,
+      "sourceCount7d": 7,
       "fundingMentions": 1,
-      "dealMentions": 0,
+      "dealMentions": 1,
       "launchMentions": 0,
-      "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 04 Dec 2026 06:29:52 GMT",
-      "latestTitle": "Натиск на укрепрайон и охват: зимние сюрпризы на Запорожском направлении - ВК Пресс» Краснодар",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0Q2cEtUelczMHdnLVZXbGNIZ290VFREOGZwSU92XzY4TFlMRkRuYnlXYWp4S09GWU96LVdGZXZ3b2hZeVhSZmd4TENZQUlDN2d0YTMtUlIxWEh3VncwVUJIb1ltZzhNNlZPRXl2R2xjdmR5NnR3cFAtWVZiX3BocWJhUHdrRENwcGVHZExGSUJrcVRyNUxRRm1IdmNfbE5wd2hOcmozX2QwTkUydGhEaTBrQQ?oc=5",
-      "latestSourceName": "ВК Пресс» Краснодар",
+      "tractionMentions": 1,
+      "latestPublishedAt": "Sun, 06 Dec 2026 09:17:15 GMT",
+      "latestTitle": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты - Хабр",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ed2tpQ1F2eHduUXAzTGVyb3FEOVdfeVdUamxzaUxvbTh5T1hqWkNpcGtCUDhfSHdIUlQ1cDEyTERIQ1h0UmJEaGpRS1dUUdIBWEFVX3lxTE5PbVJfaXNxMF9BX3NtRkVYZ203SXAwN0NyWWFHcnplWlZCWEtMa25XeXhST3dRYlZfdTBDOVRBSS04UjM0c0oyeVBwcGkzN2VQVDloMGphZ3A?oc=5",
+      "latestSourceName": "Хабр",
       "sources": [
         {
-          "title": "Натиск на укрепрайон и охват: зимние сюрпризы на Запорожском направлении - ВК Пресс» Краснодар",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS0Q2cEtUelczMHdnLVZXbGNIZ290VFREOGZwSU92XzY4TFlMRkRuYnlXYWp4S09GWU96LVdGZXZ3b2hZeVhSZmd4TENZQUlDN2d0YTMtUlIxWEh3VncwVUJIb1ltZzhNNlZPRXl2R2xjdmR5NnR3cFAtWVZiX3BocWJhUHdrRENwcGVHZExGSUJrcVRyNUxRRm1IdmNfbE5wd2hOcmozX2QwTkUydGhEaTBrQQ?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 06:29:52 GMT",
-          "sourceName": "ВК Пресс» Краснодар"
+          "title": "YouTube полностью отключит выплаты авторам ИИ‑треков и урежет им охваты - Хабр",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ed2tpQ1F2eHduUXAzTGVyb3FEOVdfeVdUamxzaUxvbTh5T1hqWkNpcGtCUDhfSHdIUlQ1cDEyTERIQ1h0UmJEaGpRS1dUUdIBWEFVX3lxTE5PbVJfaXNxMF9BX3NtRkVYZ203SXAwN0NyWWFHcnplWlZCWEtMa25XeXhST3dRYlZfdTBDOVRBSS04UjM0c0oyeVBwcGkzN2VQVDloMGphZ3A?oc=5",
+          "publishedAt": "Sun, 06 Dec 2026 09:17:15 GMT",
+          "sourceName": "Хабр"
         },
         {
-          "title": "От охвата к посещениям: кейс «Особняка-Небылицы» и Kokoc Performance - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93YWRtdm1tcVJKUDNJaWtyd2xRX0NUb0ZDUC1NZ1ZHdE5yVnI4aFpOZEwtZHpFak1SNFl3U01ZUjJSMHlpaVd6SjhWUUtNRVBBRVFv?oc=5",
-          "publishedAt": "Thu, 03 Dec 2026 09:35:48 GMT",
+          "title": "Как ИИ сериалы и мультики превращают охваты в клиентов, а не просто в лайки - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mVjg3dHZBZDNNbUozc3MzQjl1UXdTS2c3WXlnTlhUTl9KUThOSUU4NUU2WWlaaHNtM2ZUVXp2MXFoMnFwNEIxQlFRREFqVGRudkE?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 07:44:17 GMT",
           "sourceName": "Sostav.ru"
         },
         {
