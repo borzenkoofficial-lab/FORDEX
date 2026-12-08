@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-08T05:50:21.231Z",
+  "generatedAt": "2026-12-08T17:18:25.322Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -106,53 +106,53 @@ export const liveMarketSnapshot = {
     "iskra": {
       "companyId": "iskra",
       "companyName": "ISKRA",
-      "sourceCount30d": 9,
-      "sourceCount7d": 9,
-      "fundingMentions": 0,
+      "sourceCount30d": 10,
+      "sourceCount7d": 10,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 08 Dec 2026 04:54:47 GMT",
-      "latestTitle": "Первые итоги продаж LADA Azimut: сравниваем со стартом Vesta и Iskra - Лада.Онлайн",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNngtVVV1UjRMTF9RZmZyc0VqWlc2ZzAzR0VRWUtZUGZuM0p3MFI2b3lyMlpKVnJ2TUZpWkUtX1c0NUM5bF82WG5KSDBTY3RfTi1KLWk5b2VrQWNVZzdtSHVZWDN4UWlEWFdLNnZoQ3M3Q25WYjhyeDl6WFhOb19PaUJodFc2YlA3dnNyb1pRaDJ0YVdKdTNQYndmUEFPa19BdzUyWi1JV2RYZXhKVHRzN3dKMUEtZjZwY19XTnQybUltMnRxY0tEdlAtUnByZEhO?oc=5",
-      "latestSourceName": "Лада.Онлайн",
+      "latestPublishedAt": "Tue, 08 Dec 2026 14:48:30 GMT",
+      "latestTitle": "Моторную гамму седана и универсалов Lada Iskra пополнил двигатель от Azimut - КОЛЕСА.ру",
+      "latestUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamtWSTNtMzc4ZlFXc0VuODBBZ3MyalNZZ2JSV0R2X1hseTJsU3NESlItTTIwVHQxQVh0S1lRSEtqa014aEhYQWR0X3BKWGw3R3ZiSW1VWG1RaEZPcVRBS3duNXRfR0R4RGdiSlVzazZ6LVluX1ZqWFgweFY3T3NpdUFuRS1ULW9yblZYUFVGVTJ6bWhINUhoWU0xenZsNC1VYnZ6SA?oc=5",
+      "latestSourceName": "КОЛЕСА.ру",
       "sources": [
         {
-          "title": "Первые итоги продаж LADA Azimut: сравниваем со стартом Vesta и Iskra - Лада.Онлайн",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNngtVVV1UjRMTF9RZmZyc0VqWlc2ZzAzR0VRWUtZUGZuM0p3MFI2b3lyMlpKVnJ2TUZpWkUtX1c0NUM5bF82WG5KSDBTY3RfTi1KLWk5b2VrQWNVZzdtSHVZWDN4UWlEWFdLNnZoQ3M3Q25WYjhyeDl6WFhOb19PaUJodFc2YlA3dnNyb1pRaDJ0YVdKdTNQYndmUEFPa19BdzUyWi1JV2RYZXhKVHRzN3dKMUEtZjZwY19XTnQybUltMnRxY0tEdlAtUnByZEhO?oc=5",
-          "publishedAt": "Tue, 08 Dec 2026 04:54:47 GMT",
-          "sourceName": "Лада.Онлайн"
+          "title": "Моторную гамму седана и универсалов Lada Iskra пополнил двигатель от Azimut - КОЛЕСА.ру",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQamtWSTNtMzc4ZlFXc0VuODBBZ3MyalNZZ2JSV0R2X1hseTJsU3NESlItTTIwVHQxQVh0S1lRSEtqa014aEhYQWR0X3BKWGw3R3ZiSW1VWG1RaEZPcVRBS3duNXRfR0R4RGdiSlVzazZ6LVluX1ZqWFgweFY3T3NpdUFuRS1ULW9yblZYUFVGVTJ6bWhINUhoWU0xenZsNC1VYnZ6SA?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 14:48:30 GMT",
+          "sourceName": "КОЛЕСА.ру"
         },
         {
-          "title": "Представлены новые автомобили скорой помощи на базе Lada Iskra и SKM - Авто Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSU1LUVg5RjR1elZ2N2xsMlAtcTF4MmNwZURDX0lnYy10d25mN1hsb0hKVEV4QktZMDBNdmtWejBnM2JHMGV3cmp4ZXFnZzRoVHdMeXBJV0I2M2JyeWtsSE0wSXNQYkRvNUFFZFAxeFdLMnFLNF9OOGFMdGsxN25yb1hwMG1IbktXbnNiQ2ltNFlJTzZzeVJDT29qQlVrcU5RcllBbWVMNlctQQ?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 12:30:02 GMT",
-          "sourceName": "Авто Mail"
+          "title": "От 1,35 млн рублей: стартовали продажи обновлённой Lada Iskra - iXBT.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2tGZjcyWkR6MkU0SWdWdnlMOVhqSzBrMkhXM2dSbW9GWkE1YmNYeWJfRURPLUZQaXhLWURfc1h3ZFdHTXh1MTE2R01aWTBUNzBuME5sZmVtR2YtNFU5U2dIVU9OMWVSdTlNWGp5LUdZOVRCTWdRQUY2a1VMNnh3MEhVVkFPM0RuM2pwOGdabjMzVndOR0V4NjB30gGfAUFVX3lxTE94NlZleTRSSEw5N004eURoZDhzSVItYXlPazFGb2hYRTVzWWFMS2JuYUF3X25ncGY2T2FPYUN0UmxFalc5VFpqa2w3OHV2bUdoeHZLS3RqcUhfQ1hlcjJMQ0JYdlVDQ19uOGtvb0U0Zm4xdWZDanRuX2I4dXVMQkYyLTF6Q01JZjRCSGk1cHdNc204OTZRSW51a0J6OVVqRQ?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 11:56:43 GMT",
+          "sourceName": "iXBT.com"
         },
         {
-          "title": "На базе Lada Iskra и китайского Maxus создали новые автомобили для медиков - TKS.RU",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOWNxSTZFSG5Vb1NLTi14c1hMWUhMbDhBUnFSdUVOR1k0S0hTbDh5Yy1TN3ZsZ21tODNFcVllNXJsWEVqWHI4MzFVWEtYQ1lfd1JmZkdBWEt1YWFWRlpHZUtGV2k2dEJZX2hwRWhPNV82V19kUVQ4eTFLd1UyaHMyQ0JTckstdFROVFdtVzVaUm91dk1ETmlmZVM1NXZ4ZklvMFotUFNFS0ZMVF9DVWFjR0FKU3ZCRGZxaDFKSzR3?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 11:34:34 GMT",
-          "sourceName": "TKS.RU"
+          "title": "Lada Iskra стала мощнее: АвтоВАЗ раскрыл цены на версии с новым двигателем - Южный автомобиль",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcGZhcldqcHRNbEZlTDJSdkI3ZVNLYlN6OFdFakJ5czA2VVNXQkk1MTJoTTVScFZZTmYyaUtTVlpsZy1iSkRpLUV1cURQc0NzSDZqd0hUQi1FR2pOYnZZeVo4YUx4dlVLQkxKRV9nSWlCN21xUy1Jcnh0OWp1RFU0bTlqNUZwd3B5QkE?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 11:01:49 GMT",
+          "sourceName": "Южный автомобиль"
         },
         {
-          "title": "Три новинки на одном стенде: LADA Iskra KUB и спецавтомобили SKM - За рулем Кубань",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkI0N0J3c3cySW1wb0syOGFPQzZnQ3RKZU1XR0o0ODVFLXUxTG84ekdSQzBseVNHM2VWUUhheFVyeS1UeDJmQ0V4bXp6VE04RVdUNVMzTThhbXpaY29qT3NFTy04MXFOc3BsVlVpQ3RkdFVTUlFPV2pxRXdIYXdHMmtlQ1hoaGsxbWJTN3NFZ1dLNEtwT3ppLWxiMnc?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 10:04:00 GMT",
-          "sourceName": "За рулем Кубань"
+          "title": "LADA Iskra получила новый мотор и дополнительные опции - Аналитическое агентство АВТОСТАТ",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53cG4waEE5TFR6ODJrUVppTjJ3YmNVaFF2Y1dDVWl2aDAyY0lDaUJzTnh4T0NjZWVUWUZ0UGtWdzhFNElueDlkWTNSMA?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 10:29:12 GMT",
+          "sourceName": "Аналитическое агентство АВТОСТАТ"
         },
         {
-          "title": "АВТОВАЗ покажет новые машины скорой помощи на базе LADA Iskra и SKM с необычными возможностями - Новости Тольятти",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdHVmblBfcWpTa0VvZ0dMMWNVMFE3WGxBcWVjT1VoM0dLcEE0ekdWNjAtMTlvdU5fX0RsRmRuMk1VdFRkQk94S1RPVHlQQzFMRm1kejllRFhSbWlLYnEyWUVQWkxoa3RsSVJDVlRZcGxPUjNTOG5CZUZlbDNnZ085eTBoY3NFMzRnMllGcTZuYzR4bzBILXdpelpJd1ozdUJlaDFBd0pGTGRxTkppMjRsblA3WHU0bTA1eWI4T2hLbGV1QQ?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:44:47 GMT",
-          "sourceName": "Новости Тольятти"
+          "title": "Скорая на базе Lada Iskra и SKM с бронекапсулой: какие новинки показали на выставке «Здравоохранение» - 5 Колесо",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeGVpT2lpOTY3WkNtTVdXbVlWTXF0T3BBQkc4enBrTVdtUEs4ZV9TeHlLMHdNV3M1T1M0U0dxVTE5RDZ2a0JqanBwMmFMUW5lQkhhQk1SeGhIMUZCUGk1ZUw3ZENtVEhQbHJSM0RoS01iM2t2T1JPUFB5UmJxQzhkbG9UMHktanZiM0xnQi12WmRaNV83ZGZLcDUxbVAtMUtKMFU1eEM4Zzh3aXJMZlBKUEtSQWlUbzltYV8tX2dmVGxHYlhrN3ZlRGpxYm1XM2pBM3c3Y2FfNWhFQl95NU5YN2IxcGjSAeQBQVVfeXFMTnhlaU9paTk2N1pDbU1XV21ZVk1xdE9wQUJHOHpwa01XbVBLOGVfU3h5SzB3TVdzNU9TNFNHcVUxOUQ2dmtCampwcDJhTFFuZUJIYUJNUnhoSDFGQlBpNWVMN2RDbVRIUGxyUjNEaEtNYjNrdk9ST1BQeVJicUM4ZGxvVDB5LWp2YjNMZ0ItdlpkWjVfN2RmS3A1MW1QLTFLSjBVNXhDOGc4d2lyTGZQSlBLUkFpVG85bWFfLV9nZlRsR2JYazd2ZURqcWJtVzNqQTN3N2NhXzVoRUJfeTVOWDdiMXBo?oc=5",
+          "publishedAt": "Tue, 08 Dec 2026 10:00:22 GMT",
+          "sourceName": "5 Колесо"
         }
       ]
     },
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -180,12 +180,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXNQbVI2ZHkxcjhBLVBPTnFlcmwwZU05cmhHMWlfRVVuY2N1RjBFYnRhMFVZZnJoN2VRQUJ2WExROEEzbmtINUV1YWdULXR2WG9mZ1ZoVUlRU0Y4YjdKYkpKT292NlZOZDJiNEQxZVduUEFBeEs3aG5XSGFQaHA3R0JGREx6WnQ5SkdOdWtucTM?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Продюсер Conversations Екатерина Мошкина о зимней конференции по AI: что обсудят 2 декабря и кому она будет полезна - PC Week/RE",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SjZNenNHb2x4bFBVWWszdC1XWTdGWFdIdHBidU12ZDh1dGN6d1RtSlJOV29xYm4yOGtoNEpFME1ENEkwX1FrZHAxZml4Ykl4VjhzSmYzbHFGVzN2NUxkMFVQNDJ4N05pektv?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "sourceName": "PC Week/RE"
         }
       ]
     },
@@ -240,7 +234,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Российская Neiry запустила сервис аэросъемки с помощью голубей-киборгов - INVOLTA TECHNOLOGIES",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUVOMU15NWZuRzhUWGc0UHdfNm1JeXdVRWRUZEJkMGZrN29zS0ljN0VOQmY5NG1VNDQtOXBMc0ZZbzR4d0JKLVM4Yk1KT1c4dE9UYnBxWWR4azg0TUIxUEhxS3doTVZ6U2RZeHEwU21kUE55ZS1XX0pJcFBrX0JENmJJaHdWYjgyTTJSUU9ja3pHS0lnZXU5VVpYUXNpUkJ5aGJmTzEyZGd1a3VxbldxMEtQNUc?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 03:19:00 GMT",
+          "publishedAt": "Fri, 04 Dec 2026 15:31:25 GMT",
           "sourceName": "INVOLTA TECHNOLOGIES"
         },
         {
@@ -300,23 +294,17 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 01 Dec 2026 02:12:00 GMT",
-      "latestTitle": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+      "latestPublishedAt": "Mon, 30 Nov 2026 12:31:35 GMT",
+      "latestTitle": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
-        {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 02:12:00 GMT",
-          "sourceName": "prospect.com.ru"
-        },
         {
           "title": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
@@ -1087,24 +1075,17 @@ export const liveMarketSnapshot = {
     "qmonitoring": {
       "companyId": "qmonitoring",
       "companyName": "QMonitoring",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
-      "fundingMentions": 1,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
-      "latestTitle": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
-      "latestSourceName": "Агентство стратегических инициатив",
-      "sources": [
-        {
-          "title": "Девять технологических брендов «Знай наших» получили инвестиционные предложения на общую сумму 763 млн рублей - Агентство стратегических инициатив",
-          "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBpcVh1SVVuRDFqTVFfWkJvNm90amlYUW1fbnNpNnp6X2JQbzB3WklPSnJYTUY2VHN5WDBnX29acw?oc=5",
-          "publishedAt": "Mon, 09 Nov 2026 07:12:09 GMT",
-          "sourceName": "Агентство стратегических инициатив"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "readabee": {
       "companyId": "readabee",
@@ -1130,7 +1111,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 05 Dec 2026 01:30:28 GMT",
+      "latestPublishedAt": "Mon, 07 Dec 2026 06:55:14 GMT",
       "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
@@ -1138,7 +1119,7 @@ export const liveMarketSnapshot = {
         {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 01:30:28 GMT",
+          "publishedAt": "Mon, 07 Dec 2026 06:55:14 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1448,9 +1429,9 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
-      "sourceCount7d": 7,
-      "fundingMentions": 1,
+      "sourceCount30d": 7,
+      "sourceCount7d": 6,
+      "fundingMentions": 0,
       "dealMentions": 1,
       "launchMentions": 0,
       "tractionMentions": 1,
