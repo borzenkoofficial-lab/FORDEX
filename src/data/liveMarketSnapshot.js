@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-18T08:56:40.113Z",
+  "generatedAt": "2026-12-18T15:30:05.459Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -107,16 +107,22 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 4,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 17 Dec 2026 05:45:00 GMT",
-      "latestTitle": "В МО Сербии отрицают, что Prva Iskra был перегружен: использовались только 59% складов - Дзеркало тижня",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjJxelZkejJQcjVYQmVQQVhFQ19LeGdVR2g5aUNHUjZjUDdqUmYxSVBtT1FBZnU0YVBidnNFbDlmZnBKcmx2d2JnZUlsZFhObndqSFBTS3dBMEduQWlpb29fcmdWOUNjUFVVN29GeGV6eWxMNFV3TW8zSTFxc3I5b0l5Rm1MeEtlZWE3TW1kek4xNGtldmk0S0RPYzJjUDQzbUlxdDFtaW9lOWVjNDB1MXB5aDRhTnd3ZVJCTm1wVmx5c0s3Y1JqdVMyRUg2dW02eVNoaHB3?oc=5",
-      "latestSourceName": "Дзеркало тижня",
+      "latestPublishedAt": "Thu, 17 Dec 2026 07:42:18 GMT",
+      "latestTitle": "АВТОВАЗ рассказал, как работает штатный автозапуск на LADA Iskra - Лада.Онлайн",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVkwUHRJeDVJMHJfUGZPUDA2VEM2R1V0ZV9KdHlhWDFhNzJCbUxCdDhsb3V5cGR1SWRPdGNLcnVLQVExY1lHR2Y1U0xlUmZuTjJndjlQdndLbXRndWpjSDZIVUtVMmhKZ1VZSmRaQWtZXzhKSlNNZ3NIOWZfaUNlREh3MWhLRmRkQVFTcmVHWkJ0QjR2M1JhVXppeGhrUXJKc04yemRpaXJpcExzd0dRYmtFX3RpaXhIVXR3b00yZ0tMTGs?oc=5",
+      "latestSourceName": "Лада.Онлайн",
       "sources": [
+        {
+          "title": "АВТОВАЗ рассказал, как работает штатный автозапуск на LADA Iskra - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVkwUHRJeDVJMHJfUGZPUDA2VEM2R1V0ZV9KdHlhWDFhNzJCbUxCdDhsb3V5cGR1SWRPdGNLcnVLQVExY1lHR2Y1U0xlUmZuTjJndjlQdndLbXRndWpjSDZIVUtVMmhKZ1VZSmRaQWtZXzhKSlNNZ3NIOWZfaUNlREh3MWhLRmRkQVFTcmVHWkJ0QjR2M1JhVXppeGhrUXJKc04yemRpaXJpcExzd0dRYmtFX3RpaXhIVXR3b00yZ0tMTGs?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 07:42:18 GMT",
+          "sourceName": "Лада.Онлайн"
+        },
         {
           "title": "В МО Сербии отрицают, что Prva Iskra был перегружен: использовались только 59% складов - Дзеркало тижня",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjJxelZkejJQcjVYQmVQQVhFQ19LeGdVR2g5aUNHUjZjUDdqUmYxSVBtT1FBZnU0YVBidnNFbDlmZnBKcmx2d2JnZUlsZFhObndqSFBTS3dBMEduQWlpb29fcmdWOUNjUFVVN29GeGV6eWxMNFV3TW8zSTFxc3I5b0l5Rm1MeEtlZWE3TW1kek4xNGtldmk0S0RPYzJjUDQzbUlxdDFtaW9lOWVjNDB1MXB5aDRhTnd3ZVJCTm1wVmx5c0s3Y1JqdVMyRUg2dW02eVNoaHB3?oc=5",
@@ -136,12 +142,6 @@ export const liveMarketSnapshot = {
           "sourceName": "Авто Mail"
         },
         {
-          "title": "Лада Искра с новым мотором, рекорд Xpeng и возвращение Инны Кондаковой - За рулем",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUX2J2NEJOaEFmZnhIZWI3dGp1b2ZFbmVJTllUWEVSOUcwcXpTcHducmxVaVZmV1Eyc0FNOW5BeHVKOWZycUY1dDFjeVNLblQ1bFczMHViak1BNmdwSFJyU3hOaTk4Sm5KYlo3U0R1S2x0cjR3bnfSAXtBVV95cUxQd0hWN1IwUkl0dHhmNS1OR29Icjk5UVhfaTdDXzZ0UzFOSjBxMUcyS1kzcnpaYXh4Y19mN05kNFZXUy1lRU1COE40bFVGWXZua2ZiVHhzX3pYc094YW5qWDhpWWhvakQ5T3lITTVjbF9lM3hWYWd5aEpVX1k?oc=5",
-          "publishedAt": "Sun, 13 Dec 2026 08:54:53 GMT",
-          "sourceName": "За рулем"
-        },
-        {
           "title": "Минюст признал иноагентом школу журналистики Iskra.media - Эксперт",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHVhZWV6UGdOTkZoU3YxS3FXMDQxTDB3QldSTi1QWENuYmFGcTZaQlc2M2U5QWhBaklmLVgxbGFGTGgxOTMxMHdNbHJlNnlBZUZmUGIwRThucjJ4d0pURG5KOVl3UGY5ZmJjUkpjN1hMZXFmLVJiRmJGU1BiTTNKOVpSTWZvV2Rq?oc=5",
           "publishedAt": "Fri, 11 Dec 2026 14:48:00 GMT",
@@ -152,7 +152,7 @@ export const liveMarketSnapshot = {
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -174,12 +174,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTlnQmFPZGJfT0htb2M4LUU4UVl2QTBuUEx0OVRacUpqNTI5TW93bmFlZnc4VzdiUUlXbWNqWlI1ZEpncmd2cmtid1pXblBlT2toZjY2VDZWZWVpTlNNSmtjWWFxQm9vSGFrdTFtekRYZHRCVTdpcDN0Wm95TzE4NWJkVk40cTFKTy01a1RWOU9fR3VNRHc5WVllYnBjWkhPMWh0MFF6LUpRYVBPOWt5LQ?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
           "sourceName": "Компьютерра"
-        },
-        {
-          "title": "Just AI открыл командный доступ к Jay Flow - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXNQbVI2ZHkxcjhBLVBPTnFlcmwwZU05cmhHMWlfRVVuY2N1RjBFYnRhMFVZZnJoN2VRQUJ2WExROEEzbmtINUV1YWdULXR2WG9mZ1ZoVUlRU0Y4YjdKYkpKT292NlZOZDJiNEQxZVduUEFBeEs3aG5XSGFQaHA3R0JGREx6WnQ5SkdOdWtucTM?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "Sostav.ru"
         }
       ]
     },
@@ -228,7 +222,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Российская Neiry представила голубей-биодронов - Techora.ru",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdE5NUkYtOEJoQ3lfc0d3ZlRzX3ZSU3VIT2JJNFhsTHBrSjNSZTgtdnNQZ3JnN1hpRFNJT0lNS0pjZ0VfeXJKUEM5QzFpeG5xYV96M3h0ZW9wQ2FvbzlCSzVJQlF6aWVyNE5vMjBRSVJUT0ZJZXdEelNjOVdrRi03RmlEdHFheEJWUnc?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 05:11:25 GMT",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
           "sourceName": "Techora.ru"
         },
         {
@@ -448,24 +442,17 @@ export const liveMarketSnapshot = {
     "targetai": {
       "companyId": "targetai",
       "companyName": "targetai",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 25 Nov 2026 11:52:00 GMT",
-      "latestTitle": "Роботы-собаки патрулируют аэропорты Актау и Атырау: что показали в КБТУ в день 25-летия - Liter.kz",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXVycnFDUkktbDNudEVQak1XRUhlNGpiSWI3Q2E1MTczbHlZVVJIWXZScm9SazJkNGRkSk0xSmp4OVZsTmg2emRMblB5aXh6MFZIc2JTSDBDVVFFblBmTXhReVlPejJmdlY4WHl3cHBocnFkRG5QSkZmZHRBZzdDTGhjUUFOSmFod2lEZHRwb2s1NDFNMG1pZXdoeVc1VHpucFJfb09JN3dMVFdWemlTMTZwYmpudXNf0gG-AUFVX3lxTFBCMlpkUGxyUE9NSXFrcDZoZTdyVGhzUnZpZzY3ZGpxdTg2WlVXUUZUS1d1b0FSc2lHcXJEcmRTVDRreWZqX3VwMS1lZHJLX2VJaE9NVzJiV0Vfb0dERmYzUUpyRnZtOXR0Q0gtSThUMUlVM2FVMGxaY0lMcndnV2FPcVZWeXd6a2VBbG1zWWN0b1pTRUVsY3NtZ3lnYkhJbTdQVWlKek1lZ3NlQXdYQXZFbHhYRFlINGtmSlpJV2c?oc=5",
-      "latestSourceName": "Liter.kz",
-      "sources": [
-        {
-          "title": "Роботы-собаки патрулируют аэропорты Актау и Атырау: что показали в КБТУ в день 25-летия - Liter.kz",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXVycnFDUkktbDNudEVQak1XRUhlNGpiSWI3Q2E1MTczbHlZVVJIWXZScm9SazJkNGRkSk0xSmp4OVZsTmg2emRMblB5aXh6MFZIc2JTSDBDVVFFblBmTXhReVlPejJmdlY4WHl3cHBocnFkRG5QSkZmZHRBZzdDTGhjUUFOSmFod2lEZHRwb2s1NDFNMG1pZXdoeVc1VHpucFJfb09JN3dMVFdWemlTMTZwYmpudXNf0gG-AUFVX3lxTFBCMlpkUGxyUE9NSXFrcDZoZTdyVGhzUnZpZzY3ZGpxdTg2WlVXUUZUS1d1b0FSc2lHcXJEcmRTVDRreWZqX3VwMS1lZHJLX2VJaE9NVzJiV0Vfb0dERmYzUUpyRnZtOXR0Q0gtSThUMUlVM2FVMGxaY0lMcndnV2FPcVZWeXd6a2VBbG1zWWN0b1pTRUVsY3NtZ3lnYkhJbTdQVWlKek1lZ3NlQXdYQXZFbHhYRFlINGtmSlpJV2c?oc=5",
-          "publishedAt": "Wed, 25 Nov 2026 11:52:00 GMT",
-          "sourceName": "Liter.kz"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "visionlabs": {
       "companyId": "visionlabs",
@@ -504,7 +491,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 18 Dec 2026 08:27:38 GMT",
+      "latestPublishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
       "latestTitle": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
       "latestUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElJQVpkTmFpeWZQOFp0X1ZzT0U5aHJ5ZmdodTRzU0lQRXVvN04zNU9Zc3RQY3pReUszMjdPR3pPeFZGZDRUMTdlTFJfcjVTam8wOUF5MTlLazg2aV9FZV9EVzI0VnNFQ3AwMV85U1Y3NXVtckJtcFNWVFZlSFpIZTVVNS1TLUREMmc0Q1Vn?oc=5",
       "latestSourceName": "Webiomed",
@@ -512,7 +499,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElJQVpkTmFpeWZQOFp0X1ZzT0U5aHJ5ZmdodTRzU0lQRXVvN04zNU9Zc3RQY3pReUszMjdPR3pPeFZGZDRUMTdlTFJfcjVTam8wOUF5MTlLazg2aV9FZV9EVzI0VnNFQ3AwMV85U1Y3NXVtckJtcFNWVFZlSFpIZTVVNS1TLUREMmc0Q1Vn?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 08:27:38 GMT",
+          "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -843,7 +830,7 @@ export const liveMarketSnapshot = {
     "health-hero": {
       "companyId": "health-hero",
       "companyName": "Health Hero",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -865,12 +852,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakZJQ3d5WV96clpJYmxSZzJLc09Ua1ppZkViRmsybzN3cUpTVUhkRGFDVmhnMHpQb1pLejJBZEh4SFZlSE03c0dGOTU2aDNTMmxlR1V0VjU3VHBCNEZWZVpWMjBTcW1pUF8zT0YxcVk4eXdrODdkYmdudmFmWjRDWk1NcnhyMF8zNzFlT0hsQ09wSDRVcVN5Tzc0WXc3QQ?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
           "sourceName": "Эксперт"
-        },
-        {
-          "title": "Челябинку признали одним из лучших молодых предпринимателей России - 1obl.",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTNLVTNkSHM5blVpZE9pQVlRek83bTBpQWF3aXkxY1BSREJnRkpPYTJ4RW91QnJLeHF6aDdBUExBMWszY0MxV2IyZV83RXUwUlBJSXBoSUgtemRzem5EaWR3dkQyc1IwZ2R0NEdrWjhDcVFLZGtJMHIyNmlOX29JUzFJWHVLeW82LTBCOHBjRVZBY0hEVnB2ZmdmTlp2WVBPZi1URnBfbVVlc2RIM05YVThBdw?oc=5",
-          "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "sourceName": "1obl."
         },
         {
           "title": "Аспирантка из Челябинска создала ИИ-сервис, помогающий понять результаты анализов - РИЦ «Югра",
@@ -971,7 +952,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 16 Dec 2026 21:00:43 GMT",
+      "latestPublishedAt": "Thu, 17 Dec 2026 21:00:43 GMT",
       "latestTitle": "ОТ РУЧНОЙ НАРЕЗКИ К КОНВЕЙЕРУ или: КАК Я ИСКАЛ АВТОМАТИЗАЦИЮ - Sostav.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVk12S3RxYlBuMU4wWjUwY0lYakxKYzlYcmZkUTR0a1hOX2c5S0VfN0Q4RzVNQUw3cWREQ1NnSkdQYzNWeVl4blZ4bHJFc2dIR25z?oc=5",
       "latestSourceName": "Sostav.ru",
@@ -979,7 +960,7 @@ export const liveMarketSnapshot = {
         {
           "title": "ОТ РУЧНОЙ НАРЕЗКИ К КОНВЕЙЕРУ или: КАК Я ИСКАЛ АВТОМАТИЗАЦИЮ - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVk12S3RxYlBuMU4wWjUwY0lYakxKYzlYcmZkUTR0a1hOX2c5S0VfN0Q4RzVNQUw3cWREQ1NnSkdQYzNWeVl4blZ4bHJFc2dIR25z?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 21:00:43 GMT",
+          "publishedAt": "Thu, 17 Dec 2026 21:00:43 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1301,7 +1282,7 @@ export const liveMarketSnapshot = {
       "companyId": "wikibot",
       "companyName": "Wikibot",
       "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 1,
       "launchMentions": 0,
@@ -1462,11 +1443,17 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 16 Dec 2026 08:57:51 GMT",
-      "latestTitle": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
-      "latestSourceName": "Sostav.ru",
+      "latestPublishedAt": "Thu, 17 Dec 2026 10:01:00 GMT",
+      "latestTitle": "YouTube сохранил аудиторию в России: видеосервисы усилили борьбу за зрителей - Версия - versia.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBfTVhKVUs3bGJjSF81eWFhQ1Q1TC1RTWNjaGNFZzZlbDJncE5ES0NyN2FxUFRTSmFJVWtzbFBBVVJxOGZ4aUpfQ0F6UjByQlItdFF4cHpSajh1d0xzeXVQc2s1M3BXUDNrWUdfSkFnMElaWFdacGRVcTl0S2xpTlhsV0xoN2lPVGYwcTUzendrbW10ZkNEctIBngFBVV95cUxNZkxzS284bWU1T3JobHFSbmV6ZEJkcE9VZVRtYVBlSVJWSFJodk9vdDF3U0tjUWlacXA5U010b29OUEJNTVA5MHBCaWhEblVyWXQwNk9VdWRPdzFZS1pKTVFoanR2cFBRLWVST1c0QmxNN19Bb1ZUOTU2YXZxTUp4WTFpU1BsTkhrc09wS0xycjNzaVFudnJFMk1aWUhqZw?oc=5",
+      "latestSourceName": "versia.ru",
       "sources": [
+        {
+          "title": "YouTube сохранил аудиторию в России: видеосервисы усилили борьбу за зрителей - Версия - versia.ru",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBfTVhKVUs3bGJjSF81eWFhQ1Q1TC1RTWNjaGNFZzZlbDJncE5ES0NyN2FxUFRTSmFJVWtzbFBBVVJxOGZ4aUpfQ0F6UjByQlItdFF4cHpSajh1d0xzeXVQc2s1M3BXUDNrWUdfSkFnMElaWFdacGRVcTl0S2xpTlhsV0xoN2lPVGYwcTUzendrbW10ZkNEctIBngFBVV95cUxNZkxzS284bWU1T3JobHFSbmV6ZEJkcE9VZVRtYVBlSVJWSFJodk9vdDF3U0tjUWlacXA5U010b29OUEJNTVA5MHBCaWhEblVyWXQwNk9VdWRPdzFZS1pKTVFoanR2cFBRLWVST1c0QmxNN19Bb1ZUOTU2YXZxTUp4WTFpU1BsTkhrc09wS0xycjNzaVFudnJFMk1aWUhqZw?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 10:01:00 GMT",
+          "sourceName": "versia.ru"
+        },
         {
           "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
@@ -1490,12 +1477,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWXN3bUt3TFozYU0yREVueEdjTFY0WU5VWG1xdENaMk1IdzFuMENraDVzQ0xyakZpY0xHQlI1U0IzVklsakZhaHlNWVg1dFphQmEwclBXdjhlQXk2cVNrY2JyYmV3U1VreWN4QnZQMV93cjhQSnpvbVVaSTNwLXVyYWtqQndnbzB4YWtsdWlfampIT2JFc3Y3QVpTQW5DV1EtZk9zQVRWbVFXeFlENXJiY2ZOeF80d1dVOTA2OUpEVl8yTkkzSG04SkU4VXhzWWRrVGNEMXJKSW5PSk1rc29Ma1pqUEJ1dmh4OFBBeTBZNjBpQWJYdzJKS21ncE1rYi1YVjBiOURncldoU0xQWjN3Ri1EM0RsNEpLTlE3NVlMeVl3STlYR1V6NExB0gGvAkFVX3lxTE5vMy1qWXdQUmR1andhT3RsMEttT25lMFZrMHM3dEdaY2NadV9VN00wbnhqUHhCZWNsVHd1UzhPM2RXY0RiaXo1OGxmUXRnX2JxQ19FU1pDZzhnS2Q3M0ZrYW1UMnNFSV9SLWhUb3B0czBhMzNaMHFsVUoxX3FsNzBURmZpdmRGenU5QkhKcHZrRkdfSkdFOUh3VXU4cEZDdWRxdTJvUkdINTlWaGl2RkdwTjN6elVhd2dXUU5kRmFPQTFSTVhDbVNteWdrc0FnX0dtUmJWbWdsV3dSLTdXYmRES1BoeDVrZTh2WTJwQnV0Z0tjenJnUzB6TmhEeGN2TXNtR1BjdXVDQ2pneWJPZmpFZGhaMG5FQXM0OUZCN2MyT1dMXzVraEcwcjROb2FzNA?oc=5",
           "publishedAt": "Tue, 15 Dec 2026 08:30:00 GMT",
           "sourceName": "Peopletalk"
-        },
-        {
-          "title": "Охват материалов выпускников ШГЖ превысил 4 млн - Этномедиахолдинг \"Дагестан\"",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40Ympra2tKYW9ZWWpYaHl1anpnbHQyRkpGRFhaSEZ3dFBEb04yR29saWlfOUtFbVA5MVV5NkVHaENIVDczRS01SHpoWFlKeGZkdmVnZXFXMlM0R0dGOXR6NVB3blpobzc2NTZPYzFKRkZBWGpIVUdnUlY5TlBsUQ?oc=5",
-          "publishedAt": "Mon, 14 Dec 2026 17:51:00 GMT",
-          "sourceName": "Этномедиахолдинг \"Дагестан\""
         }
       ]
     },
