@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-17T21:34:11.142Z",
+  "generatedAt": "2026-12-18T02:54:08.187Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -107,7 +107,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 7,
+      "sourceCount7d": 6,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -136,23 +136,23 @@ export const liveMarketSnapshot = {
           "sourceName": "Авто Mail"
         },
         {
-          "title": "Минюст расширил списки «иноагентов» и временных ограничений - Вёрстка",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTzRwemtOanlmWkxjTHhYTndVbzdjTnZUcnBSRnhiYl9xNUg4MWpoNXByM1NYeUlkYXExc2lGR1hjNWpoWEp3aHpxejUzeWt2dGpNSGxlMXdUT1Fhell6d3lNbnF1RGdqZDVtMjVIR2x3QlBUSV9jR3pUOGtrS2phcGY3LWg0NlYweWlBSjNaWk5remFKNlR5NlExTzc5czRnQUlZaG9ncmFlSV9QSHc?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 16:49:50 GMT",
-          "sourceName": "Вёрстка"
-        },
-        {
           "title": "Минюст признал иноагентом школу журналистики Iskra.media - Эксперт",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHVhZWV6UGdOTkZoU3YxS3FXMDQxTDB3QldSTi1QWENuYmFGcTZaQlc2M2U5QWhBaklmLVgxbGFGTGgxOTMxMHdNbHJlNnlBZUZmUGIwRThucjJ4d0pURG5KOVl3UGY5ZmJjUkpjN1hMZXFmLVJiRmJGU1BiTTNKOVpSTWZvV2Rq?oc=5",
           "publishedAt": "Fri, 11 Dec 2026 14:48:00 GMT",
           "sourceName": "Эксперт"
+        },
+        {
+          "title": "Минюст признал иноагентами Iskra media* и четырех граждан - Реальное время",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmdrTjRWbTFxdHJjM0ttdVBPVlB4elI0cTdMTHUyR0VPSm94OXYzM18xVktMNWhXRktzUGhTWDNVb2NqcENnUTJWVVRFOVd0bTY3aEtlYVgzX1VhSTg0bVNhRjExeHJoNkpsUkU3alRGaDRrNTN4clRlQmMwUUlxOG9mWm94UGM2OGZXcW1iRmtybmk0SHZmTWxQdVA?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 14:22:00 GMT",
+          "sourceName": "Реальное время"
         }
       ]
     },
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -160,12 +160,12 @@ export const liveMarketSnapshot = {
       "tractionMentions": 0,
       "latestPublishedAt": "Tue, 15 Dec 2026 21:00:00 GMT",
       "latestTitle": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - PC Week/RE",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JSFRpU3FfRC1heEdjZXQyX0ZvWkdjbVFEQVlNeW9GaXViUHJsSF81dC00X3lFRTM4R0ZNNDg3VG9Pd19pSjFPQ2RkOW1aYlI0N2R4cGtUNHg4akxLc1E?oc=5",
+      "latestUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zeDNwVXdPVGRtTUxBMm1DNUtwaVB3SGh6b2d6eVltSTVzYU1YWDE5ODh5VndHLS1kOEg2UHZMRnB6UUJKaDJadWZQbGN3dGIxTXJiS2lWVGk2SmtkSDVHRVFLWU1JQTVUM3Nr?oc=5",
       "latestSourceName": "PC Week/RE",
       "sources": [
         {
           "title": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - PC Week/RE",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JSFRpU3FfRC1heEdjZXQyX0ZvWkdjbVFEQVlNeW9GaXViUHJsSF81dC00X3lFRTM4R0ZNNDg3VG9Pd19pSjFPQ2RkOW1aYlI0N2R4cGtUNHg4akxLc1E?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zeDNwVXdPVGRtTUxBMm1DNUtwaVB3SGh6b2d6eVltSTVzYU1YWDE5ODh5VndHLS1kOEg2UHZMRnB6UUJKaDJadWZQbGN3dGIxTXJiS2lWVGk2SmtkSDVHRVFLWU1JQTVUM3Nr?oc=5",
           "publishedAt": "Tue, 15 Dec 2026 21:00:00 GMT",
           "sourceName": "PC Week/RE"
         },
@@ -174,12 +174,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTlnQmFPZGJfT0htb2M4LUU4UVl2QTBuUEx0OVRacUpqNTI5TW93bmFlZnc4VzdiUUlXbWNqWlI1ZEpncmd2cmtid1pXblBlT2toZjY2VDZWZWVpTlNNSmtjWWFxQm9vSGFrdTFtekRYZHRCVTdpcDN0Wm95TzE4NWJkVk40cTFKTy01a1RWOU9fR3VNRHc5WVllYnBjWkhPMWh0MFF6LUpRYVBPOWt5LQ?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
           "sourceName": "Компьютерра"
-        },
-        {
-          "title": "Just AI открыл командный доступ к Jay Flow - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdXNQbVI2ZHkxcjhBLVBPTnFlcmwwZU05cmhHMWlfRVVuY2N1RjBFYnRhMFVZZnJoN2VRQUJ2WExROEEzbmtINUV1YWdULXR2WG9mZ1ZoVUlRU0Y4YjdKYkpKT292NlZOZDJiNEQxZVduUEFBeEs3aG5XSGFQaHA3R0JGREx6WnQ5SkdOdWtucTM?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "Sostav.ru"
         }
       ]
     },
@@ -355,24 +349,17 @@ export const liveMarketSnapshot = {
     "qummy": {
       "companyId": "qummy",
       "companyName": "Qummy",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
-      "fundingMentions": 1,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-      "latestTitle": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
-      "latestUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
-      "latestSourceName": "www.shoppers.media",
-      "sources": [
-        {
-          "title": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-          "sourceName": "www.shoppers.media"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "rubbles": {
       "companyId": "rubbles",
@@ -946,28 +933,34 @@ export const liveMarketSnapshot = {
     "mnogoreels": {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
-      "sourceCount30d": 3,
-      "sourceCount7d": 1,
+      "sourceCount30d": 4,
+      "sourceCount7d": 3,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 15 Dec 2026 14:16:32 GMT",
-      "latestTitle": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
+      "latestPublishedAt": "Wed, 16 Dec 2026 21:00:43 GMT",
+      "latestTitle": "ОТ РУЧНОЙ НАРЕЗКИ К КОНВЕЙЕРУ или: КАК Я ИСКАЛ АВТОМАТИЗАЦИЮ - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVk12S3RxYlBuMU4wWjUwY0lYakxKYzlYcmZkUTR0a1hOX2c5S0VfN0Q4RzVNQUw3cWREQ1NnSkdQYzNWeVl4blZ4bHJFc2dIR25z?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
+        {
+          "title": "ОТ РУЧНОЙ НАРЕЗКИ К КОНВЕЙЕРУ или: КАК Я ИСКАЛ АВТОМАТИЗАЦИЮ - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVk12S3RxYlBuMU4wWjUwY0lYakxKYzlYcmZkUTR0a1hOX2c5S0VfN0Q4RzVNQUw3cWREQ1NnSkdQYzNWeVl4blZ4bHJFc2dIR25z?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 21:00:43 GMT",
+          "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "Из часового подкаста — 30 рилсов за вечер: мой опыт с MnogoReels - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SMWI0R0NOaWYxbVY5a2VEQ3E4M3RaMWxGNXcyY0diWURrR0tmUl9BX18wUmFwU2JGTi1Qbi1iQmk0MGtPX09qWlZGX3JtYW5keXNV?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 20:50:47 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
           "publishedAt": "Tue, 15 Dec 2026 14:16:32 GMT",
           "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbVM3Q0hQaURHQ2JmYkNEalI1QjM5MElmMmhWSU9ETzdwZzNSbERBa1B0dnlFc3ZRU0pzWU5BT3d4ZW1JVF9XYVJ3Y0M5Z9IBWEFVX3lxTE1uTXBkUHZOVU00MnBRbm9tVE82YW1rbzFkekpheGZZV0NTY0hxdmQ2S0ZId3p4NWN6YTZsQnBMcHB1cndQNTRnWjZCWVNETE9mdnVvaEtKSUg?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "sourceName": "Хабр"
         },
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
@@ -1263,24 +1256,17 @@ export const liveMarketSnapshot = {
     "wikibot": {
       "companyId": "wikibot",
       "companyName": "Wikibot",
-      "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount30d": 0,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
-      "dealMentions": 1,
+      "dealMentions": 0,
       "launchMentions": 0,
-      "tractionMentions": 1,
-      "latestPublishedAt": "Fri, 11 Dec 2026 10:08:05 GMT",
-      "latestTitle": "ИИ-бот для поддержки клиентов в 2026 году: самостоятельная разработка на Codex / Claude Code или готовая платформа Wikibot - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVVDJHN3lmOGc0OS1RREMtNE5nX3NFUW4xdDBfUkRhSlg5d3BmZW9VbGNjdENBQnEtRzZZUUlsMmZUcWJ3WVMyZFdCX3JTQ1Z5Z19N?oc=5",
-      "latestSourceName": "Sostav.ru",
-      "sources": [
-        {
-          "title": "ИИ-бот для поддержки клиентов в 2026 году: самостоятельная разработка на Codex / Claude Code или готовая платформа Wikibot - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVVDJHN3lmOGc0OS1RREMtNE5nX3NFUW4xdDBfUkRhSlg5d3BmZW9VbGNjdENBQnEtRzZZUUlsMmZUcWJ3WVMyZFdCX3JTQ1Z5Z19N?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 10:08:05 GMT",
-          "sourceName": "Sostav.ru"
-        }
-      ]
+      "tractionMentions": 0,
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "wunjo": {
       "companyId": "wunjo",
@@ -1419,7 +1405,7 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 7,
+      "sourceCount30d": 8,
       "sourceCount7d": 6,
       "fundingMentions": 1,
       "dealMentions": 0,
