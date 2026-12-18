@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-18T15:30:05.459Z",
+  "generatedAt": "2026-12-18T21:21:42.718Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -107,7 +107,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 4,
+      "sourceCount7d": 3,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -122,12 +122,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVkwUHRJeDVJMHJfUGZPUDA2VEM2R1V0ZV9KdHlhWDFhNzJCbUxCdDhsb3V5cGR1SWRPdGNLcnVLQVExY1lHR2Y1U0xlUmZuTjJndjlQdndLbXRndWpjSDZIVUtVMmhKZ1VZSmRaQWtZXzhKSlNNZ3NIOWZfaUNlREh3MWhLRmRkQVFTcmVHWkJ0QjR2M1JhVXppeGhrUXJKc04yemRpaXJpcExzd0dRYmtFX3RpaXhIVXR3b00yZ0tMTGs?oc=5",
           "publishedAt": "Thu, 17 Dec 2026 07:42:18 GMT",
           "sourceName": "Лада.Онлайн"
-        },
-        {
-          "title": "В МО Сербии отрицают, что Prva Iskra был перегружен: использовались только 59% складов - Дзеркало тижня",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWjJxelZkejJQcjVYQmVQQVhFQ19LeGdVR2g5aUNHUjZjUDdqUmYxSVBtT1FBZnU0YVBidnNFbDlmZnBKcmx2d2JnZUlsZFhObndqSFBTS3dBMEduQWlpb29fcmdWOUNjUFVVN29GeGV6eWxMNFV3TW8zSTFxc3I5b0l5Rm1MeEtlZWE3TW1kek4xNGtldmk0S0RPYzJjUDQzbUlxdDFtaW9lOWVjNDB1MXB5aDRhTnd3ZVJCTm1wVmx5c0s3Y1JqdVMyRUg2dW02eVNoaHB3?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 05:45:00 GMT",
-          "sourceName": "Дзеркало тижня"
         },
         {
           "title": "Сербия, взрывы на заводе и гибридная война: интервью с Николой Луничем - DW.com",
@@ -146,6 +140,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVHVhZWV6UGdOTkZoU3YxS3FXMDQxTDB3QldSTi1QWENuYmFGcTZaQlc2M2U5QWhBaklmLVgxbGFGTGgxOTMxMHdNbHJlNnlBZUZmUGIwRThucjJ4d0pURG5KOVl3UGY5ZmJjUkpjN1hMZXFmLVJiRmJGU1BiTTNKOVpSTWZvV2Rq?oc=5",
           "publishedAt": "Fri, 11 Dec 2026 14:48:00 GMT",
           "sourceName": "Эксперт"
+        },
+        {
+          "title": "Минюст признал иноагентами Iskra media* и четырех граждан - Реальное время",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmdrTjRWbTFxdHJjM0ttdVBPVlB4elI0cTdMTHUyR0VPSm94OXYzM18xVktMNWhXRktzUGhTWDNVb2NqcENnUTJWVVRFOVd0bTY3aEtlYVgzX1VhSTg0bVNhRjExeHJoNkpsUkU3alRGaDRrNTN4clRlQmMwUUlxOG9mWm94UGM2OGZXcW1iRmtybmk0SHZmTWxQdVA?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 14:22:00 GMT",
+          "sourceName": "Реальное время"
         }
       ]
     },
@@ -248,7 +248,7 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 5,
+      "sourceCount30d": 6,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -272,6 +272,12 @@ export const liveMarketSnapshot = {
           "sourceName": "AKM.RU"
         },
         {
+          "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
+          "sourceName": "Runet.news"
+        },
+        {
           "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
@@ -282,12 +288,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG1RWGFsY2FMNlZ1aDRtRy1CeTZhZlNWZ1ByX1ZvUjFxNUQteEdERmt5a05kTUpEOGtFZFplbmpQcWh2RHVYTUxaMFliX1QwNkk5SlV5RGRKS0ppb1VrWFQ3NlhtalN5QzlrLU50N0ZleFpxa2lna0hKN2FCTHlNODAwNzdTeG0yWkNoOTB6NUd3TWs2Z2FwNWlZRzV5a0k?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
           "sourceName": "Компьютерра"
-        },
-        {
-          "title": "Медиа - Новости - ИИ-видеоаналитика будет использоваться при создании российских самолетов - Ростех",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1g4TnRCcHRJc3BQeXRBN1hOdlh0YzFiZ0JYNWV1VDVHYnRvOGFEUEJKdnlQR1ZwenY2MEIyUERJWG00aUlHejFvU1AySkNPYi0tdnVub2ZCaTN1eTREczNfd2hhNUhUNW5Jd2tGU01Fc3F4N3MyaXk5VkFSUXJ5T0JRemtlY1REWjJ0TVBzR2djUzVfSmJyNnZWMlVhdldBMWdqQQ?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Ростех"
         }
       ]
     },
@@ -1438,21 +1438,21 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 8,
-      "sourceCount7d": 6,
+      "sourceCount7d": 7,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 17 Dec 2026 10:01:00 GMT",
-      "latestTitle": "YouTube сохранил аудиторию в России: видеосервисы усилили борьбу за зрителей - Версия - versia.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBfTVhKVUs3bGJjSF81eWFhQ1Q1TC1RTWNjaGNFZzZlbDJncE5ES0NyN2FxUFRTSmFJVWtzbFBBVVJxOGZ4aUpfQ0F6UjByQlItdFF4cHpSajh1d0xzeXVQc2s1M3BXUDNrWUdfSkFnMElaWFdacGRVcTl0S2xpTlhsV0xoN2lPVGYwcTUzendrbW10ZkNEctIBngFBVV95cUxNZkxzS284bWU1T3JobHFSbmV6ZEJkcE9VZVRtYVBlSVJWSFJodk9vdDF3U0tjUWlacXA5U010b29OUEJNTVA5MHBCaWhEblVyWXQwNk9VdWRPdzFZS1pKTVFoanR2cFBRLWVST1c0QmxNN19Bb1ZUOTU2YXZxTUp4WTFpU1BsTkhrc09wS0xycjNzaVFudnJFMk1aWUhqZw?oc=5",
-      "latestSourceName": "versia.ru",
+      "latestPublishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
+      "latestTitle": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
+      "latestSourceName": "Sostav.ru",
       "sources": [
         {
-          "title": "YouTube сохранил аудиторию в России: видеосервисы усилили борьбу за зрителей - Версия - versia.ru",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBfTVhKVUs3bGJjSF81eWFhQ1Q1TC1RTWNjaGNFZzZlbDJncE5ES0NyN2FxUFRTSmFJVWtzbFBBVVJxOGZ4aUpfQ0F6UjByQlItdFF4cHpSajh1d0xzeXVQc2s1M3BXUDNrWUdfSkFnMElaWFdacGRVcTl0S2xpTlhsV0xoN2lPVGYwcTUzendrbW10ZkNEctIBngFBVV95cUxNZkxzS284bWU1T3JobHFSbmV6ZEJkcE9VZVRtYVBlSVJWSFJodk9vdDF3U0tjUWlacXA5U010b29OUEJNTVA5MHBCaWhEblVyWXQwNk9VdWRPdzFZS1pKTVFoanR2cFBRLWVST1c0QmxNN19Bb1ZUOTU2YXZxTUp4WTFpU1BsTkhrc09wS0xycjNzaVFudnJFMk1aWUhqZw?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 10:01:00 GMT",
-          "sourceName": "versia.ru"
+          "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
+          "sourceName": "Sostav.ru"
         },
         {
           "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
