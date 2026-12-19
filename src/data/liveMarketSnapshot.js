@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-19T02:50:40.945Z",
+  "generatedAt": "2026-12-19T08:44:06.638Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -248,7 +248,7 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 8,
+      "sourceCount30d": 7,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -295,16 +295,22 @@ export const liveMarketSnapshot = {
       "companyId": "piklema",
       "companyName": "Piklema",
       "sourceCount30d": 5,
-      "sourceCount7d": 0,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "latestTitle": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+      "latestPublishedAt": "Thu, 17 Dec 2026 17:03:31 GMT",
+      "latestTitle": "Путин поручил развивать цифровые сервисы для соцподдержки военных и их семей - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGZtSlVkV1RCWl9kcUFsUWpWd0V3VGdhdHdhY3YxOWtHOWJhM3drdDIzcU5td19YdlRyb2p4d1RBLXg2cmJCbkxaa0MxRHVJbTRwN3czdEpqcXhrakFER1FEMnBrcW5hbFUzdldsN3pXMS1pdUxuVmdfT1g3WFFTS0w1dnNabElQWWpqR05GS0tIZUQwUjl5b05HZXpLN1ZqR2JvQVFKUGs1a1NFVTdUS2U2TklZa1ZCV2FhUHln?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
+        {
+          "title": "Путин поручил развивать цифровые сервисы для соцподдержки военных и их семей - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGZtSlVkV1RCWl9kcUFsUWpWd0V3VGdhdHdhY3YxOWtHOWJhM3drdDIzcU5td19YdlRyb2p4d1RBLXg2cmJCbkxaa0MxRHVJbTRwN3czdEpqcXhrakFER1FEMnBrcW5hbFUzdldsN3pXMS1pdUxuVmdfT1g3WFFTS0w1dnNabElQWWpqR05GS0tIZUQwUjl5b05HZXpLN1ZqR2JvQVFKUGs1a1NFVTdUS2U2TklZa1ZCV2FhUHln?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 17:03:31 GMT",
+          "sourceName": "prospect.com.ru"
+        },
         {
           "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
@@ -328,12 +334,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnVmUklGNXZicEJxVURmbFNvNllVU1lySDBUQk1sVmIwSUFmWXYwNmJJd0gwTS1FR0VTTkVKY01nQ0daSjc2TVFzdFcyUzV5bU95WVFOYnhJd2RJa1hlSm5zTjAxR1NuQ29jdE9BQWp4dTE4RmtjUXFmYnNKTEd5aQ?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 05:15:21 GMT",
           "sourceName": "dprom.online"
-        },
-        {
-          "title": "Как студенты Горного осваивают технологии роботизации - Форпост Северо-Запад",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTQwMTd1WEY2RUN6VElPcHdJd2NaUkV5UTdaMDZYTThCUmhUVkhoZkJySHlaODZYcERjUWhQU1hrcXBrZUNZaGl3TFBCREVhUG40WnBRNTFRQlJZbHFxLTBoWTZFT3hvU1g4UV9IRmVBYUpsbWJqMG5senBLRnJCVWFpTFFKXzhfYl9NNUpCaHlCcWZG0gGaAUFVX3lxTE5oUlZ6S2JSckxuTzZiU0g4MmNPRXdKVlluNlJXMTdyQS1MbXZNVGNNVW1NT01BdVYwMk80MlB6WFZ6Xzh4VUE2emcweTBjdm5TYXdHSVlCSWpoU2RhalFLNmd6RGtmWk84cjFYaFBralYwQXE3dzQ0YnB2NGxDM3h5cnc2WC16dHdCM2V6a28wRWlZclFwOVVDeVE?oc=5",
-          "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-          "sourceName": "Форпост Северо-Запад"
         }
       ]
     },
@@ -464,7 +464,7 @@ export const liveMarketSnapshot = {
     "visionlabs": {
       "companyId": "visionlabs",
       "companyName": "VisionLabs",
-      "sourceCount30d": 2,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -480,19 +480,13 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KUlRHT3NVcV9rSkxMNnBYR0JheGhkTzZMQnJWNnV5UEZJWTQ2eXJ0NldLYWpvMm5vQmxEUldOYVN2UTU0bHBESXlCS2hWd9IBWEFVX3lxTE5Wa0RqaDdheWluOGFjOHh2Z3c0VVB2LVFBU0ZGU1VuYzBGbDNwelB1blhLempXRXZMSDlMY1dTOEUzMG01ZUVSZU51ZS03V3lESVZxSmJhVDQ?oc=5",
           "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
           "sourceName": "Хабр"
-        },
-        {
-          "title": "«Ъ»: МТС и VisionLabs столкнулись с прекращением услуг по разметке данных от «Яндекса» - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE41UF9QcU5uQlFRejZhNUJUVWc3azNBQS11cGZ0LTlVY3JVakQ5VU4xaDVVdG9INUV4Z1NMN0JlSVdJS1JzUmVoRXYzOFg4d9IBWEFVX3lxTE5sRHl1WXlhRTRRQnhDdzZhQnE2MEI1SkJiVVV2d1Jxb2s0ZjBISmVQdUF0QjV2ZDVhSE11eUluNkZjbms5ZnJFWF93WWdKMF9zSVlaaWs0dXk?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "sourceName": "Хабр"
         }
       ]
     },
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -513,6 +507,12 @@ export const liveMarketSnapshot = {
           "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jVWpvcDBVWVRXMmFkZGxQcjlOZk8yYkppRmNiaV9iQktzekFGaVU3czVWcVNpR0ZlWUtWWHJlUnJLZ0ZqX0k4MzU0U1JoVTJDUjZRek81bUg2RjVLaHdCTmxMWV85UGtVenpteXc3RUM3UmJlbU85NA?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
+          "title": "Нормативно-правовое регулирование искусственного интеллекта в здравоохранении России - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGFNQ1g0ckJZSlJPWWtocVEwSXRwZmF2b0pSZXhfU1hzaDN4LVBQcFlWRjdQVDRPcFlNbno3WEpHaWxGTExVeU1aYUtLeTZJdElsamotRERPalhfX3M2RWNsbC16d2RwNEk3YXB1NnRScWdrOE5VZ0Z4QnA0NE53NHZMTlNYdFJWWlVKN0dpejRRdVhTMU5SWmNfMnFYNlZNY01WNTRERUlsQ3g1VTJQNw?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -682,7 +682,7 @@ export const liveMarketSnapshot = {
     "flyvi": {
       "companyId": "flyvi",
       "companyName": "Flyvi",
-      "sourceCount30d": 5,
+      "sourceCount30d": 3,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -710,18 +710,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xYlRGenJfQmg1cnFsaldRbm9ZN2J6NnA1Z2lQZ1I1ZktacXRkem90OTdtQnJ2QlBDZ2FvTHktYUFPMTVtNUhZelR3ajdXQ2ZDNmR4bTN2UlhWWHFJVmhTWVhhSUZrOUtnMFgzckN1THc?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
           "sourceName": "SecurityLab.ru"
-        },
-        {
-          "title": "Графический редактор Flyvi в деталях: что умеет и как пользоваться - skillbox.ru",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdnBGZTBJQUtsQ24yTm1OeHg0WTdtb29odGl0NnM5WmRncmVldUg4Tm5DZTA0TVl1bDAxd2x0SzBHaHZnYUQtenZjRVZLb0hFRTFETjFJc1lsczJ5RlU4SVg4QU0xUDZMZmlvZlpEUXlBNHVTSk4wQl9IanBuSGUxT1BxdEo0Q0NXUGxSWVJtMml6c29Tdkp1cEFhb21HTFdVV084?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "sourceName": "skillbox.ru"
-        },
-        {
-          "title": "Flyvi или SUPA для визуалов без дизайнера? - quasa.io",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XSjlrdmdhTFJVQjhKUTZJZG5QX3FEeEQ1UlFGLWRNVmd4MFBnQ2NnZWFpOWU0OEY4WlpBTWs0eHh0VUhZN1NUcHlDTWt1d0FXOTJIc3VxOUhpUngteGhkQjF3ZHhnbFFDc25KRV92SzNoQWhfRzFyaHdn?oc=5",
-          "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "sourceName": "quasa.io"
         }
       ]
     },
@@ -1444,8 +1432,8 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
-      "sourceCount7d": 8,
+      "sourceCount30d": 10,
+      "sourceCount7d": 9,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1468,6 +1456,12 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
+          "title": "«Дикси» и «Винлаб» поделили третье место в рейтинге программ лояльности среднего охвата, составленном INFOLine - infoline.spb.ru",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YVDlrYlpCaFR4c0x6RHMwdDV1VWJGd0R4Umw2RHRrbmdBOFZuXzZCQkl0dEhWT0UzZWFoOWRiZXhvMWkxZFpNajljSE1IRk1sNGMzZ3ktTFdpVll3dUZV?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 10:41:29 GMT",
+          "sourceName": "infoline.spb.ru"
+        },
+        {
           "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
           "publishedAt": "Wed, 16 Dec 2026 08:57:51 GMT",
@@ -1478,12 +1472,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmJfT2tVNVdQRjlqdGZDci1iN2c3aTRDTkNMUlZGR05NeUh5STNQYWRsUGhnNmdfY2w1b2RvSjlBQmNTQkl0LUNZMjRNSF9VYzZLdUstYTRlSHkxZk14OFljXzFzWGVualpUVU0xcWM0a3NBTVpTZ3VmaTFTTEhuOVFkazNvVnB6dWtpVHFFNEU4cjdIYl9ocDhHTDZ0bHVfWFZXY21WbFNvdTVoQ2IxM3V2ZE1EdTRpakRHNmxkTW1vaHNa0gHMAUFVX3lxTE1FX2VVSnVWSHdlUzJmR3gwWWd2SUZabHdrcFNWWVgyQ1dod1AtaTdGMThtbXZZRXd6Q0VkbWdteDl1azYtRXVpbW04RG1RcmR5VHVYNkRBa3c1LUN6VFp4NzFXbno3ZmViSDI3aXNjNW5maTFsWDg3cVNuTUlDcldiWXBpd2VFUGVsQ2c4LUNscTNsR3lha0Q2NXMzVzROY3BKSml6NjlDYnVKeGNmVWNHbGprVFlmaDFpWDJyeVF3SzVuOWtmeDVGczJjQQ?oc=5",
           "publishedAt": "Wed, 16 Dec 2026 08:14:51 GMT",
           "sourceName": "НДН.Инфо"
-        },
-        {
-          "title": "Искусственный интеллект в 55 раз увеличил охват проверок ГАТИ в Петербурге - petrograd.ru",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZm5NR1dPZFVmRFVraHlFT1JndDlsYTA1dnpxQ1Bkem5vZ3ZQcml0WHpuTUFmbkViaWFXb253VmJTV3gyQ3ozeEhfMHhOai1zQkE1LWpB?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 14:36:14 GMT",
-          "sourceName": "petrograd.ru"
         }
       ]
     },
