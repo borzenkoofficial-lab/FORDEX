@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-18T21:21:42.718Z",
+  "generatedAt": "2026-12-19T02:50:40.945Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -248,22 +248,34 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 6,
+      "sourceCount30d": 8,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 09 Dec 2026 11:46:00 GMT",
-      "latestTitle": "От ИИ не скрыться: более 15 тысяч преступников нашли в странах БРИКС благодаря NtechLab - www1.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXZ4dGlZMWIyQjRiSzJLMVR4dTZlclBObGNuU29PQVVzX3dIZE1qc2dyVmFHY0FfNVNLeXp2VVVpeE5hdDFRX2ktWmJQM2gwNDlwTVczUndjR0YtMHlTaXhxY25YT0pnd2NjSGFLUzhveXBCbjYwNkxhWHpwQWtOU0NndXQ5T0k5a3NlNHlNRzl6Si1EVFFYODVKU1JXM2M0cTVjbjNKRm90U2F0VDV1c3VLbVR0ZVBxYVFYN3QwSEtFZTDSAcgBQVVfeXFMTnVfbmZCVGgzM1B1eE9NUWo3NVNoUnNBb0pvMGlIbDlyVU9iM3MxbDlFOTMzcFUwWVRXcG1SaElzRHM4dDBwX1lHTWFtM0Q3Q24xLVY0d0JJYUVlQjZ0WmhJSENkTWhiaXc4a3FrTHFZcW43c09OeWhPNWZTMWNhamZrOC1raE5qSngyUGVtV1BtRDRYZWRhT1h5RTExVWQ2ZXkyNnItbjg0RVNEZ2hmR1NpMGxKTG1aMU1PTldlaUZmbW83VFptbXc?oc=5",
-      "latestSourceName": "www1.ru",
+      "latestPublishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Видеоаналитика NtechLab помогла найти более 5 тыс. пропавших в странах БРИКС - RTVI",
+      "latestUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajQ5UTNpcUhCM1BJTUJsb2ViZy1YNDJhc0J0R1RGWVFCZi1LbHpyNmJfbjQ4THJMeGpWMkVtMDRUc19SYUZ6cDM4Q1FjeUhDMklDcW0tdnk2Q2QwNUN5SG90VkJtZ3M4UXEyODM2NFdVdF84MEdqdXhycmNmOUtBTDZJLVdPWkVwalg3OFNvV0wwSHU3OE5RbllGZ2dkdFByZU02Tl8yZw?oc=5",
+      "latestSourceName": "RTVI",
       "sources": [
+        {
+          "title": "Видеоаналитика NtechLab помогла найти более 5 тыс. пропавших в странах БРИКС - RTVI",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOajQ5UTNpcUhCM1BJTUJsb2ViZy1YNDJhc0J0R1RGWVFCZi1LbHpyNmJfbjQ4THJMeGpWMkVtMDRUc19SYUZ6cDM4Q1FjeUhDMklDcW0tdnk2Q2QwNUN5SG90VkJtZ3M4UXEyODM2NFdVdF84MEdqdXhycmNmOUtBTDZJLVdPWkVwalg3OFNvV0wwSHU3OE5RbllGZ2dkdFByZU02Tl8yZw?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "sourceName": "RTVI"
+        },
         {
           "title": "От ИИ не скрыться: более 15 тысяч преступников нашли в странах БРИКС благодаря NtechLab - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXZ4dGlZMWIyQjRiSzJLMVR4dTZlclBObGNuU29PQVVzX3dIZE1qc2dyVmFHY0FfNVNLeXp2VVVpeE5hdDFRX2ktWmJQM2gwNDlwTVczUndjR0YtMHlTaXhxY25YT0pnd2NjSGFLUzhveXBCbjYwNkxhWHpwQWtOU0NndXQ5T0k5a3NlNHlNRzl6Si1EVFFYODVKU1JXM2M0cTVjbjNKRm90U2F0VDV1c3VLbVR0ZVBxYVFYN3QwSEtFZTDSAcgBQVVfeXFMTnVfbmZCVGgzM1B1eE9NUWo3NVNoUnNBb0pvMGlIbDlyVU9iM3MxbDlFOTMzcFUwWVRXcG1SaElzRHM4dDBwX1lHTWFtM0Q3Q24xLVY0d0JJYUVlQjZ0WmhJSENkTWhiaXc4a3FrTHFZcW43c09OeWhPNWZTMWNhamZrOC1raE5qSngyUGVtV1BtRDRYZWRhT1h5RTExVWQ2ZXkyNnItbjg0RVNEZ2hmR1NpMGxKTG1aMU1PTldlaUZmbW83VFptbXc?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 11:46:00 GMT",
           "sourceName": "www1.ru"
+        },
+        {
+          "title": "«Яковлев» внедряет ИИ-видеоаналитику NtechLab на заводе SJ-100 в Комсомольске-на-Амуре - Runet.news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
+          "sourceName": "Runet.news"
         },
         {
           "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
@@ -276,18 +288,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
           "sourceName": "Runet.news"
-        },
-        {
-          "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Ростех"
-        },
-        {
-          "title": "На заводе SJ-100 внедрили ИИ для контроля техники безопасности - Компьютерра",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG1RWGFsY2FMNlZ1aDRtRy1CeTZhZlNWZ1ByX1ZvUjFxNUQteEdERmt5a05kTUpEOGtFZFplbmpQcWh2RHVYTUxaMFliX1QwNkk5SlV5RGRKS0ppb1VrWFQ3NlhtalN5QzlrLU50N0ZleFpxa2lna0hKN2FCTHlNODAwNzdTeG0yWkNoOTB6NUd3TWs2Z2FwNWlZRzV5a0k?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Компьютерра"
         }
       ]
     },
@@ -442,17 +442,24 @@ export const liveMarketSnapshot = {
     "targetai": {
       "companyId": "targetai",
       "companyName": "targetai",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Wed, 25 Nov 2026 11:52:00 GMT",
+      "latestTitle": "Роботы-собаки патрулируют аэропорты Актау и Атырау: что показали в КБТУ в день 25-летия - Liter.kz",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXVycnFDUkktbDNudEVQak1XRUhlNGpiSWI3Q2E1MTczbHlZVVJIWXZScm9SazJkNGRkSk0xSmp4OVZsTmg2emRMblB5aXh6MFZIc2JTSDBDVVFFblBmTXhReVlPejJmdlY4WHl3cHBocnFkRG5QSkZmZHRBZzdDTGhjUUFOSmFod2lEZHRwb2s1NDFNMG1pZXdoeVc1VHpucFJfb09JN3dMVFdWemlTMTZwYmpudXNf0gG-AUFVX3lxTFBCMlpkUGxyUE9NSXFrcDZoZTdyVGhzUnZpZzY3ZGpxdTg2WlVXUUZUS1d1b0FSc2lHcXJEcmRTVDRreWZqX3VwMS1lZHJLX2VJaE9NVzJiV0Vfb0dERmYzUUpyRnZtOXR0Q0gtSThUMUlVM2FVMGxaY0lMcndnV2FPcVZWeXd6a2VBbG1zWWN0b1pTRUVsY3NtZ3lnYkhJbTdQVWlKek1lZ3NlQXdYQXZFbHhYRFlINGtmSlpJV2c?oc=5",
+      "latestSourceName": "Liter.kz",
+      "sources": [
+        {
+          "title": "Роботы-собаки патрулируют аэропорты Актау и Атырау: что показали в КБТУ в день 25-летия - Liter.kz",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNXVycnFDUkktbDNudEVQak1XRUhlNGpiSWI3Q2E1MTczbHlZVVJIWXZScm9SazJkNGRkSk0xSmp4OVZsTmg2emRMblB5aXh6MFZIc2JTSDBDVVFFblBmTXhReVlPejJmdlY4WHl3cHBocnFkRG5QSkZmZHRBZzdDTGhjUUFOSmFod2lEZHRwb2s1NDFNMG1pZXdoeVc1VHpucFJfb09JN3dMVFdWemlTMTZwYmpudXNf0gG-AUFVX3lxTFBCMlpkUGxyUE9NSXFrcDZoZTdyVGhzUnZpZzY3ZGpxdTg2WlVXUUZUS1d1b0FSc2lHcXJEcmRTVDRreWZqX3VwMS1lZHJLX2VJaE9NVzJiV0Vfb0dERmYzUUpyRnZtOXR0Q0gtSThUMUlVM2FVMGxaY0lMcndnV2FPcVZWeXd6a2VBbG1zWWN0b1pTRUVsY3NtZ3lnYkhJbTdQVWlKek1lZ3NlQXdYQXZFbHhYRFlINGtmSlpJV2c?oc=5",
+          "publishedAt": "Wed, 25 Nov 2026 11:52:00 GMT",
+          "sourceName": "Liter.kz"
+        }
+      ]
     },
     "visionlabs": {
       "companyId": "visionlabs",
@@ -1437,21 +1444,27 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 8,
-      "sourceCount7d": 7,
+      "sourceCount30d": 9,
+      "sourceCount7d": 8,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
-      "latestTitle": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
-      "latestSourceName": "Sostav.ru",
+      "latestPublishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
+      "latestTitle": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
+      "latestSourceName": "ВКонтакте",
       "sources": [
+        {
+          "title": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
+          "sourceName": "ВКонтакте"
+        },
         {
           "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
+          "publishedAt": "Fri, 18 Dec 2026 16:03:09 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1471,12 +1484,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZm5NR1dPZFVmRFVraHlFT1JndDlsYTA1dnpxQ1Bkem5vZ3ZQcml0WHpuTUFmbkViaWFXb253VmJTV3gyQ3ozeEhfMHhOai1zQkE1LWpB?oc=5",
           "publishedAt": "Tue, 15 Dec 2026 14:36:14 GMT",
           "sourceName": "petrograd.ru"
-        },
-        {
-          "title": "По душам с героем светской хроники: Юлия Кудрявцева о том, почему охваты не гарантируют место в гест-листе, недовольных подарками гостях и приглашениях без гонораров - Peopletalk",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWXN3bUt3TFozYU0yREVueEdjTFY0WU5VWG1xdENaMk1IdzFuMENraDVzQ0xyakZpY0xHQlI1U0IzVklsakZhaHlNWVg1dFphQmEwclBXdjhlQXk2cVNrY2JyYmV3U1VreWN4QnZQMV93cjhQSnpvbVVaSTNwLXVyYWtqQndnbzB4YWtsdWlfampIT2JFc3Y3QVpTQW5DV1EtZk9zQVRWbVFXeFlENXJiY2ZOeF80d1dVOTA2OUpEVl8yTkkzSG04SkU4VXhzWWRrVGNEMXJKSW5PSk1rc29Ma1pqUEJ1dmh4OFBBeTBZNjBpQWJYdzJKS21ncE1rYi1YVjBiOURncldoU0xQWjN3Ri1EM0RsNEpLTlE3NVlMeVl3STlYR1V6NExB0gGvAkFVX3lxTE5vMy1qWXdQUmR1andhT3RsMEttT25lMFZrMHM3dEdaY2NadV9VN00wbnhqUHhCZWNsVHd1UzhPM2RXY0RiaXo1OGxmUXRnX2JxQ19FU1pDZzhnS2Q3M0ZrYW1UMnNFSV9SLWhUb3B0czBhMzNaMHFsVUoxX3FsNzBURmZpdmRGenU5QkhKcHZrRkdfSkdFOUh3VXU4cEZDdWRxdTJvUkdINTlWaGl2RkdwTjN6elVhd2dXUU5kRmFPQTFSTVhDbVNteWdrc0FnX0dtUmJWbWdsV3dSLTdXYmRES1BoeDVrZTh2WTJwQnV0Z0tjenJnUzB6TmhEeGN2TXNtR1BjdXVDQ2pneWJPZmpFZGhaMG5FQXM0OUZCN2MyT1dMXzVraEcwcjROb2FzNA?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 08:30:00 GMT",
-          "sourceName": "Peopletalk"
         }
       ]
     },
