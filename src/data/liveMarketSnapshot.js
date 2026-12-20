@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-19T18:56:29.742Z",
+  "generatedAt": "2026-12-20T02:33:41.698Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -136,9 +136,9 @@ export const liveMarketSnapshot = {
           "sourceName": "Лада.Онлайн"
         },
         {
-          "title": "Взрывы на оборонном заводе Prva iskra в Сербии - DW.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSTdkNUxJQUg0MzdtNjVaY2t4dmRJNDl5Qmw3cnB0bEkyN3hXX1RWcGFRSzRyT1ktMlhkaUdCY1JGSGptV1ZBX0RDOHJnWW9vV1VUWjVETWJYWVRwY3NueUQxMjdDa2dwMFhkdmxxd05ueV94X2FZa2U5VTZULWRrM0ozX0FpQdIBhgFBVV95cUxQaUhtWnhpdnBTVHh3Q09nYzZqUVZIMTBMd2UyZkUzLVp4UFhfUVVSY1ZRMW05R3RHM0JrSzRPdGJrbEZqMjZkbk9LNzk0WlpsX1FHdzUyOWo4d0cwaFFPdXNldUpQbV81U2RaR3VQc2lIVDRaYjJQc3QxS1hQVHRleUFGUkI0dw?oc=5",
-          "publishedAt": "Mon, 14 Dec 2026 13:34:18 GMT",
+          "title": "Сербия, взрывы на заводе и гибридная война: интервью с Николой Луничем - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRTRCY3dLZXlZc21HLU1lbGtVS2JCNmg1QmZ2dnhVUERVNnJ2cHdMMkZCMXBYakVWMFJvc2VyeU5HaTBxZG94UnN6blRZN1BSNEtBNVZYV2dRMjhwRXJ2MXlWN05VTmlWQjR5a01WajlmOFlJNnlCTEdPMk1tYXpRdDhvNjVOeVRmbHcyMFBhVnI3MFHSAZMBQVVfeXFMTnRoMmZKVzhrVUhsYzRkSHFtd2lhMEhzMHpyN1JiMmtsR2tyMVpSTU9pWlg3TWc5WW9Bd0RSclBMb3lRV3NwMTlGaWdKYUNrdEdWVTdJaTZXc0ZGN3JXd0xXUTlEMzV5WVZjMjFoekV5NC0wUHFmZUxwMFIzdVZrdEdoVFNFQmZOMTJxNTl6STVWUlJz?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 16:26:15 GMT",
           "sourceName": "DW.com"
         },
         {
@@ -272,16 +272,16 @@ export const liveMarketSnapshot = {
           "sourceName": "www1.ru"
         },
         {
-          "title": "«Яковлев» внедряет ИИ-видеоаналитику NtechLab на заводе SJ-100 в Комсомольске-на-Амуре - Runet.news",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
-          "sourceName": "Runet.news"
-        },
-        {
           "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 18:01:17 GMT",
           "sourceName": "AKM.RU"
+        },
+        {
+          "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
+          "sourceName": "Runet.news"
         },
         {
           "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
@@ -492,7 +492,7 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 5,
+      "sourceCount30d": 6,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -507,6 +507,12 @@ export const liveMarketSnapshot = {
           "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElJQVpkTmFpeWZQOFp0X1ZzT0U5aHJ5ZmdodTRzU0lQRXVvN04zNU9Zc3RQY3pReUszMjdPR3pPeFZGZDRUMTdlTFJfcjVTam8wOUF5MTlLazg2aV9FZV9EVzI0VnNFQ3AwMV85U1Y3NXVtckJtcFNWVFZlSFpIZTVVNS1TLUREMmc0Q1Vn?oc=5",
           "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
+          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 11:48:04 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -525,12 +531,6 @@ export const liveMarketSnapshot = {
           "title": "Искусственный интеллект помогает бороться с бременем сердечной недостаточности - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZklVdno3SXZDUDZqQnlmWnRTVTZLNVNmMUw0RTR3dzlHR1d6TmU4amRzNjJHZHpyX2k3N2JadjE5WGtVWVZOQTB3RnQyeDFfMWZOVkh3ZEZpQ2ZDc3BqTUhnWnlTUFR2UlV6dlRPSDRxTGpiRi1HYkJMRlE0SV9BZllKUE4ydkFQaEh2Nk1kOXk3dw?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
-          "title": "Google запустила специализированный ИИ-сервис для медицины Gemini for healthcare - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYVdpMWhDajc5QnJCWUs0RjkwSWo1MTJWaEZFcGZtc2RkT3YxTWNyUVczMElMcmRkLVIwLXZEZmN2TFhTY1FrSlFZcDZHTEw0UnlPQ09WZUxFa2c?oc=5",
-          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -1438,17 +1438,11 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 19 Dec 2026 13:00:00 GMT",
-      "latestTitle": "МВД советует не комментировать провокационный контент - Клерк",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wT3VBNV8yMnM0U19nbGVOYUFFZDQ3YWhiMklRd2t4WmZLRGdTNmY1YjNtZ1FjampYQzJ1eU02c1hHeXkyVjZSZ25zRkdBdw?oc=5",
-      "latestSourceName": "Клерк",
+      "latestPublishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
+      "latestTitle": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
+      "latestSourceName": "ВКонтакте",
       "sources": [
-        {
-          "title": "МВД советует не комментировать провокационный контент - Клерк",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wT3VBNV8yMnM0U19nbGVOYUFFZDQ3YWhiMklRd2t4WmZLRGdTNmY1YjNtZ1FjampYQzJ1eU02c1hHeXkyVjZSZ25zRkdBdw?oc=5",
-          "publishedAt": "Sat, 19 Dec 2026 13:00:00 GMT",
-          "sourceName": "Клерк"
-        },
         {
           "title": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
@@ -1462,6 +1456,12 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
+          "title": "«Дикси» и «Винлаб» поделили третье место в рейтинге программ лояльности среднего охвата, составленном INFOLine - infoline.spb.ru",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YVDlrYlpCaFR4c0x6RHMwdDV1VWJGd0R4Umw2RHRrbmdBOFZuXzZCQkl0dEhWT0UzZWFoOWRiZXhvMWkxZFpNajljSE1IRk1sNGMzZ3ktTFdpVll3dUZV?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 10:41:29 GMT",
+          "sourceName": "infoline.spb.ru"
+        },
+        {
           "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
           "publishedAt": "Wed, 16 Dec 2026 08:57:51 GMT",
@@ -1470,7 +1470,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Россиян, использующих ИИ-сервисы хотя бы раз в месяц, стало вдвое больше за последний год - НДН.Инфо",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmJfT2tVNVdQRjlqdGZDci1iN2c3aTRDTkNMUlZGR05NeUh5STNQYWRsUGhnNmdfY2w1b2RvSjlBQmNTQkl0LUNZMjRNSF9VYzZLdUstYTRlSHkxZk14OFljXzFzWGVualpUVU0xcWM0a3NBTVpTZ3VmaTFTTEhuOVFkazNvVnB6dWtpVHFFNEU4cjdIYl9ocDhHTDZ0bHVfWFZXY21WbFNvdTVoQ2IxM3V2ZE1EdTRpakRHNmxkTW1vaHNa0gHMAUFVX3lxTE1FX2VVSnVWSHdlUzJmR3gwWWd2SUZabHdrcFNWWVgyQ1dod1AtaTdGMThtbXZZRXd6Q0VkbWdteDl1azYtRXVpbW04RG1RcmR5VHVYNkRBa3c1LUN6VFp4NzFXbno3ZmViSDI3aXNjNW5maTFsWDg3cVNuTUlDcldiWXBpd2VFUGVsQ2c4LUNscTNsR3lha0Q2NXMzVzROY3BKSml6NjlDYnVKeGNmVWNHbGprVFlmaDFpWDJyeVF3SzVuOWtmeDVGczJjQQ?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 08:14:51 GMT",
+          "publishedAt": "Wed, 16 Dec 2026 07:50:07 GMT",
           "sourceName": "НДН.Инфо"
         }
       ]
