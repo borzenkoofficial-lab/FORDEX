@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-20T02:33:41.698Z",
+  "generatedAt": "2026-12-20T08:48:36.202Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -107,22 +107,16 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 5,
+      "sourceCount7d": 4,
       "fundingMentions": 2,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 19 Dec 2026 11:05:00 GMT",
-      "latestTitle": "Взрывы на сербском заводе Prva Iskra: новый вызов безопасности оборонной промышленности Европы? - OBOZ.UA",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPangyX1RkNU1RTURqOHRnN0FNZXpiVnkwdnVTSzJ6VmdQZUNpNjZTQVlBa19ZSDBVenVMV2xOMDIyUHJwejY4bnZVNktOUG45LThOdVptS2NiZGFFNS1ZNG55MHRxWGlpbGhOcFFvUURpck85bEM5ZVFoam1HMHo4UTJHdElEdkRmWjlOZjVwS29CYmJmZkw0aWJfb2trM01VeHRObXZybmhPdjRyaEQ0U0habTBDckxVZk1Tb0s5QVJLWHBrWGVOOHQzQTJSVUtKaFFsXzRJTi16T0hhQWlfVWpZZjNVLTk3RXNGQ2xuRWF0TEhReDYyRTln0gH-AUFVX3lxTE5GVTlmT3VSZm9wU1RVMXFYeG5TRU8waS00dUtpNURnM2NreXZkdU1YamozZUp6eXF3T2Z1UWZmZHpZWWJ1cXlTcDdWYjRJOFpPYVJ4aWMzRTYwUHBQVFoxV29jVVJienBlcFE3UVYyUnp3b25IUlowLU54NzFhWi1TT1lDZDhPdjRwMWpEMDA4MlNxZVZweEx0Qnl1X2Zlb1oyYzduUjIwNk56UHlOZXpMLU4tal8zZFJEQTRzLVZ6RS1OdEV3dFBoejE4TVRvbmZJeFg3R044c3dKWmlpUmhHeVNnVXU5ZGZhOGJ2VzA5UjN3VnVFbDhkMnJaZGFn?oc=5",
-      "latestSourceName": "OBOZ.UA",
+      "latestPublishedAt": "Sat, 19 Dec 2026 11:03:21 GMT",
+      "latestTitle": "LADA Iskra, Vesta и Azimut стали самыми дешевыми новыми авто с «автоматом» в России до 2 млн рублей - CenyAvto.com",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRG9XTXJFclNpVXR0UTZvdjd1V2dyX0d3ZXl3MWN1S3VTalhwelhGcGtzNWNxcmJfZHZRQ19WdEZGNkFpUV8ya3NNZW1fNDJLOG9xY1VodDI4aXIxOE9YOG01eDNHZTFWalNXSTFxQXI3S3V2czFKQ25B?oc=5",
+      "latestSourceName": "CenyAvto.com",
       "sources": [
-        {
-          "title": "Взрывы на сербском заводе Prva Iskra: новый вызов безопасности оборонной промышленности Европы? - OBOZ.UA",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPangyX1RkNU1RTURqOHRnN0FNZXpiVnkwdnVTSzJ6VmdQZUNpNjZTQVlBa19ZSDBVenVMV2xOMDIyUHJwejY4bnZVNktOUG45LThOdVptS2NiZGFFNS1ZNG55MHRxWGlpbGhOcFFvUURpck85bEM5ZVFoam1HMHo4UTJHdElEdkRmWjlOZjVwS29CYmJmZkw0aWJfb2trM01VeHRObXZybmhPdjRyaEQ0U0habTBDckxVZk1Tb0s5QVJLWHBrWGVOOHQzQTJSVUtKaFFsXzRJTi16T0hhQWlfVWpZZjNVLTk3RXNGQ2xuRWF0TEhReDYyRTln0gH-AUFVX3lxTE5GVTlmT3VSZm9wU1RVMXFYeG5TRU8waS00dUtpNURnM2NreXZkdU1YamozZUp6eXF3T2Z1UWZmZHpZWWJ1cXlTcDdWYjRJOFpPYVJ4aWMzRTYwUHBQVFoxV29jVVJienBlcFE3UVYyUnp3b25IUlowLU54NzFhWi1TT1lDZDhPdjRwMWpEMDA4MlNxZVZweEx0Qnl1X2Zlb1oyYzduUjIwNk56UHlOZXpMLU4tal8zZFJEQTRzLVZ6RS1OdEV3dFBoejE4TVRvbmZJeFg3R044c3dKWmlpUmhHeVNnVXU5ZGZhOGJ2VzA5UjN3VnVFbDhkMnJaZGFn?oc=5",
-          "publishedAt": "Sat, 19 Dec 2026 11:05:00 GMT",
-          "sourceName": "OBOZ.UA"
-        },
         {
           "title": "LADA Iskra, Vesta и Azimut стали самыми дешевыми новыми авто с «автоматом» в России до 2 млн рублей - CenyAvto.com",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRG9XTXJFclNpVXR0UTZvdjd1V2dyX0d3ZXl3MWN1S3VTalhwelhGcGtzNWNxcmJfZHZRQ19WdEZGNkFpUV8ya3NNZW1fNDJLOG9xY1VodDI4aXIxOE9YOG01eDNHZTFWalNXSTFxQXI3S3V2czFKQ25B?oc=5",
@@ -146,6 +140,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTE3ZlhuWTFCZi11dUtfLU82VDZXcERPRjBnWkJCWnVmeU5oUS1KdGZiTUhRQ192N2RRN3dQa1F4TmFTSUhybHBMZmdxOW5CQ1lBOGdZcklQS2dqSkFVMW82c3QxeDVFSnhuVWR5RnI1XzFxcTNOLWVCR3cyajVZdm1QVnVIYlZxSGdOc2NkY1RmWnNYZ3BlbGExS2lSeDhR?oc=5",
           "publishedAt": "Mon, 14 Dec 2026 07:35:00 GMT",
           "sourceName": "Авто Mail"
+        },
+        {
+          "title": "Минюст признал иноагентами Iskra media* и четырех граждан - Реальное время",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmdrTjRWbTFxdHJjM0ttdVBPVlB4elI0cTdMTHUyR0VPSm94OXYzM18xVktMNWhXRktzUGhTWDNVb2NqcENnUTJWVVRFOVd0bTY3aEtlYVgzX1VhSTg0bVNhRjExeHJoNkpsUkU3alRGaDRrNTN4clRlQmMwUUlxOG9mWm94UGM2OGZXcW1iRmtybmk0SHZmTWxQdVA?oc=5",
+          "publishedAt": "Fri, 11 Dec 2026 14:22:00 GMT",
+          "sourceName": "Реальное время"
         }
       ]
     },
@@ -186,7 +186,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 04 Dec 2026 20:29:44 GMT",
+      "latestPublishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
       "latestTitle": "УК «Первая» и «СберИнвестиции» устроили экспедицию на Енисей, унеся триллионы «Сбера» в частные руки - ЧелПро",
       "latestUrl": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE14RVpHTWVGdFE3QjM5R0lzUWdwVmpTSU41V3o3VDU3R2M2YnIwM0JKWUd4ZnZwMHRh?oc=5",
       "latestSourceName": "ЧелПро",
@@ -194,7 +194,7 @@ export const liveMarketSnapshot = {
         {
           "title": "УК «Первая» и «СберИнвестиции» устроили экспедицию на Енисей, унеся триллионы «Сбера» в частные руки - ЧелПро",
           "url": "https://news.google.com/rss/articles/CBMiOEFVX3lxTE14RVpHTWVGdFE3QjM5R0lzUWdwVmpTSU41V3o3VDU3R2M2YnIwM0JKWUd4ZnZwMHRh?oc=5",
-          "publishedAt": "Fri, 04 Dec 2026 20:29:44 GMT",
+          "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
           "sourceName": "ЧелПро"
         }
       ]
@@ -294,23 +294,17 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "latestTitle": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+      "latestPublishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "latestTitle": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
-        {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-          "sourceName": "prospect.com.ru"
-        },
         {
           "title": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnQ5eTAwQ0lPdjlIbktMU3RXNmpUaldzbHB6aktDYy0tSzA4QTh5a3djY3JWeUNWd3gzRWpIaFlHS0NnWlJqUXlCd0dBTG52YlJWTTBTWVRSTmpBRmhTQzFHQTVtYV9zUFd5RjZtS095WDQ2LVdMWDBaaUhqcnRveE1VR0VrNTBJMXNjQmduRm5IVFZQaXFzY3ZFMUhfUFRqUFhQOENYWTlWRzNidmY4LQ?oc=5",
@@ -500,12 +494,12 @@ export const liveMarketSnapshot = {
       "tractionMentions": 0,
       "latestPublishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
       "latestTitle": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
-      "latestUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElJQVpkTmFpeWZQOFp0X1ZzT0U5aHJ5ZmdodTRzU0lQRXVvN04zNU9Zc3RQY3pReUszMjdPR3pPeFZGZDRUMTdlTFJfcjVTam8wOUF5MTlLazg2aV9FZV9EVzI0VnNFQ3AwMV85U1Y3NXVtckJtcFNWVFZlSFpIZTVVNS1TLUREMmc0Q1Vn?oc=5",
+      "latestUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
       "latestSourceName": "Webiomed",
       "sources": [
         {
           "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTElJQVpkTmFpeWZQOFp0X1ZzT0U5aHJ5ZmdodTRzU0lQRXVvN04zNU9Zc3RQY3pReUszMjdPR3pPeFZGZDRUMTdlTFJfcjVTam8wOUF5MTlLazg2aV9FZV9EVzI0VnNFQ3AwMV85U1Y3NXVtckJtcFNWVFZlSFpIZTVVNS1TLUREMmc0Q1Vn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
           "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
           "sourceName": "Webiomed"
         },
@@ -1224,24 +1218,17 @@ export const liveMarketSnapshot = {
     "trigga": {
       "companyId": "trigga",
       "companyName": "Trigga",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
-      "dealMentions": 1,
+      "dealMentions": 0,
       "launchMentions": 0,
-      "tractionMentions": 1,
-      "latestPublishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "latestTitle": "Как маркетинговому агентству находить клиентов: 7 рабочих каналов - Т—Ж",
-      "latestUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ra01yS0JkQmhoc1Nma2FUNUplVnVmcnN0Z2xTRkI0SnYzOU9GMFJLR25zcmxwNG1jWFcwOF9Feml5U2lQWW1EN21aZk04LXV3LVB4OGFRTXowN0JpNFM3YnZrbmlwcVJ5Z05mYThQbw?oc=5",
-      "latestSourceName": "Т—Ж",
-      "sources": [
-        {
-          "title": "Как маркетинговому агентству находить клиентов: 7 рабочих каналов - Т—Ж",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ra01yS0JkQmhoc1Nma2FUNUplVnVmcnN0Z2xTRkI0SnYzOU9GMFJLR25zcmxwNG1jWFcwOF9Feml5U2lQWW1EN21aZk04LXV3LVB4OGFRTXowN0JpNFM3YnZrbmlwcVJ5Z05mYThQbw?oc=5",
-          "publishedAt": "Fri, 20 Nov 2026 08:00:00 GMT",
-          "sourceName": "Т—Ж"
-        }
-      ]
+      "tractionMentions": 0,
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "veai": {
       "companyId": "veai",
