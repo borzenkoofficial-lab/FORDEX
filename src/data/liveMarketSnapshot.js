@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-20T08:48:36.202Z",
+  "generatedAt": "2026-12-20T14:55:32.906Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,17 +24,30 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 0,
-      "sourceCount7d": 0,
+      "sourceCount30d": 2,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Sun, 20 Dec 2026 13:18:00 GMT",
+      "latestTitle": "Глава Cognitive Pilot назвала Россию мировым лидером по роботизированным системам с ИИ - Overclockers.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0pSeFVBVi1Yb0tlUWJnMldRQzNHdFdNckdZUjBsVlV1X2pVOTEyQkVINFFhU1ZPRHdxTF9EQ0NxeS1fVjJZTm9IcDA2MkpNRG41dFZuU29idkRjSi1xdTJrcDM4RHJzQWo0QTNMWURqYWtYNHRlb1h3cmxmbUZCLXo1X05GXzlESU9jQU1NLXNFUVhPTk9JVEZyY0tVREVqMkI3YS11alJIZlFIY0RUSmYxYWxCdm1YMTdBRkpKS3FRUk5wN2dzWXlJRnh3MjBQbFdwdG9PZllYMWxC0gHbAUFVX3lxTE11US0yX2RFQmNpV3NnOXJXRmVEMjJoWUptRGZnM0NPSWY4V01DcmhCM2puWFVla3lHR1N3Y2RCeGZYMDVzMGxuNmZnZzBQcWVOOUNqN3RQTGVDWFFEQ0F2T0ZWeFZNSWdIRWFZZ240WW4yRzczXzdIbEdFNUk1Y0FsTGEzSDRQREUwVjBfeE41bjdKLXcxLUFfVjRHWFRoR0F1WGh0enVIVmQ1RVJ1RENqOFlPdEhMVkpCSlNPTmpiWmY0NW9sTThUQUR2X1VVRk9kcWhZMFNfZFpnQQ?oc=5",
+      "latestSourceName": "Overclockers.ru",
+      "sources": [
+        {
+          "title": "Глава Cognitive Pilot назвала Россию мировым лидером по роботизированным системам с ИИ - Overclockers.ru",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0pSeFVBVi1Yb0tlUWJnMldRQzNHdFdNckdZUjBsVlV1X2pVOTEyQkVINFFhU1ZPRHdxTF9EQ0NxeS1fVjJZTm9IcDA2MkpNRG41dFZuU29idkRjSi1xdTJrcDM4RHJzQWo0QTNMWURqYWtYNHRlb1h3cmxmbUZCLXo1X05GXzlESU9jQU1NLXNFUVhPTk9JVEZyY0tVREVqMkI3YS11alJIZlFIY0RUSmYxYWxCdm1YMTdBRkpKS3FRUk5wN2dzWXlJRnh3MjBQbFdwdG9PZllYMWxC0gHbAUFVX3lxTE11US0yX2RFQmNpV3NnOXJXRmVEMjJoWUptRGZnM0NPSWY4V01DcmhCM2puWFVla3lHR1N3Y2RCeGZYMDVzMGxuNmZnZzBQcWVOOUNqN3RQTGVDWFFEQ0F2T0ZWeFZNSWdIRWFZZ240WW4yRzczXzdIbEdFNUk1Y0FsTGEzSDRQREUwVjBfeE41bjdKLXcxLUFfVjRHWFRoR0F1WGh0enVIVmQ1RVJ1RENqOFlPdEhMVkpCSlNPTmpiWmY0NW9sTThUQUR2X1VVRk9kcWhZMFNfZFpnQQ?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 13:18:00 GMT",
+          "sourceName": "Overclockers.ru"
+        },
+        {
+          "title": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 07:48:00 GMT",
+          "sourceName": "www1.ru"
+        }
+      ]
     },
     "datamola": {
       "companyId": "datamola",
@@ -206,7 +219,7 @@ export const liveMarketSnapshot = {
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 1,
+      "launchMentions": 2,
       "tractionMentions": 0,
       "latestPublishedAt": "Sun, 13 Dec 2026 17:57:00 GMT",
       "latestTitle": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности - 3DNews",
@@ -238,10 +251,10 @@ export const liveMarketSnapshot = {
           "sourceName": "INVOLTA TECHNOLOGIES"
         },
         {
-          "title": "Издевательство над животными. Российские «исследователи» превращают голубей в биологические дроны - NV Техно",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGZvaFlQSFU0alF1dHgwa0VDUUdqZjJSUjh6SkY5UVNHbFN6NUU2c1BCODVBQnNDLUNXZW5GNC1rRFU5MnN1Q0pxYzNhcGx1V3ZHakR4S05ORk9KdmsyZUQ5YnVreFFzd0h4a1VNV1p5RDhVM3BaZTFIcWViS3l4Z1NYczkwWkc5VksxT2FKOG5oOXhoSjJzcHJ3UXFsdUNWeWRLZFdKeXJ5a0JBNGU0ZEpLUlJxWjl1LTk5cTlVNHF4RjFqcC1j0gG8AUFVX3lxTE9FXzBzdG5sQTVqY2V1eVoxSktwLU5zWWJTbFBfRGFlZ3dWVzJVZXRvUFJJYWlmRVd2THZxTlI4YkYxcDVNa2xfY3dMVEpPUk1LMGhiV08wemd4Q1dxY1BXaVJ6ZmlQamo1UXdhRzlVNnB0czNUVkhsQ3JGeUItdzUyVFI5NGFBNzZXbjcyZWxnQ2NRTlF6NjJWdkhQaTUtbkU3dV9scU83WHZ6T3hmUDNiNEhXSVgwMVpWVXV1?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "NV Техно"
+          "title": "Neiry запустила в РФ первую в мире коммерческую съемку с голубями-биодронами - Techora.ru",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QS2tlTTRBSFBFMFpBN184ODJVNW1KLTVoZUEzY2FMcm1PazZUUnNuWGRmOWlBNlhBQTRzX2p0RFh6R2tCMFdxdXl6ODVQeEV3bzlFUzZUc3VGWFE3ZHpyOE52SUVDeVFPN005NEZtNTN1TUE?oc=5",
+          "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "sourceName": "Techora.ru"
         }
       ]
     },
@@ -272,16 +285,16 @@ export const liveMarketSnapshot = {
           "sourceName": "www1.ru"
         },
         {
+          "title": "«Яковлев» внедряет ИИ-видеоаналитику NtechLab на заводе SJ-100 в Комсомольске-на-Амуре - Runet.news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
+          "sourceName": "Runet.news"
+        },
+        {
           "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 18:01:17 GMT",
           "sourceName": "AKM.RU"
-        },
-        {
-          "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
-          "sourceName": "Runet.news"
         },
         {
           "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
@@ -504,14 +517,14 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
-          "publishedAt": "Thu, 10 Dec 2026 11:48:04 GMT",
+          "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEM0JBZEV3a2pQdG1XWmJuZkxPMk80cW1BQmlaZ0Mtc05hNWpnLVFtcnVHcHFIenRORHZ5b05qTU02X282MlcyclQxbEFzS2YzSW94bndleHdmV3NwT05sSTlGTlk3bFdEQlFkTGRacGh4VzVqVndweQ?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         },
         {
-          "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jVWpvcDBVWVRXMmFkZGxQcjlOZk8yYkppRmNiaV9iQktzekFGaVU3czVWcVNpR0ZlWUtWWHJlUnJLZ0ZqX0k4MzU0U1JoVTJDUjZRek81bUg2RjVLaHdCTmxMWV85UGtVenpteXc3RUM3UmJlbU85NA?oc=5",
+          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         },
@@ -819,7 +832,7 @@ export const liveMarketSnapshot = {
     "health-hero": {
       "companyId": "health-hero",
       "companyName": "Health Hero",
-      "sourceCount30d": 3,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -841,6 +854,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
           "publishedAt": "Sat, 05 Dec 2026 05:12:00 GMT",
           "sourceName": "BFM74"
+        },
+        {
+          "title": "Молодые предприниматели заявляют о себе - Эксперт",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNakZJQ3d5WV96clpJYmxSZzJLc09Ua1ppZkViRmsybzN3cUpTVUhkRGFDVmhnMHpQb1pLejJBZEh4SFZlSE03c0dGOTU2aDNTMmxlR1V0VjU3VHBCNEZWZVpWMjBTcW1pUF8zT0YxcVk4eXdrODdkYmdudmFmWjRDWk1NcnhyMF8zNzFlT0hsQ09wSDRVcVN5Tzc0WXc3QQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "sourceName": "Эксперт"
         },
         {
           "title": "Аспирантка из Челябинска создала ИИ-сервис, помогающий понять результаты анализов - РИЦ «Югра",
@@ -1115,21 +1134,21 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 17 Dec 2026 01:37:14 GMT",
-      "latestTitle": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
+      "latestPublishedAt": "Sun, 20 Dec 2026 09:32:16 GMT",
+      "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
+        {
+          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 09:32:16 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
           "publishedAt": "Thu, 17 Dec 2026 01:37:14 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 00:55:52 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1263,11 +1282,11 @@ export const liveMarketSnapshot = {
     "wikibot": {
       "companyId": "wikibot",
       "companyName": "Wikibot",
-      "sourceCount30d": 1,
+      "sourceCount30d": 2,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 1,
-      "launchMentions": 0,
+      "launchMentions": 1,
       "tractionMentions": 1,
       "latestPublishedAt": "Fri, 11 Dec 2026 10:08:05 GMT",
       "latestTitle": "ИИ-бот для поддержки клиентов в 2026 году: самостоятельная разработка на Codex / Claude Code или готовая платформа Wikibot - Sostav.ru",
@@ -1279,6 +1298,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVVDJHN3lmOGc0OS1RREMtNE5nX3NFUW4xdDBfUkRhSlg5d3BmZW9VbGNjdENBQnEtRzZZUUlsMmZUcWJ3WVMyZFdCX3JTQ1Z5Z19N?oc=5",
           "publishedAt": "Fri, 11 Dec 2026 10:08:05 GMT",
           "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "Wikibot запустил AI Helpdesk с бесплатными рабочими местами и оплатой только за диалоги с ИИ - Startpack",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUNHdmFtWTBuLUVKblBOUnYwUFVDOE1nck0ycWxsZDN5TG5zcDhoTHFWMm1HSjlrRng4czljMGw2S3VPNHVHdmhLVm90alc3SThFUF9XOV9zTHZ1Z1lZdk5ndklPamlZdEJPbW1VWFh1MEJQazVrd294dW5WeDJPenQ5X3d2RmlPVlh3MklhZEVLWndvdFh1WkctYkVzTHNHRlVBN0s1ZFJ6cnJvYUIyLTBBVUkxVmRMa1VTOS0tbjdBdUdSR2N1TDRB?oc=5",
+          "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "sourceName": "Startpack"
         }
       ]
     },
