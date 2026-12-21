@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-20T23:59:34.752Z",
+  "generatedAt": "2026-12-21T03:59:17.518Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -120,7 +120,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 5,
       "fundingMentions": 2,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1475,10 +1475,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
-          "title": "«Дикси» и «Винлаб» поделили третье место в рейтинге программ лояльности среднего охвата, составленном INFOLine - infoline.spb.ru",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YVDlrYlpCaFR4c0x6RHMwdDV1VWJGd0R4Umw2RHRrbmdBOFZuXzZCQkl0dEhWT0UzZWFoOWRiZXhvMWkxZFpNajljSE1IRk1sNGMzZ3ktTFdpVll3dUZV?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 10:41:29 GMT",
-          "sourceName": "infoline.spb.ru"
+          "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
+          "publishedAt": "Wed, 16 Dec 2026 08:57:51 GMT",
+          "sourceName": "Sostav.ru"
         },
         {
           "title": "Россиян, использующих ИИ-сервисы хотя бы раз в месяц, стало вдвое больше за последний год - НДН.Инфо",
