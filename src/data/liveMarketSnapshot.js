@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-21T13:39:41.809Z",
+  "generatedAt": "2026-12-21T22:17:07.018Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -120,16 +120,34 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
-      "fundingMentions": 2,
+      "sourceCount7d": 8,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 21 Dec 2026 05:13:00 GMT",
-      "latestTitle": "Как изменилась Lada Iskra: обновлённую модель показали со всех сторон - www1.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHZsZGlLcDJiZmFqRnB5WTdWWnJ2cHFkZ0d2LWc4cENqd0d3czlkZGozdDBZRzlIMnRPb1JoNzdfclBEM3lRTlNKVDdJX2VoYkFybVJqdXdnMXY4LXpmNlQ1aFIwdkMwMXM5YVJpOWxJaU5TZ2dZaDZhNEd4V3FHOTFVVHZxa2ZWc0pxSGQzYjhqeVBZRXJIU3hleHdJajB2X29DVFczc9IBrAFBVV95cUxNaEpIQzZuRHFYUFZEd1lVMW9oNmJFaGFjb2l6SmZ2TldoTm8yMzdxSXlPa3NLVkY2MUhfLWRFdzRlUWVZNGNPeGZ2YnljX2FsSVRDU3FhNDF5a2NmUFJmR1FrOHFYckQ2eWlqWnBUV2cxTWFPaXA1Y2IteENjUl9XZ0ZtTlJ4MWoxWXhNd25idGNoY0xaUXhrZVlDY2p5XzlxWFJFMUxfYUU4Q3Bk?oc=5",
-      "latestSourceName": "www1.ru",
+      "latestPublishedAt": "Mon, 21 Dec 2026 16:27:11 GMT",
+      "latestTitle": "Лада Искра с новым мотором, рекорд Xpeng и возвращение Инны Кондаковой - За рулем",
+      "latestUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUX2J2NEJOaEFmZnhIZWI3dGp1b2ZFbmVJTllUWEVSOUcwcXpTcHducmxVaVZmV1Eyc0FNOW5BeHVKOWZycUY1dDFjeVNLblQ1bFczMHViak1BNmdwSFJyU3hOaTk4Sm5KYlo3U0R1S2x0cjR3bnfSAXtBVV95cUxQd0hWN1IwUkl0dHhmNS1OR29Icjk5UVhfaTdDXzZ0UzFOSjBxMUcyS1kzcnpaYXh4Y19mN05kNFZXUy1lRU1COE40bFVGWXZua2ZiVHhzX3pYc094YW5qWDhpWWhvakQ5T3lITTVjbF9lM3hWYWd5aEpVX1k?oc=5",
+      "latestSourceName": "За рулем",
       "sources": [
+        {
+          "title": "Лада Искра с новым мотором, рекорд Xpeng и возвращение Инны Кондаковой - За рулем",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUX2J2NEJOaEFmZnhIZWI3dGp1b2ZFbmVJTllUWEVSOUcwcXpTcHducmxVaVZmV1Eyc0FNOW5BeHVKOWZycUY1dDFjeVNLblQ1bFczMHViak1BNmdwSFJyU3hOaTk4Sm5KYlo3U0R1S2x0cjR3bnfSAXtBVV95cUxQd0hWN1IwUkl0dHhmNS1OR29Icjk5UVhfaTdDXzZ0UzFOSjBxMUcyS1kzcnpaYXh4Y19mN05kNFZXUy1lRU1COE40bFVGWXZua2ZiVHhzX3pYc094YW5qWDhpWWhvakQ5T3lITTVjbF9lM3hWYWd5aEpVX1k?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 16:27:11 GMT",
+          "sourceName": "За рулем"
+        },
+        {
+          "title": "Сибига оценил \"российский почерк\" диверсии на сербском заводе Prva Iskra - Дзеркало тижня",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjBHSlJSZDcyZTAwelB3S0FGRHlSSFFkYTB2VlZYYUZWcko2dUpCRzZVOW8teVRNd2xWOTNYaS1LbWxsZTN0QVp3RzBoMklEcU1pZnZiV1pBREJ5ODFjMjU1UndxdEtwR2Q1Q1NGSktDMHQ2YUdBZHAxam1wN1c1NXVpSnhVU1E5anVXU2dra1lseGppaEdwNFM4allRQmQ0a2fSAacBQVVfeXFMUDhBVHVNZzBDRDBnNFFybldLUE9JUDNZQUNKWUlyLWxITUREVDlxNC1KaGVWd0JEVFhlWVpOOUxoRFJDRFZhM29iNXZtQ0xUMVRRLTI2aXppVTMtMzdIVkNoZlRBVGFnT1ZzRDJDcW9OZHctaFhKR3psSE50NmpiRjRTWG51dWg0Z1NlYlc0djNSVnhKVnpOWjFOS3A4TDNXX2UxMmJFV1U?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 15:44:00 GMT",
+          "sourceName": "Дзеркало тижня"
+        },
+        {
+          "title": "\"Российский почерк\". Сибига высказался о взрывах на сербском заводе и атаках в Европе - LIGA.net",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYUZvQkNzNF91NUpSenNHNm1WOEoxaEFiWVduNWQ0T0lLS09GS2hrNEQ0LW5WX0lWUmFrdlg4dHlUV1kyaGFoV09rRmYtU2NDUHU5ZW5OV1dQRTlWbWRfQ0hVYWs0T0I4YkNvX05OZXpGZV9ieWVzZWNUakpOZ3UtcmRHbFNpMGEzQzBDODFGQkhaOEl0cDB5SkdROEJrN0c3VG96N3JjMmFpMl9VQ21ZQVJ0Qjk2anhX0gG-AUFVX3lxTFBoR1pNd2s5dG5VWnZoc2FyYXNDcnZKdGp5cVdiaFZ2Q0JSa1h0ZU1uVzJ5VERBb1FhdkZ6bElYUm1XYlVtU1JBZDJveDUwQnI2YjhQNDh1ZkpqRW83dW1PSlZuMmJqcnk2ZFotVjJLSk5seGZCQ25QaFRzYWJSVVdPU29nZmc5aUdmM3RwcW9MRkw4NjBLQzZTekl4M3o0NHJiMTFjdmhTOW1FVFFxZHVkVU1UbzRORzhTY1BIYWc?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 14:19:00 GMT",
+          "sourceName": "LIGA.net"
+        },
         {
           "title": "Как изменилась Lada Iskra: обновлённую модель показали со всех сторон - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHZsZGlLcDJiZmFqRnB5WTdWWnJ2cHFkZ0d2LWc4cENqd0d3czlkZGozdDBZRzlIMnRPb1JoNzdfclBEM3lRTlNKVDdJX2VoYkFybVJqdXdnMXY4LXpmNlQ1aFIwdkMwMXM5YVJpOWxJaU5TZ2dZaDZhNEd4V3FHOTFVVHZxa2ZWc0pxSGQzYjhqeVBZRXJIU3hleHdJajB2X29DVFczc9IBrAFBVV95cUxNaEpIQzZuRHFYUFZEd1lVMW9oNmJFaGFjb2l6SmZ2TldoTm8yMzdxSXlPa3NLVkY2MUhfLWRFdzRlUWVZNGNPeGZ2YnljX2FsSVRDU3FhNDF5a2NmUFJmR1FrOHFYckQ2eWlqWnBUV2cxTWFPaXA1Y2IteENjUl9XZ0ZtTlJ4MWoxWXhNd25idGNoY0xaUXhrZVlDY2p5XzlxWFJFMUxfYUU4Q3Bk?oc=5",
@@ -141,24 +159,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSV9rN01ybHZxVzBnWlF3dUxPOVdJekFGTW4tVDh4NVFnV19vZktJbktxUlQyeTBzNVY4YzVHVjhCRHp4d0F5TGI1b0pNQkJSUU8zc244VWsySTcxbDBOSTEzQXZxenVVRlVTT2lCTHk1SmdCb2g4eDV5XzJmZ3dxdlp30gGKAUFVX3lxTE1fVllMMkR0NFkySmdkcnluejRjc3l6Qm9RRTlRRnBJZU5FOHZTaTd5LVl6bFNTU2lsc0pfeDlfaVN6SUgtckp1a0VhVmp1S1FNNDZ1QmphSk5PYmVneFFGS010VWhlMHJCRTRKc05Ub1g4QW02WVdlWlpiTnl1clZaWFhzUGlzcWhWZw?oc=5",
           "publishedAt": "Sun, 20 Dec 2026 19:42:49 GMT",
           "sourceName": "itzine.ru"
-        },
-        {
-          "title": "Что такое обновленная Lada Iskra? Новинку АвтоВАЗа показали в деталях - iXBT.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVJPNjNxNmVkRXZ5WGh4c0dtV2RSTW83aHMzbV9oZGZjNmhXNlFOand6dnQtc0ZoSmZqUjAwTzYyNnc2YksteDFFdzRWWnRwWC16YnY2R0FPRUJXUFpJUG1CM0ZUa3R1Y3MyQlF4NVc4TVpBWEstWjhobm4yYTFEZUx0OVNzbm5iaEVxRnN3Zm9lc2Y0QWZrYS1SQlVQN21KOHlNY1NBUlA1M2xOM0NrVERn0gG3AUFVX3lxTE1oMDJza0gzQThVMl9VMkNQd21qZE5qQVh0Uk56SS1mSFp4S1pUTTlqZUZBcGRVU1VBaEhEU29GTUtRbVlPWW43LXRlbXBRZUVvV25tZXp2RTJCdXZJcExpRkZETWpXQ0JsOXVFWFhsU0IyUTNVZjd4YWxlWFVvSUtpS0dZT1dJVWdtYTAyeTNNcUdhVlZ3R3QwRjdtSUJSblIzWjVzdU5ZYXRmVmgtZGI5NjBWZEJBMA?oc=5",
-          "publishedAt": "Sun, 20 Dec 2026 19:31:00 GMT",
-          "sourceName": "iXBT.com"
-        },
-        {
-          "title": "Разведка США подозревает ГРУ в причастности к взрывам на заводе Prva Iskra в Сербии — NYT - NV",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmpCS3Bqc3Z0c3JuZUFlZ040LUpiOXJGVjl6dGNXRnlrRG9nUE9nMWJ4VnV6TjZrMnQyZVJEb08ydFFsTVVSaVNoeW1zckhZZ2dRR2VEa0V5dm1QY2xRQWhyRmdMZ1YxRDRLR1NMLWVkU0NvR3kxNC01Z0s2WS1PR3Q0RnFJejgtOVlPRmxsb3FPbkVxd0dJNUtkT0NnWF94YzZBUGlnYUdVS2dmaGg0dGR5VnY5bDVj0gGmAUFVX3lxTE5jN2NUeC0zU20tUmVWaG9KbDMtOVF1QVo5aDUxb2g2RTgwaFRHSXFXVU5LSWdPY0YwSE1rTHdiN2VtVTVZSWhGRHZydG9RaUhWRTRydW9jLWQ1VjVhSlAwdll1NjFmVmQzX1BuZ3ZBSkYzVVNLMGxvR1Frb1FnM2VSQTh3UkhGTnVuQl9BV0paSlhHbGx6U3ZxdEpCaTZJWk9KeU8tc1E?oc=5",
-          "publishedAt": "Sat, 19 Dec 2026 19:25:00 GMT",
-          "sourceName": "NV"
-        },
-        {
-          "title": "LADA Iskra, Vesta и Azimut стали самыми дешевыми новыми авто с «автоматом» в России до 2 млн рублей - CenyAvto.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iRG9XTXJFclNpVXR0UTZvdjd1V2dyX0d3ZXl3MWN1S3VTalhwelhGcGtzNWNxcmJfZHZRQ19WdEZGNkFpUV8ya3NNZW1fNDJLOG9xY1VodDI4aXIxOE9YOG01eDNHZTFWalNXSTFxQXI3S3V2czFKQ25B?oc=5",
-          "publishedAt": "Sat, 19 Dec 2026 11:03:21 GMT",
-          "sourceName": "CenyAvto.com"
         }
       ]
     },
@@ -313,15 +313,15 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 17 Dec 2026 17:03:31 GMT",
-      "latestTitle": "Путин поручил развивать цифровые сервисы для соцподдержки военных и их семей - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGZtSlVkV1RCWl9kcUFsUWpWd0V3VGdhdHdhY3YxOWtHOWJhM3drdDIzcU5td19YdlRyb2p4d1RBLXg2cmJCbkxaa0MxRHVJbTRwN3czdEpqcXhrakFER1FEMnBrcW5hbFUzdldsN3pXMS1pdUxuVmdfT1g3WFFTS0w1dnNabElQWWpqR05GS0tIZUQwUjl5b05HZXpLN1ZqR2JvQVFKUGs1a1NFVTdUS2U2TklZa1ZCV2FhUHln?oc=5",
+      "latestPublishedAt": "Mon, 21 Dec 2026 19:25:02 GMT",
+      "latestTitle": "Студенты Башкирии создали цифровые решения для реальных предприятий - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUdxdlI3RVFoTUxwVVVaNU5SNlB3LWFzTzZpOHVOMWF4ZjZseEMwb2hsQXF2Uk11VU1JTmxzMmpGZXpTbHduWVBfS3BpREQ1QWNuQzJHMlNyaE5BY0JRLVBtMGx6alVCSTB6X2p4MWZOZkY3YkZHT2FRanVseVBfZkRVdlh6U0U0WElSc0IxRWY0ZkJXSFdmdHJyRldZN05PZTNOYTAwcnJLMURrRS1wT0otTVo?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
         {
-          "title": "Путин поручил развивать цифровые сервисы для соцподдержки военных и их семей - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGZtSlVkV1RCWl9kcUFsUWpWd0V3VGdhdHdhY3YxOWtHOWJhM3drdDIzcU5td19YdlRyb2p4d1RBLXg2cmJCbkxaa0MxRHVJbTRwN3czdEpqcXhrakFER1FEMnBrcW5hbFUzdldsN3pXMS1pdUxuVmdfT1g3WFFTS0w1dnNabElQWWpqR05GS0tIZUQwUjl5b05HZXpLN1ZqR2JvQVFKUGs1a1NFVTdUS2U2TklZa1ZCV2FhUHln?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 17:03:31 GMT",
+          "title": "Студенты Башкирии создали цифровые решения для реальных предприятий - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUdxdlI3RVFoTUxwVVVaNU5SNlB3LWFzTzZpOHVOMWF4ZjZseEMwb2hsQXF2Uk11VU1JTmxzMmpGZXpTbHduWVBfS3BpREQ1QWNuQzJHMlNyaE5BY0JRLVBtMGx6alVCSTB6X2p4MWZOZkY3YkZHT2FRanVseVBfZkRVdlh6U0U0WElSc0IxRWY0ZkJXSFdmdHJyRldZN05PZTNOYTAwcnJLMURrRS1wT0otTVo?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 19:25:02 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -438,7 +438,7 @@ export const liveMarketSnapshot = {
         {
           "title": "ИИ-агенты могут искать утечки для поддельных кредитных заявок - ГИПОРТ",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTS1LVkJ4a1diQ0hMckthVVdPTjR2b0cxVlk3QkxQQTJBc1Ayb3RTTWFXS0NJUC1IWUVwMjFXOVpoU0lPMEdHbWcyaVF4cUtGWld5X2NMU0Q1aW9jSW1KTWVJbGhVUG04ZGZZWU9qR1RJUzY3VjZYZnp6dzhGamdrakN4RVBpRkludm42N2ZzVnZzdTctV3UxODhWeDQ4YXI1UTY1YlZ1OUtZS3hRMFpn?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 04:51:22 GMT",
+          "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
           "sourceName": "ГИПОРТ"
         },
         {
@@ -511,11 +511,11 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
-      "launchMentions": 1,
+      "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
       "latestTitle": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
@@ -544,12 +544,6 @@ export const liveMarketSnapshot = {
           "title": "Искусственный интеллект помогает бороться с бременем сердечной недостаточности - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZklVdno3SXZDUDZqQnlmWnRTVTZLNVNmMUw0RTR3dzlHR1d6TmU4amRzNjJHZHpyX2k3N2JadjE5WGtVWVZOQTB3RnQyeDFfMWZOVkh3ZEZpQ2ZDc3BqTUhnWnlTUFR2UlV6dlRPSDRxTGpiRi1HYkJMRlE0SV9BZllKUE4ydkFQaEh2Nk1kOXk3dw?oc=5",
           "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
-          "title": "Google запустила специализированный ИИ-сервис для медицины Gemini for healthcare - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkYVdpMWhDajc5QnJCWUs0RjkwSWo1MTJWaEZFcGZtc2RkT3YxTWNyUVczMElMcmRkLVIwLXZEZmN2TFhTY1FrSlFZcDZHTEw0UnlPQ09WZUxFa2c?oc=5",
-          "publishedAt": "Wed, 25 Nov 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -868,10 +862,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Эксперт"
         },
         {
-          "title": "Челябинку признали одним из лучших молодых предпринимателей России - 1obl.",
+          "title": "Челябинку признали одним из лучших молодых предпринимателей России - 1obl.ru",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTNLVTNkSHM5blVpZE9pQVlRek83bTBpQWF3aXkxY1BSREJnRkpPYTJ4RW91QnJLeHF6aDdBUExBMWszY0MxV2IyZV83RXUwUlBJSXBoSUgtemRzem5EaWR3dkQyc1IwZ2R0NEdrWjhDcVFLZGtJMHIyNmlOX29JUzFJWHVLeW82LTBCOHBjRVZBY0hEVnB2ZmdmTlp2WVBPZi1URnBfbVVlc2RIM05YVThBdw?oc=5",
           "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "sourceName": "1obl."
+          "sourceName": "1obl.ru"
         },
         {
           "title": "Аспирантка из Челябинска создала ИИ-сервис, помогающий понять результаты анализов - РИЦ «Югра",
@@ -950,7 +944,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 21 Dec 2026 11:46:20 GMT",
+      "latestPublishedAt": "Mon, 21 Dec 2026 11:46:15 GMT",
       "latestTitle": "Nestlé инвестирует в производственные площадки в ЮАР и Нигерии - Milknews",
       "latestUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ2ducHpFNl90LWZOdzRNaGFwR2lFdTl3UzUycDBwdGVsa2VaYVE2Q1NPTloxVUdRLUJSTkJLMUVxTEFzM0xfYmtfdTMxRVE5R21XeU5lazM1cGkzN1czbQ?oc=5",
       "latestSourceName": "Milknews",
@@ -958,7 +952,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Nestlé инвестирует в производственные площадки в ЮАР и Нигерии - Milknews",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ2ducHpFNl90LWZOdzRNaGFwR2lFdTl3UzUycDBwdGVsa2VaYVE2Q1NPTloxVUdRLUJSTkJLMUVxTEFzM0xfYmtfdTMxRVE5R21XeU5lazM1cGkzN1czbQ?oc=5",
-          "publishedAt": "Mon, 21 Dec 2026 11:46:20 GMT",
+          "publishedAt": "Mon, 21 Dec 2026 11:46:15 GMT",
           "sourceName": "Milknews"
         },
         {
@@ -1451,16 +1445,22 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 9,
-      "sourceCount7d": 5,
+      "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
-      "latestTitle": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
-      "latestSourceName": "ВКонтакте",
+      "latestPublishedAt": "Mon, 21 Dec 2026 17:03:41 GMT",
+      "latestTitle": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
+      "latestUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
+      "latestSourceName": "Онлайн Тамбов.ру",
       "sources": [
+        {
+          "title": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
+          "publishedAt": "Mon, 21 Dec 2026 17:03:41 GMT",
+          "sourceName": "Онлайн Тамбов.ру"
+        },
         {
           "title": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
@@ -1474,22 +1474,16 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
-          "title": "Охваты в соцсетях упали: что проверить и как вернуть показы за четыре недели - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qa21mTlhPZXFzeXMxWDh2RUNRV1pZcDFZX2M2Y2VocVNseTd5dEg5bHlOa1VDWlY4bzl5c1hlZndzU1FtSGhpTzM1eTl6ZkZFWTBB?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 08:57:51 GMT",
-          "sourceName": "Sostav.ru"
+          "title": "YouTube сохранил аудиторию в России: видеосервисы усилили борьбу за зрителей - Версия - versia.ru",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNXBfTVhKVUs3bGJjSF81eWFhQ1Q1TC1RTWNjaGNFZzZlbDJncE5ES0NyN2FxUFRTSmFJVWtzbFBBVVJxOGZ4aUpfQ0F6UjByQlItdFF4cHpSajh1d0xzeXVQc2s1M3BXUDNrWUdfSkFnMElaWFdacGRVcTl0S2xpTlhsV0xoN2lPVGYwcTUzendrbW10ZkNEctIBngFBVV95cUxNZkxzS284bWU1T3JobHFSbmV6ZEJkcE9VZVRtYVBlSVJWSFJodk9vdDF3U0tjUWlacXA5U010b29OUEJNTVA5MHBCaWhEblVyWXQwNk9VdWRPdzFZS1pKTVFoanR2cFBRLWVST1c0QmxNN19Bb1ZUOTU2YXZxTUp4WTFpU1BsTkhrc09wS0xycjNzaVFudnJFMk1aWUhqZw?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 10:01:00 GMT",
+          "sourceName": "versia.ru"
         },
         {
           "title": "Россиян, использующих ИИ-сервисы хотя бы раз в месяц, стало вдвое больше за последний год - НДН.Инфо",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmJfT2tVNVdQRjlqdGZDci1iN2c3aTRDTkNMUlZGR05NeUh5STNQYWRsUGhnNmdfY2w1b2RvSjlBQmNTQkl0LUNZMjRNSF9VYzZLdUstYTRlSHkxZk14OFljXzFzWGVualpUVU0xcWM0a3NBTVpTZ3VmaTFTTEhuOVFkazNvVnB6dWtpVHFFNEU4cjdIYl9ocDhHTDZ0bHVfWFZXY21WbFNvdTVoQ2IxM3V2ZE1EdTRpakRHNmxkTW1vaHNa0gHMAUFVX3lxTE1FX2VVSnVWSHdlUzJmR3gwWWd2SUZabHdrcFNWWVgyQ1dod1AtaTdGMThtbXZZRXd6Q0VkbWdteDl1azYtRXVpbW04RG1RcmR5VHVYNkRBa3c1LUN6VFp4NzFXbno3ZmViSDI3aXNjNW5maTFsWDg3cVNuTUlDcldiWXBpd2VFUGVsQ2c4LUNscTNsR3lha0Q2NXMzVzROY3BKSml6NjlDYnVKeGNmVWNHbGprVFlmaDFpWDJyeVF3SzVuOWtmeDVGczJjQQ?oc=5",
           "publishedAt": "Wed, 16 Dec 2026 07:50:07 GMT",
           "sourceName": "НДН.Инфо"
-        },
-        {
-          "title": "Искусственный интеллект в 55 раз увеличил охват проверок ГАТИ в Петербурге - petrograd.ru",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IZm5NR1dPZFVmRFVraHlFT1JndDlsYTA1dnpxQ1Bkem5vZ3ZQcml0WHpuTUFmbkViaWFXb253VmJTV3gyQ3ozeEhfMHhOai1zQkE1LWpB?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 14:36:14 GMT",
-          "sourceName": "petrograd.ru"
         }
       ]
     },
