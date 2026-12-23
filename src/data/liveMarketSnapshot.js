@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-22T20:36:31.794Z",
+  "generatedAt": "2026-12-23T00:50:40.344Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -143,12 +143,6 @@ export const liveMarketSnapshot = {
           "sourceName": "Лада.Онлайн"
         },
         {
-          "title": "ЕС направляет экспертов в Сербию для расследования взрывов на заводе Prva Iskra — The Guardian - Дзеркало тижня",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR0d2SHhvVms5b19BdjJ6YlBldk1tcTcyV3dpNnhfQVdUcmMtbGsyQTBESE5LWWMxUmhPVDJfZUhYLUxIVTh5azR1NUl5alBLSTFwTERQMnNVV2h0amQ5Rll4RjkyS21Xb0JCSUpWMnA5ekVSVGdDaEw4UzJrNFp4bDRjckI3TXAyZXJpeFdRQTV2a1Jnc0Z1X3ptOWZjNHBxX3ZCUnpMYTd4bmxQbnfSAbMBQVVfeXFMUExSeWZYNjExb2VLbFAwYnRYZ0d6Z19Qc0t5czg1SXhEbHUyQ3Jaay0xUXo3Sng0N2FEeV96d3pkTnNpbUhKWFVtODBSSmZzYV9pSDYxMDlQUnZLclRPT29XOTlpTjJ6dTFPaDFWOFZ6RjlNSFNrUUpXLVgwSGFLR3JDLVJiUHBUeWRqb1l4ME9YeUNnN3FiRmRFWjEwVVV1eGtucHpaMmhmUzUyZkZad0lYUEU?oc=5",
-          "publishedAt": "Tue, 22 Dec 2026 00:14:00 GMT",
-          "sourceName": "Дзеркало тижня"
-        },
-        {
           "title": "Как изменилась Lada Iskra: обновлённую модель показали со всех сторон - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHZsZGlLcDJiZmFqRnB5WTdWWnJ2cHFkZ0d2LWc4cENqd0d3czlkZGozdDBZRzlIMnRPb1JoNzdfclBEM3lRTlNKVDdJX2VoYkFybVJqdXdnMXY4LXpmNlQ1aFIwdkMwMXM5YVJpOWxJaU5TZ2dZaDZhNEd4V3FHOTFVVHZxa2ZWc0pxSGQzYjhqeVBZRXJIU3hleHdJajB2X29DVFczc9IBrAFBVV95cUxNaEpIQzZuRHFYUFZEd1lVMW9oNmJFaGFjb2l6SmZ2TldoTm8yMzdxSXlPa3NLVkY2MUhfLWRFdzRlUWVZNGNPeGZ2YnljX2FsSVRDU3FhNDF5a2NmUFJmR1FrOHFYckQ2eWlqWnBUV2cxTWFPaXA1Y2IteENjUl9XZ0ZtTlJ4MWoxWXhNd25idGNoY0xaUXhrZVlDY2p5XzlxWFJFMUxfYUU4Q3Bk?oc=5",
           "publishedAt": "Mon, 21 Dec 2026 05:13:00 GMT",
@@ -159,6 +153,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSV9rN01ybHZxVzBnWlF3dUxPOVdJekFGTW4tVDh4NVFnV19vZktJbktxUlQyeTBzNVY4YzVHVjhCRHp4d0F5TGI1b0pNQkJSUU8zc244VWsySTcxbDBOSTEzQXZxenVVRlVTT2lCTHk1SmdCb2g4eDV5XzJmZ3dxdlp30gGKAUFVX3lxTE1fVllMMkR0NFkySmdkcnluejRjc3l6Qm9RRTlRRnBJZU5FOHZTaTd5LVl6bFNTU2lsc0pfeDlfaVN6SUgtckp1a0VhVmp1S1FNNDZ1QmphSk5PYmVneFFGS010VWhlMHJCRTRKc05Ub1g4QW02WVdlWlpiTnl1clZaWFhzUGlzcWhWZw?oc=5",
           "publishedAt": "Sun, 20 Dec 2026 19:42:49 GMT",
           "sourceName": "itzine.ru"
+        },
+        {
+          "title": "Что такое обновленная Lada Iskra? Новинку АвтоВАЗа показали в деталях - iXBT.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVJPNjNxNmVkRXZ5WGh4c0dtV2RSTW83aHMzbV9oZGZjNmhXNlFOand6dnQtc0ZoSmZqUjAwTzYyNnc2YksteDFFdzRWWnRwWC16YnY2R0FPRUJXUFpJUG1CM0ZUa3R1Y3MyQlF4NVc4TVpBWEstWjhobm4yYTFEZUx0OVNzbm5iaEVxRnN3Zm9lc2Y0QWZrYS1SQlVQN21KOHlNY1NBUlA1M2xOM0NrVERn0gG3AUFVX3lxTE1oMDJza0gzQThVMl9VMkNQd21qZE5qQVh0Uk56SS1mSFp4S1pUTTlqZUZBcGRVU1VBaEhEU29GTUtRbVlPWW43LXRlbXBRZUVvV25tZXp2RTJCdXZJcExpRkZETWpXQ0JsOXVFWFhsU0IyUTNVZjd4YWxlWFVvSUtpS0dZT1dJVWdtYTAyeTNNcUdhVlZ3R3QwRjdtSUJSblIzWjVzdU5ZYXRmVmgtZGI5NjBWZEJBMA?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 19:31:00 GMT",
+          "sourceName": "iXBT.com"
         }
       ]
     },
@@ -166,7 +166,7 @@ export const liveMarketSnapshot = {
       "companyId": "just-ai",
       "companyName": "Just AI",
       "sourceCount30d": 4,
-      "sourceCount7d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -320,7 +320,7 @@ export const liveMarketSnapshot = {
       "companyId": "piklema",
       "companyName": "Piklema",
       "sourceCount30d": 6,
-      "sourceCount7d": 1,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -334,6 +334,12 @@ export const liveMarketSnapshot = {
           "title": "Студенты Башкирии создали цифровые решения для реальных предприятий - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUdxdlI3RVFoTUxwVVVaNU5SNlB3LWFzTzZpOHVOMWF4ZjZseEMwb2hsQXF2Uk11VU1JTmxzMmpGZXpTbHduWVBfS3BpREQ1QWNuQzJHMlNyaE5BY0JRLVBtMGx6alVCSTB6X2p4MWZOZkY3YkZHT2FRanVseVBfZkRVdlh6U0U0WElSc0IxRWY0ZkJXSFdmdHJyRldZN05PZTNOYTAwcnJLMURrRS1wT0otTVo?oc=5",
           "publishedAt": "Mon, 21 Dec 2026 19:34:46 GMT",
+          "sourceName": "prospect.com.ru"
+        },
+        {
+          "title": "Путин поручил развивать цифровые сервисы для соцподдержки военных и их семей - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOGZtSlVkV1RCWl9kcUFsUWpWd0V3VGdhdHdhY3YxOWtHOWJhM3drdDIzcU5td19YdlRyb2p4d1RBLXg2cmJCbkxaa0MxRHVJbTRwN3czdEpqcXhrakFER1FEMnBrcW5hbFUzdldsN3pXMS1pdUxuVmdfT1g3WFFTS0w1dnNabElQWWpqR05GS0tIZUQwUjl5b05HZXpLN1ZqR2JvQVFKUGs1a1NFVTdUS2U2TklZa1ZCV2FhUHln?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 17:03:31 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -352,12 +358,6 @@ export const liveMarketSnapshot = {
           "title": "Piklema расскажет о новых «цифровых советчиках» - dprom.online",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5yUEx1ZEYtS0tDbWMzc3o3bDNOcjZUR1FaOW05b1Rvd2hUeTFGeFh3ZS0wOUNwS1UyaGlEbWM5cVp5QjdjT2h4MVVyeW01NjBWR1IzeTZiVlNkSUp0Y210c0x5QmR5QnpPQ0VGcU9kMHhYQy14UjI2N1RTNGhqLS1JVHhxT0YtZkE?oc=5",
           "publishedAt": "Tue, 24 Nov 2026 11:03:39 GMT",
-          "sourceName": "dprom.online"
-        },
-        {
-          "title": "«Пиклема» и ПИР будут развивать решения для роботизации и цифровизации горнодобывающей отрасли - dprom.online",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnVmUklGNXZicEJxVURmbFNvNllVU1lySDBUQk1sVmIwSUFmWXYwNmJJd0gwTS1FR0VTTkVKY01nQ0daSjc2TVFzdFcyUzV5bU95WVFOYnhJd2RJa1hlSm5zTjAxR1NuQ29jdE9BQWp4dTE4RmtjUXFmYnNKTEd5aQ?oc=5",
-          "publishedAt": "Tue, 24 Nov 2026 05:15:21 GMT",
           "sourceName": "dprom.online"
         }
       ]
@@ -417,7 +417,7 @@ export const liveMarketSnapshot = {
     "smart-engines": {
       "companyId": "smart-engines",
       "companyName": "Smart Engines",
-      "sourceCount30d": 6,
+      "sourceCount30d": 5,
       "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -1462,16 +1462,22 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 9,
-      "sourceCount7d": 5,
+      "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 21 Dec 2026 17:44:58 GMT",
-      "latestTitle": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
-      "latestSourceName": "Онлайн Тамбов.ру",
+      "latestPublishedAt": "Tue, 22 Dec 2026 12:39:36 GMT",
+      "latestTitle": "НСА: охват страхованием сельхозземель существенно вырос в ряде регионов России - Страхование сегодня",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wbkp3T28wVkZ2Y3czUmJiR21TdVpNdy1HSjVkRzVzLTJzRkRNSHFsZWNoQmpPOWZYNXlNeUNvN3FxOWhFN0c2Q0c1R2pycWc?oc=5",
+      "latestSourceName": "Страхование сегодня",
       "sources": [
+        {
+          "title": "НСА: охват страхованием сельхозземель существенно вырос в ряде регионов России - Страхование сегодня",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wbkp3T28wVkZ2Y3czUmJiR21TdVpNdy1HSjVkRzVzLTJzRkRNSHFsZWNoQmpPOWZYNXlNeUNvN3FxOWhFN0c2Q0c1R2pycWc?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 12:39:36 GMT",
+          "sourceName": "Страхование сегодня"
+        },
         {
           "title": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
@@ -1495,12 +1501,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
           "publishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
           "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Россиян, использующих ИИ-сервисы хотя бы раз в месяц, стало вдвое больше за последний год - НДН.Инфо",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmJfT2tVNVdQRjlqdGZDci1iN2c3aTRDTkNMUlZGR05NeUh5STNQYWRsUGhnNmdfY2w1b2RvSjlBQmNTQkl0LUNZMjRNSF9VYzZLdUstYTRlSHkxZk14OFljXzFzWGVualpUVU0xcWM0a3NBTVpTZ3VmaTFTTEhuOVFkazNvVnB6dWtpVHFFNEU4cjdIYl9ocDhHTDZ0bHVfWFZXY21WbFNvdTVoQ2IxM3V2ZE1EdTRpakRHNmxkTW1vaHNa0gHMAUFVX3lxTE1FX2VVSnVWSHdlUzJmR3gwWWd2SUZabHdrcFNWWVgyQ1dod1AtaTdGMThtbXZZRXd6Q0VkbWdteDl1azYtRXVpbW04RG1RcmR5VHVYNkRBa3c1LUN6VFp4NzFXbno3ZmViSDI3aXNjNW5maTFsWDg3cVNuTUlDcldiWXBpd2VFUGVsQ2c4LUNscTNsR3lha0Q2NXMzVzROY3BKSml6NjlDYnVKeGNmVWNHbGprVFlmaDFpWDJyeVF3SzVuOWtmeDVGczJjQQ?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 08:14:51 GMT",
-          "sourceName": "НДН.Инфо"
         }
       ]
     },
