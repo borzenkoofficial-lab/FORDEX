@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-24T17:58:54.826Z",
+  "generatedAt": "2026-12-24T22:27:34.860Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,23 +24,17 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 2,
-      "sourceCount7d": 2,
+      "sourceCount30d": 1,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sun, 20 Dec 2026 13:18:00 GMT",
-      "latestTitle": "Глава Cognitive Pilot назвала Россию мировым лидером по роботизированным системам с ИИ - Overclockers.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0pSeFVBVi1Yb0tlUWJnMldRQzNHdFdNckdZUjBsVlV1X2pVOTEyQkVINFFhU1ZPRHdxTF9EQ0NxeS1fVjJZTm9IcDA2MkpNRG41dFZuU29idkRjSi1xdTJrcDM4RHJzQWo0QTNMWURqYWtYNHRlb1h3cmxmbUZCLXo1X05GXzlESU9jQU1NLXNFUVhPTk9JVEZyY0tVREVqMkI3YS11alJIZlFIY0RUSmYxYWxCdm1YMTdBRkpKS3FRUk5wN2dzWXlJRnh3MjBQbFdwdG9PZllYMWxC0gHbAUFVX3lxTE11US0yX2RFQmNpV3NnOXJXRmVEMjJoWUptRGZnM0NPSWY4V01DcmhCM2puWFVla3lHR1N3Y2RCeGZYMDVzMGxuNmZnZzBQcWVOOUNqN3RQTGVDWFFEQ0F2T0ZWeFZNSWdIRWFZZ240WW4yRzczXzdIbEdFNUk1Y0FsTGEzSDRQREUwVjBfeE41bjdKLXcxLUFfVjRHWFRoR0F1WGh0enVIVmQ1RVJ1RENqOFlPdEhMVkpCSlNPTmpiWmY0NW9sTThUQUR2X1VVRk9kcWhZMFNfZFpnQQ?oc=5",
-      "latestSourceName": "Overclockers.ru",
+      "latestPublishedAt": "Sun, 20 Dec 2026 07:48:00 GMT",
+      "latestTitle": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
+      "latestSourceName": "www1.ru",
       "sources": [
-        {
-          "title": "Глава Cognitive Pilot назвала Россию мировым лидером по роботизированным системам с ИИ - Overclockers.ru",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY0pSeFVBVi1Yb0tlUWJnMldRQzNHdFdNckdZUjBsVlV1X2pVOTEyQkVINFFhU1ZPRHdxTF9EQ0NxeS1fVjJZTm9IcDA2MkpNRG41dFZuU29idkRjSi1xdTJrcDM4RHJzQWo0QTNMWURqYWtYNHRlb1h3cmxmbUZCLXo1X05GXzlESU9jQU1NLXNFUVhPTk9JVEZyY0tVREVqMkI3YS11alJIZlFIY0RUSmYxYWxCdm1YMTdBRkpKS3FRUk5wN2dzWXlJRnh3MjBQbFdwdG9PZllYMWxC0gHbAUFVX3lxTE11US0yX2RFQmNpV3NnOXJXRmVEMjJoWUptRGZnM0NPSWY4V01DcmhCM2puWFVla3lHR1N3Y2RCeGZYMDVzMGxuNmZnZzBQcWVOOUNqN3RQTGVDWFFEQ0F2T0ZWeFZNSWdIRWFZZ240WW4yRzczXzdIbEdFNUk1Y0FsTGEzSDRQREUwVjBfeE41bjdKLXcxLUFfVjRHWFRoR0F1WGh0enVIVmQ1RVJ1RENqOFlPdEhMVkpCSlNPTmpiWmY0NW9sTThUQUR2X1VVRk9kcWhZMFNfZFpnQQ?oc=5",
-          "publishedAt": "Sun, 20 Dec 2026 13:18:00 GMT",
-          "sourceName": "Overclockers.ru"
-        },
         {
           "title": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
@@ -233,7 +227,7 @@ export const liveMarketSnapshot = {
     "neiry": {
       "companyId": "neiry",
       "companyName": "Neiry",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -267,6 +261,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QS2tlTTRBSFBFMFpBN184ODJVNW1KLTVoZUEzY2FMcm1PazZUUnNuWGRmOWlBNlhBQTRzX2p0RFh6R2tCMFdxdXl6ODVQeEV3bzlFUzZUc3VGWFE3ZHpyOE52SUVDeVFPN005NEZtNTN1TUE?oc=5",
           "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
           "sourceName": "Techora.ru"
+        },
+        {
+          "title": "Издевательство над животными. Российские «исследователи» превращают голубей в биологические дроны - NV Техно",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGZvaFlQSFU0alF1dHgwa0VDUUdqZjJSUjh6SkY5UVNHbFN6NUU2c1BCODVBQnNDLUNXZW5GNC1rRFU5MnN1Q0pxYzNhcGx1V3ZHakR4S05ORk9KdmsyZUQ5YnVreFFzd0h4a1VNV1p5RDhVM3BaZTFIcWViS3l4Z1NYczkwWkc5VksxT2FKOG5oOXhoSjJzcHJ3UXFsdUNWeWRLZFdKeXJ5a0JBNGU0ZEpLUlJxWjl1LTk5cTlVNHF4RjFqcC1j0gG8AUFVX3lxTE9FXzBzdG5sQTVqY2V1eVoxSktwLU5zWWJTbFBfRGFlZ3dWVzJVZXRvUFJJYWlmRVd2THZxTlI4YkYxcDVNa2xfY3dMVEpPUk1LMGhiV08wemd4Q1dxY1BXaVJ6ZmlQamo1UXdhRzlVNnB0czNUVkhsQ3JGeUItdzUyVFI5NGFBNzZXbjcyZWxnQ2NRTlF6NjJWdkhQaTUtbkU3dV9scU83WHZ6T3hmUDNiNEhXSVgwMVpWVXV1?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "sourceName": "NV Техно"
         }
       ]
     },
@@ -319,7 +319,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 3,
+      "sourceCount30d": 4,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -340,6 +340,12 @@ export const liveMarketSnapshot = {
           "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "sourceName": "prospect.com.ru"
+        },
+        {
+          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -405,13 +411,13 @@ export const liveMarketSnapshot = {
     "smart-engines": {
       "companyId": "smart-engines",
       "companyName": "Smart Engines",
-      "sourceCount30d": 7,
+      "sourceCount30d": 6,
       "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 1,
-      "latestPublishedAt": "Thu, 24 Dec 2026 13:45:43 GMT",
+      "latestPublishedAt": "Thu, 24 Dec 2026 13:47:19 GMT",
       "latestTitle": "Smart Engines обновила сканер паспорта для РКО и выдачи кредитов, позволяющий снизить затраты на проверку паспорта - Finversia",
       "latestUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONFRUalhzd0RNTm9MYVVoelJMM3JuY1lMRWFWbnRqS1pNMGlzNnFyZTFsd3FPTEstV184WVpmOFJMS0xRaGYwTXJIVWxob0pERll6U2hZeEJhb1I0UWJJTEdDZEg0clFNOTRGU29oZTBLckJDUEIzcUJfTE5nbEJULWhBbkhjSGgwUTl0MzFvTmlZbk9JaWlkT0NaS2dRYmNTWXY4YXNDcHBMWldWa1N2LUhnV2xvdUdPV3hZLXMtNjdBaG1OR2tRc09MLW8xa3RiN2FqMHRKZEgyaDMyRTFkbTFweUNXS0ZlcXlZandpTmtiaURjLWtmcVkxdFlOZFE?oc=5",
       "latestSourceName": "Finversia",
@@ -419,7 +425,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Smart Engines обновила сканер паспорта для РКО и выдачи кредитов, позволяющий снизить затраты на проверку паспорта - Finversia",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONFRUalhzd0RNTm9MYVVoelJMM3JuY1lMRWFWbnRqS1pNMGlzNnFyZTFsd3FPTEstV184WVpmOFJMS0xRaGYwTXJIVWxob0pERll6U2hZeEJhb1I0UWJJTEdDZEg0clFNOTRGU29oZTBLckJDUEIzcUJfTE5nbEJULWhBbkhjSGgwUTl0MzFvTmlZbk9JaWlkT0NaS2dRYmNTWXY4YXNDcHBMWldWa1N2LUhnV2xvdUdPV3hZLXMtNjdBaG1OR2tRc09MLW8xa3RiN2FqMHRKZEgyaDMyRTFkbTFweUNXS0ZlcXlZandpTmtiaURjLWtmcVkxdFlOZFE?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 13:45:43 GMT",
+          "publishedAt": "Thu, 24 Dec 2026 13:47:19 GMT",
           "sourceName": "Finversia"
         },
         {
@@ -503,13 +509,13 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 7,
-      "sourceCount7d": 4,
+      "sourceCount30d": 8,
+      "sourceCount7d": 5,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 08:46:29 GMT",
+      "latestPublishedAt": "Thu, 24 Dec 2026 15:17:59 GMT",
       "latestTitle": "Команда Webiomed разработала модель предсказания временной утраты трудоспособности - Webiomed",
       "latestUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2Q5UHhfb1YyaHpmOTJiMDVSZDRaNTl5YW13UFFYVjgzd1c3UzZpblY1di02ZDFQbEZrOWNvMWFtcWpvRFhKU0lvM2N5YlVTSFFwNVJKdEsxdkxvUmF0aDFxaHdBQmI0Ny1ZckxpQmdFeWIxbF90dng4cDZZMUl1RGs2aU0zMHZhQ3c?oc=5",
       "latestSourceName": "Webiomed",
@@ -517,7 +523,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Команда Webiomed разработала модель предсказания временной утраты трудоспособности - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2Q5UHhfb1YyaHpmOTJiMDVSZDRaNTl5YW13UFFYVjgzd1c3UzZpblY1di02ZDFQbEZrOWNvMWFtcWpvRFhKU0lvM2N5YlVTSFFwNVJKdEsxdkxvUmF0aDFxaHdBQmI0Ny1ZckxpQmdFeWIxbF90dng4cDZZMUl1RGs2aU0zMHZhQ3c?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 08:46:29 GMT",
+          "publishedAt": "Thu, 24 Dec 2026 15:17:59 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -533,15 +539,15 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
+          "title": "Рынок искусственного интеллекта для здравоохранения России - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcW5RQlZzaEo4Ymo0cENLQ0N1aUcxX3VTM1NjZ2JlUWxSNGlwcU5oUi1NRHp4NjRlM29id0NtckVINU9YR0VJNHlvTUF5d2ZpOThGNEFNbmhUejVvVG9PaTlHV1c5WTJZazRwQ2p1OU1HS3RXdjhrS3NlWnQwTFhfUDkwX3FpeGNyejhPVUVHWVU?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         },
         {
-          "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEM0JBZEV3a2pQdG1XWmJuZkxPMk80cW1BQmlaZ0Mtc05hNWpnLVFtcnVHcHFIenRORHZ5b05qTU02X282MlcyclQxbEFzS2YzSW94bndleHdmV3NwT05sSTlGTlk3bFdEQlFkTGRacGh4VzVqVndweQ?oc=5",
-          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -941,7 +947,7 @@ export const liveMarketSnapshot = {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
       "sourceCount30d": 4,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1107,7 +1113,7 @@ export const liveMarketSnapshot = {
     "reels-boss": {
       "companyId": "reels-boss",
       "companyName": "Reels Boss",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -1128,12 +1134,6 @@ export const liveMarketSnapshot = {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 05:04:40 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "🔥 Новое за неделю Reels Boss - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOajRNU0xCMFhXQzJyaXMwcEZOejk2S1NpQnBKZjRyTk9NZWhJUWRrdHZObEdfaTgyS0NtcWdBeFN5RGoxUnE3bjFfZzJRVm5renJz?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Sostav.ru"
         }
       ]
