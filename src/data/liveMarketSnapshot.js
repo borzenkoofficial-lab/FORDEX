@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-23T18:18:50.602Z",
+  "generatedAt": "2026-12-24T00:58:31.194Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -120,7 +120,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 5,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -165,7 +165,7 @@ export const liveMarketSnapshot = {
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -199,12 +199,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTlnQmFPZGJfT0htb2M4LUU4UVl2QTBuUEx0OVRacUpqNTI5TW93bmFlZnc4VzdiUUlXbWNqWlI1ZEpncmd2cmtid1pXblBlT2toZjY2VDZWZWVpTlNNSmtjWWFxQm9vSGFrdTFtekRYZHRCVTdpcDN0Wm95TzE4NWJkVk40cTFKTy01a1RWOU9fR3VNRHc5WVllYnBjWkhPMWh0MFF6LUpRYVBPOWt5LQ?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
           "sourceName": "Компьютерра"
-        },
-        {
-          "title": "Just AI представила собственный синтез речи и студию голосовых ИИ-агентов - Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEc1TWxLSkRTd1p0S0xYUVV5eEVLUjJiZFFHMEtoOG92eVR4a2l4QTlXMDkzTlE5Skd3YlA1TTFKZFVOZUw1LVhmVWlzVEJhZ2J4MTdiUUlubEJ3enFVUjlubGpOdE1pdE5idFQ0SjBmNWhCTXVWUTgyV2JiNV9faWhOT3h3T3FaSnNIVXozanhVa0pPdmM5c2tMODhaY3BIUVRzR0Q3Zl8?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Ведомости"
         }
       ]
     },
@@ -233,7 +227,7 @@ export const liveMarketSnapshot = {
     "neiry": {
       "companyId": "neiry",
       "companyName": "Neiry",
-      "sourceCount30d": 7,
+      "sourceCount30d": 6,
       "sourceCount7d": 1,
       "fundingMentions": 1,
       "dealMentions": 0,
@@ -534,7 +528,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 23 Dec 2026 14:42:57 GMT",
+      "latestPublishedAt": "Wed, 23 Dec 2026 17:53:35 GMT",
       "latestTitle": "К платформе Webiomed подключено 56 регионов: итоги 2026 года - Webiomed",
       "latestUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ma3psbG15NTZOSXV5RVh6NThFMzd3UDlPdmZkQkc1bUJxTDJVOXRyd09PT21JLUR3Z2dlaUh3ZXp5Z0hxZHV3UXFyQzJCdk83b0owMW4zMVI4STg4NG5VTTJObw?oc=5",
       "latestSourceName": "Webiomed",
@@ -542,7 +536,7 @@ export const liveMarketSnapshot = {
         {
           "title": "К платформе Webiomed подключено 56 регионов: итоги 2026 года - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ma3psbG15NTZOSXV5RVh6NThFMzd3UDlPdmZkQkc1bUJxTDJVOXRyd09PT21JLUR3Z2dlaUh3ZXp5Z0hxZHV3UXFyQzJCdk83b0owMW4zMVI4STg4NG5VTTJObw?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 14:42:57 GMT",
+          "publishedAt": "Wed, 23 Dec 2026 17:53:35 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -984,7 +978,7 @@ export const liveMarketSnapshot = {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
       "sourceCount30d": 4,
-      "sourceCount7d": 2,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1007,10 +1001,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
-          "title": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
-          "publishedAt": "Tue, 15 Dec 2026 14:16:32 GMT",
-          "sourceName": "Sostav.ru"
+          "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео - Хабр",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbVM3Q0hQaURHQ2JmYkNEalI1QjM5MElmMmhWSU9ETzdwZzNSbERBa1B0dnlFc3ZRU0pzWU5BT3d4ZW1JVF9XYVJ3Y0M5Z9IBWEFVX3lxTE1uTXBkUHZOVU00MnBRbm9tVE82YW1rbzFkekpheGZZV0NTY0hxdmQ2S0ZId3p4NWN6YTZsQnBMcHB1cndQNTRnWjZCWVNETE9mdnVvaEtKSUg?oc=5",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "sourceName": "Хабр"
         },
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
@@ -1460,17 +1454,29 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
-      "sourceCount7d": 4,
+      "sourceCount30d": 10,
+      "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 21 Dec 2026 17:44:58 GMT",
-      "latestTitle": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
-      "latestUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
-      "latestSourceName": "Онлайн Тамбов.ру",
+      "latestPublishedAt": "Wed, 23 Dec 2026 06:53:25 GMT",
+      "latestTitle": "Минцифры снизило прогноз охвата населения России сетями 5G - Ведомости",
+      "latestUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQS1Wdjc0VDkwUHYzWlNMYzY2YkY2dW5WMWtFdEN2ZVJpeHcxV1pkSkpYZUZ2SlNsQmRHSVJSY3VVQlRRd21XSTU3enZVRWM0WXZjbWNYYkRsTlN2U1hfMWRNaGM2UDRQNkp3TjBleXptcUpTeU11WWZTSUxmY0VwWlI5S0pzbm5NODgxc3NB?oc=5",
+      "latestSourceName": "Ведомости",
       "sources": [
+        {
+          "title": "Минцифры снизило прогноз охвата населения России сетями 5G - Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQS1Wdjc0VDkwUHYzWlNMYzY2YkY2dW5WMWtFdEN2ZVJpeHcxV1pkSkpYZUZ2SlNsQmRHSVJSY3VVQlRRd21XSTU3enZVRWM0WXZjbWNYYkRsTlN2U1hfMWRNaGM2UDRQNkp3TjBleXptcUpTeU11WWZTSUxmY0VwWlI5S0pzbm5NODgxc3NB?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 06:53:25 GMT",
+          "sourceName": "Ведомости"
+        },
+        {
+          "title": "Новости НСА: охват страхованием сельхозземель существенно вырос в ряде регионов России - Korins",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTRpMWFVbHV4Qlh2Wlc0TFoyTkh5SWp1NDVMNlMwLWJhZ19GRy16bkd3MGJvaEg0N1JpZHhuMFoxUndFUFJ5aFJkb0dkZFlxamFMeUhHWS1UYVFxZDZFSEE0cGl0UHZfejVqZ3V5REdfM0xfZXFBNW5YTF9fYlJFY3R4SUZjX0pscVRid3ZqemFXSTdacmpwVlJTYzZzV0RqSUtaOGxSalJxM29pbGJNenVR?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 09:04:58 GMT",
+          "sourceName": "Korins"
+        },
         {
           "title": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
@@ -1488,18 +1494,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
           "publishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
           "sourceName": "ВКонтакте"
-        },
-        {
-          "title": "Четверть PR-специалистов планируют измерять охваты и просмотры в 2027 году - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYkw2NHpLTUk4U1RRaDhqWTZTR3hab0UtYXN2a21fdVNRNmNKNTh1Q055Z0RrT0hraXJyMGlKZDY0aVZMR0l0empwb3VCUmxhSzRhVTBFbzh3WGNGOVM0TDU2N2lJT2RubFFyWEJkaE1rQzlNam9ZTU52Q2Vqd1FjTlNHYnY2cG92LWQ2X3FzMGJ5TGxtdDJaZlJqd2hMRENsamZVeC1zTm1GMU5WQlZrNkRXNA?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 16:04:03 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Россиян, использующих ИИ-сервисы хотя бы раз в месяц, стало вдвое больше за последний год - НДН.Инфо",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmJfT2tVNVdQRjlqdGZDci1iN2c3aTRDTkNMUlZGR05NeUh5STNQYWRsUGhnNmdfY2w1b2RvSjlBQmNTQkl0LUNZMjRNSF9VYzZLdUstYTRlSHkxZk14OFljXzFzWGVualpUVU0xcWM0a3NBTVpTZ3VmaTFTTEhuOVFkazNvVnB6dWtpVHFFNEU4cjdIYl9ocDhHTDZ0bHVfWFZXY21WbFNvdTVoQ2IxM3V2ZE1EdTRpakRHNmxkTW1vaHNa0gHMAUFVX3lxTE1FX2VVSnVWSHdlUzJmR3gwWWd2SUZabHdrcFNWWVgyQ1dod1AtaTdGMThtbXZZRXd6Q0VkbWdteDl1azYtRXVpbW04RG1RcmR5VHVYNkRBa3c1LUN6VFp4NzFXbno3ZmViSDI3aXNjNW5maTFsWDg3cVNuTUlDcldiWXBpd2VFUGVsQ2c4LUNscTNsR3lha0Q2NXMzVzROY3BKSml6NjlDYnVKeGNmVWNHbGprVFlmaDFpWDJyeVF3SzVuOWtmeDVGczJjQQ?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 08:14:51 GMT",
-          "sourceName": "НДН.Инфо"
         }
       ]
     },
