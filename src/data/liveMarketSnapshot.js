@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-24T00:58:31.194Z",
+  "generatedAt": "2026-12-24T09:34:12.437Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -68,7 +68,7 @@ export const liveMarketSnapshot = {
       "companyId": "dbrain",
       "companyName": "Dbrain",
       "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -120,16 +120,22 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 5,
+      "sourceCount7d": 6,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 22 Dec 2026 09:27:00 GMT",
-      "latestTitle": "Хабаровские футболисты взяли три золота на Iskra Cup (ФОТО) - Новости Хабаровска",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84VjVmdjFjSjZyTHU4VHdjVmZyczRiVUlFTzdWVS1uNF9CbERNOE5SNUVhX1JmbU5UelFzM3pvcXJWTFZBUllVYTQtNWJmaV9QQ2xSdjdUUUxPN1Z0UXc?oc=5",
-      "latestSourceName": "Новости Хабаровска",
+      "latestPublishedAt": "Wed, 23 Dec 2026 00:25:09 GMT",
+      "latestTitle": "New York Times пишет, что завод взрывчатки в Сербии, вероятно, подорвали дроны ГРУ. Число жертв выросло до 20 - BBC",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MMVhQb0s2N2lkY0dSaTdsZUdPbVNqQllfSDY0X21lTXR1cmFXbXZhdTFiWGxkU2hxalBpTENBd2tWRnBEd3RtYXN5SkRnVERKS2dfRjBtejhlLVp6WW840gFkQVVfeXFMUERFQUt2bmY0czYtUDJMXzlBNlNwMEVIa2VIWFRaZUJaV2RQN0sxbE1iU3h1aWZvemZMbnh4ZmhsaTcxSk9rMkw1aEdsbERHU2xPazd4VGdwaHU2YmZaQUJ4Y2hKSQ?oc=5",
+      "latestSourceName": "BBC",
       "sources": [
+        {
+          "title": "New York Times пишет, что завод взрывчатки в Сербии, вероятно, подорвали дроны ГРУ. Число жертв выросло до 20 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MMVhQb0s2N2lkY0dSaTdsZUdPbVNqQllfSDY0X21lTXR1cmFXbXZhdTFiWGxkU2hxalBpTENBd2tWRnBEd3RtYXN5SkRnVERKS2dfRjBtejhlLVp6WW840gFkQVVfeXFMUERFQUt2bmY0czYtUDJMXzlBNlNwMEVIa2VIWFRaZUJaV2RQN0sxbE1iU3h1aWZvemZMbnh4ZmhsaTcxSk9rMkw1aEdsbERHU2xPazd4VGdwaHU2YmZaQUJ4Y2hKSQ?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 00:25:09 GMT",
+          "sourceName": "BBC"
+        },
         {
           "title": "Хабаровские футболисты взяли три золота на Iskra Cup (ФОТО) - Новости Хабаровска",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84VjVmdjFjSjZyTHU4VHdjVmZyczRiVUlFTzdWVS1uNF9CbERNOE5SNUVhX1JmbU5UelFzM3pvcXJWTFZBUllVYTQtNWJmaV9QQ2xSdjdUUUxPN1Z0UXc?oc=5",
@@ -153,19 +159,13 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSV9rN01ybHZxVzBnWlF3dUxPOVdJekFGTW4tVDh4NVFnV19vZktJbktxUlQyeTBzNVY4YzVHVjhCRHp4d0F5TGI1b0pNQkJSUU8zc244VWsySTcxbDBOSTEzQXZxenVVRlVTT2lCTHk1SmdCb2g4eDV5XzJmZ3dxdlp30gGKAUFVX3lxTE1fVllMMkR0NFkySmdkcnluejRjc3l6Qm9RRTlRRnBJZU5FOHZTaTd5LVl6bFNTU2lsc0pfeDlfaVN6SUgtckp1a0VhVmp1S1FNNDZ1QmphSk5PYmVneFFGS010VWhlMHJCRTRKc05Ub1g4QW02WVdlWlpiTnl1clZaWFhzUGlzcWhWZw?oc=5",
           "publishedAt": "Sun, 20 Dec 2026 19:42:49 GMT",
           "sourceName": "itzine.ru"
-        },
-        {
-          "title": "Что такое обновленная Lada Iskra? Новинку АвтоВАЗа показали в деталях - iXBT.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVJPNjNxNmVkRXZ5WGh4c0dtV2RSTW83aHMzbV9oZGZjNmhXNlFOand6dnQtc0ZoSmZqUjAwTzYyNnc2YksteDFFdzRWWnRwWC16YnY2R0FPRUJXUFpJUG1CM0ZUa3R1Y3MyQlF4NVc4TVpBWEstWjhobm4yYTFEZUx0OVNzbm5iaEVxRnN3Zm9lc2Y0QWZrYS1SQlVQN21KOHlNY1NBUlA1M2xOM0NrVERn0gG3AUFVX3lxTE1oMDJza0gzQThVMl9VMkNQd21qZE5qQVh0Uk56SS1mSFp4S1pUTTlqZUZBcGRVU1VBaEhEU29GTUtRbVlPWW43LXRlbXBRZUVvV25tZXp2RTJCdXZJcExpRkZETWpXQ0JsOXVFWFhsU0IyUTNVZjd4YWxlWFVvSUtpS0dZT1dJVWdtYTAyeTNNcUdhVlZ3R3QwRjdtSUJSblIzWjVzdU5ZYXRmVmgtZGI5NjBWZEJBMA?oc=5",
-          "publishedAt": "Sun, 20 Dec 2026 19:31:00 GMT",
-          "sourceName": "iXBT.com"
         }
       ]
     },
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -199,6 +199,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTlnQmFPZGJfT0htb2M4LUU4UVl2QTBuUEx0OVRacUpqNTI5TW93bmFlZnc4VzdiUUlXbWNqWlI1ZEpncmd2cmtid1pXblBlT2toZjY2VDZWZWVpTlNNSmtjWWFxQm9vSGFrdTFtekRYZHRCVTdpcDN0Wm95TzE4NWJkVk40cTFKTy01a1RWOU9fR3VNRHc5WVllYnBjWkhPMWh0MFF6LUpRYVBPOWt5LQ?oc=5",
           "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
           "sourceName": "Компьютерра"
+        },
+        {
+          "title": "Just AI представила собственный синтез речи и студию голосовых ИИ-агентов - Ведомости",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEc1TWxLSkRTd1p0S0xYUVV5eEVLUjJiZFFHMEtoOG92eVR4a2l4QTlXMDkzTlE5Skd3YlA1TTFKZFVOZUw1LVhmVWlzVEJhZ2J4MTdiUUlubEJ3enFVUjlubGpOdE1pdE5idFQ0SjBmNWhCTXVWUTgyV2JiNV9faWhOT3h3T3FaSnNIVXozanhVa0pPdmM5c2tMODhaY3BIUVRzR0Q3Zl8?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "sourceName": "Ведомости"
         }
       ]
     },
@@ -228,22 +234,16 @@ export const liveMarketSnapshot = {
       "companyId": "neiry",
       "companyName": "Neiry",
       "sourceCount30d": 6,
-      "sourceCount7d": 1,
-      "fundingMentions": 1,
+      "sourceCount7d": 0,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 2,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 22 Dec 2026 13:46:06 GMT",
-      "latestTitle": "Реклама на автомобилях каршеринга: Ситидрайв и Neiry Research выяснили, что привлекает внимание водителей и пешеходов - Трушеринг",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HbEM0WXUxZlJNUVI4X2d0UVpjeHlaUUtreFJlQ2h6aldWaWZKck1FZ09SSDNJYU5qWmhhUkt6dDVFRzVrMkZYcXNn?oc=5",
-      "latestSourceName": "Трушеринг",
+      "latestPublishedAt": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности - 3DNews",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFVbldYOVBtcmFETVAxU2xzYjdLdW9sakRjQVpwLUtBcldpdjNHUUJRb1pScXBoeDFDSWFtY0FLQVB2UW10d0o1RFpmaUVtVjdKaE1tS1dhT1J2dXBKeW1PcWFfVHlRQWhLZVo2R1dtRVZ6ckxDTEdVM3l2b1RUU0J0bTItUWRweHZFUWVERlBwMXlwYldSLWQ4S0tYWWNKYnNad3B5Z0VVT05CemdvWWd5SXJjMy1yZHfSAb8BQVVfeXFMUGctcEdpSkRhdGpPRlJlYjJ4S1BNSHIwVXB2ZWNIbWdKWEQ3R0xhTGlUVHNhaVJMXzRtalF4cHRycXhEOWNUbFUtNndtSnpLSXhEOTh6MldneFdXSFVWVFYyZTRfak5PMTFhLW1uOFZ4NXF0bnZNVG0zNzNqdmFWejZFelJ2dm1SYWpJVENZQUF6YTdRZk5GSlNZQ1Ytb1VGN29qRnBFNFdkU2dQOXczMUxVdFF5NDVQbTlOTWZ6M3M?oc=5",
+      "latestSourceName": "3DNews",
       "sources": [
-        {
-          "title": "Реклама на автомобилях каршеринга: Ситидрайв и Neiry Research выяснили, что привлекает внимание водителей и пешеходов - Трушеринг",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HbEM0WXUxZlJNUVI4X2d0UVpjeHlaUUtreFJlQ2h6aldWaWZKck1FZ09SSDNJYU5qWmhhUkt6dDVFRzVrMkZYcXNn?oc=5",
-          "publishedAt": "Tue, 22 Dec 2026 13:46:06 GMT",
-          "sourceName": "Трушеринг"
-        },
         {
           "title": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности - 3DNews",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFVbldYOVBtcmFETVAxU2xzYjdLdW9sakRjQVpwLUtBcldpdjNHUUJRb1pScXBoeDFDSWFtY0FLQVB2UW10d0o1RFpmaUVtVjdKaE1tS1dhT1J2dXBKeW1PcWFfVHlRQWhLZVo2R1dtRVZ6ckxDTEdVM3l2b1RUU0J0bTItUWRweHZFUWVERlBwMXlwYldSLWQ4S0tYWWNKYnNad3B5Z0VVT05CemdvWWd5SXJjMy1yZHfSAb8BQVVfeXFMUGctcEdpSkRhdGpPRlJlYjJ4S1BNSHIwVXB2ZWNIbWdKWEQ3R0xhTGlUVHNhaVJMXzRtalF4cHRycXhEOWNUbFUtNndtSnpLSXhEOTh6MldneFdXSFVWVFYyZTRfak5PMTFhLW1uOFZ4NXF0bnZNVG0zNzNqdmFWejZFelJ2dm1SYWpJVENZQUF6YTdRZk5GSlNZQ1Ytb1VGN29qRnBFNFdkU2dQOXczMUxVdFF5NDVQbTlOTWZ6M3M?oc=5",
@@ -267,6 +267,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QS2tlTTRBSFBFMFpBN184ODJVNW1KLTVoZUEzY2FMcm1PazZUUnNuWGRmOWlBNlhBQTRzX2p0RFh6R2tCMFdxdXl6ODVQeEV3bzlFUzZUc3VGWFE3ZHpyOE52SUVDeVFPN005NEZtNTN1TUE?oc=5",
           "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
           "sourceName": "Techora.ru"
+        },
+        {
+          "title": "Издевательство над животными. Российские «исследователи» превращают голубей в биологические дроны - NV Техно",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGZvaFlQSFU0alF1dHgwa0VDUUdqZjJSUjh6SkY5UVNHbFN6NUU2c1BCODVBQnNDLUNXZW5GNC1rRFU5MnN1Q0pxYzNhcGx1V3ZHakR4S05ORk9KdmsyZUQ5YnVreFFzd0h4a1VNV1p5RDhVM3BaZTFIcWViS3l4Z1NYczkwWkc5VksxT2FKOG5oOXhoSjJzcHJ3UXFsdUNWeWRLZFdKeXJ5a0JBNGU0ZEpLUlJxWjl1LTk5cTlVNHF4RjFqcC1j0gG8AUFVX3lxTE9FXzBzdG5sQTVqY2V1eVoxSktwLU5zWWJTbFBfRGFlZ3dWVzJVZXRvUFJJYWlmRVd2THZxTlI4YkYxcDVNa2xfY3dMVEpPUk1LMGhiV08wemd4Q1dxY1BXaVJ6ZmlQamo1UXdhRzlVNnB0czNUVkhsQ3JGeUItdzUyVFI5NGFBNzZXbjcyZWxnQ2NRTlF6NjJWdkhQaTUtbkU3dV9scU83WHZ6T3hmUDNiNEhXSVgwMVpWVXV1?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "sourceName": "NV Техно"
         }
       ]
     },
@@ -319,7 +325,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 6,
+      "sourceCount30d": 5,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -343,9 +349,9 @@ export const liveMarketSnapshot = {
           "sourceName": "prospect.com.ru"
         },
         {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -522,17 +528,23 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 5,
-      "sourceCount7d": 2,
+      "sourceCount30d": 7,
+      "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 23 Dec 2026 17:53:35 GMT",
-      "latestTitle": "К платформе Webiomed подключено 56 регионов: итоги 2026 года - Webiomed",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ma3psbG15NTZOSXV5RVh6NThFMzd3UDlPdmZkQkc1bUJxTDJVOXRyd09PT21JLUR3Z2dlaUh3ZXp5Z0hxZHV3UXFyQzJCdk83b0owMW4zMVI4STg4NG5VTTJObw?oc=5",
+      "latestPublishedAt": "Thu, 24 Dec 2026 06:26:09 GMT",
+      "latestTitle": "Команда Webiomed разработала модель предсказания временной утраты трудоспособности - Webiomed",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2Q5UHhfb1YyaHpmOTJiMDVSZDRaNTl5YW13UFFYVjgzd1c3UzZpblY1di02ZDFQbEZrOWNvMWFtcWpvRFhKU0lvM2N5YlVTSFFwNVJKdEsxdkxvUmF0aDFxaHdBQmI0Ny1ZckxpQmdFeWIxbF90dng4cDZZMUl1RGs2aU0zMHZhQ3c?oc=5",
       "latestSourceName": "Webiomed",
       "sources": [
+        {
+          "title": "Команда Webiomed разработала модель предсказания временной утраты трудоспособности - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT2Q5UHhfb1YyaHpmOTJiMDVSZDRaNTl5YW13UFFYVjgzd1c3UzZpblY1di02ZDFQbEZrOWNvMWFtcWpvRFhKU0lvM2N5YlVTSFFwNVJKdEsxdkxvUmF0aDFxaHdBQmI0Ny1ZckxpQmdFeWIxbF90dng4cDZZMUl1RGs2aU0zMHZhQ3c?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 06:26:09 GMT",
+          "sourceName": "Webiomed"
+        },
         {
           "title": "К платформе Webiomed подключено 56 регионов: итоги 2026 года - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ma3psbG15NTZOSXV5RVh6NThFMzd3UDlPdmZkQkc1bUJxTDJVOXRyd09PT21JLUR3Z2dlaUh3ZXp5Z0hxZHV3UXFyQzJCdk83b0owMW4zMVI4STg4NG5VTTJObw?oc=5",
@@ -546,21 +558,15 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
+          "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
+          "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
           "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEM0JBZEV3a2pQdG1XWmJuZkxPMk80cW1BQmlaZ0Mtc05hNWpnLVFtcnVHcHFIenRORHZ5b05qTU02X282MlcyclQxbEFzS2YzSW94bndleHdmV3NwT05sSTlGTlk3bFdEQlFkTGRacGh4VzVqVndweQ?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
-          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
-          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
-          "title": "Искусственный интеллект помогает бороться с бременем сердечной недостаточности - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZklVdno3SXZDUDZqQnlmWnRTVTZLNVNmMUw0RTR3dzlHR1d6TmU4amRzNjJHZHpyX2k3N2JadjE5WGtVWVZOQTB3RnQyeDFfMWZOVkh3ZEZpQ2ZDc3BqTUhnWnlTUFR2UlV6dlRPSDRxTGpiRi1HYkJMRlE0SV9BZllKUE4ydkFQaEh2Nk1kOXk3dw?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -718,7 +724,7 @@ export const liveMarketSnapshot = {
     "flyvi": {
       "companyId": "flyvi",
       "companyName": "Flyvi",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -740,12 +746,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUVZnNFhTVXZUajlTS3hLRFVPaml0QWRiV2d1LVdDQk9jOVpsRk00Z0VqZFgzYWtVMmJYNklUQ1dSLVRfM0xKcDh2WTRfZHhmRFE3RmQ1c29xT1ZuSFY0eEFpTExaV0lrMFFIbnBlXzQ2NlRoMTlQZXJmOUJtV095SkZmVzhHTHpfTFhQZjkyLWVYempQOUlNR1JDRQ?oc=5",
           "publishedAt": "Wed, 25 Nov 2026 05:14:41 GMT",
           "sourceName": "Новостное издание Vostok.Today"
-        },
-        {
-          "title": "Canva в России в 2026 году. Как работает сервис и чем его заменить - SecurityLab.ru",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xYlRGenJfQmg1cnFsaldRbm9ZN2J6NnA1Z2lQZ1I1ZktacXRkem90OTdtQnJ2QlBDZ2FvTHktYUFPMTVtNUhZelR3ajdXQ2ZDNmR4bTN2UlhWWHFJVmhTWVhhSUZrOUtnMFgzckN1THc?oc=5",
-          "publishedAt": "Tue, 24 Nov 2026 08:00:00 GMT",
-          "sourceName": "SecurityLab.ru"
         }
       ]
     },
@@ -1001,10 +1001,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
-          "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbVM3Q0hQaURHQ2JmYkNEalI1QjM5MElmMmhWSU9ETzdwZzNSbERBa1B0dnlFc3ZRU0pzWU5BT3d4ZW1JVF9XYVJ3Y0M5Z9IBWEFVX3lxTE1uTXBkUHZOVU00MnBRbm9tVE82YW1rbzFkekpheGZZV0NTY0hxdmQ2S0ZId3p4NWN6YTZsQnBMcHB1cndQNTRnWjZCWVNETE9mdnVvaEtKSUg?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "sourceName": "Хабр"
+          "title": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 14:16:32 GMT",
+          "sourceName": "Sostav.ru"
         },
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
@@ -1455,45 +1455,45 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 8,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 23 Dec 2026 06:53:25 GMT",
-      "latestTitle": "Минцифры снизило прогноз охвата населения России сетями 5G - Ведомости",
-      "latestUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQS1Wdjc0VDkwUHYzWlNMYzY2YkY2dW5WMWtFdEN2ZVJpeHcxV1pkSkpYZUZ2SlNsQmRHSVJSY3VVQlRRd21XSTU3enZVRWM0WXZjbWNYYkRsTlN2U1hfMWRNaGM2UDRQNkp3TjBleXptcUpTeU11WWZTSUxmY0VwWlI5S0pzbm5NODgxc3NB?oc=5",
-      "latestSourceName": "Ведомости",
+      "latestPublishedAt": "Thu, 24 Dec 2026 09:14:45 GMT",
+      "latestTitle": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - newsvladimir.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EZnZTd3Y3TEV1U24tY0lpU1pVbUxVRURuWmNmMnRzQUVhcDRNZXQ5WUZ0RHdBRXFQOENGY2JFakZBcXNEVVkySml6LTJZeTZh?oc=5",
+      "latestSourceName": "newsvladimir.ru",
       "sources": [
         {
-          "title": "Минцифры снизило прогноз охвата населения России сетями 5G - Ведомости",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQS1Wdjc0VDkwUHYzWlNMYzY2YkY2dW5WMWtFdEN2ZVJpeHcxV1pkSkpYZUZ2SlNsQmRHSVJSY3VVQlRRd21XSTU3enZVRWM0WXZjbWNYYkRsTlN2U1hfMWRNaGM2UDRQNkp3TjBleXptcUpTeU11WWZTSUxmY0VwWlI5S0pzbm5NODgxc3NB?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 06:53:25 GMT",
-          "sourceName": "Ведомости"
+          "title": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - newsvladimir.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EZnZTd3Y3TEV1U24tY0lpU1pVbUxVRURuWmNmMnRzQUVhcDRNZXQ5WUZ0RHdBRXFQOENGY2JFakZBcXNEVVkySml6LTJZeTZh?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 09:14:45 GMT",
+          "sourceName": "newsvladimir.ru"
+        },
+        {
+          "title": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - БИЗНЕС ЖУРНАЛ. ЦЕНТР",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyMWktR01UNmVweEFEN291dDZVUHlWTXZFWkRzRUt0bFpWQlBIWDN2QXVodnczVWdDV3IyMnUwcGJGRlBoVzM3eGpldTBXVjUxbzVSSnFGVHMtTGRDS0dzT1k4U2FuZw?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 08:15:51 GMT",
+          "sourceName": "БИЗНЕС ЖУРНАЛ. ЦЕНТР"
+        },
+        {
+          "title": "Реклама в центре города и преимущество охвата потребителей во время их ежедневных поездок на работу. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkxmOXBMVHNsUTY4MXA0c3pxUzlhNlJUTnV1SDF5UFdYR3Fpa3FCblp6YnBCVE1paGdlaE5rRTNpZkNyLWQ0SGhUc3BOQ2doMjhOaFdDbWxmcUN5YjhCNElleGlmUTNucXhOWHdqUjhjeDBpSEpGN05rS244TjVFUnZCUXNwWWs0ZXFVNWw5WGtkb3BDZ3dLQjBEbUh2OFNCenBvQQ?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 03:46:40 GMT",
+          "sourceName": "Vietnam.vn"
+        },
+        {
+          "title": "Запрет отвода по религиозным причинам сменил снижение охвата вакцинацией на рост - N+1",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVjcyVFpmSlNmTm5sQVZOUjMxWldaREE3eTVyRzNZbXY4VUxLbUZuWGRSVC02cWdjRnRMa2hNMXY5UDlNUEV4ckVsMjQ2dEhkSDlRNnV1UjZDRXR0MnNiaFVhUlR5d0lu0gFuQVVfeXFMTVBOekpuTGpXWjlSU0RETncwa3hNM2V3LXVTVmY2QVFYeENxOVNvWURiQmJfeDhwcGItWjFuSTlZYURpR094Tkh5a2FiMjBtYWtxazFabGg2TnVxT1FKWnAtc0RmM2pNWGpKVldWZFE?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
+          "sourceName": "N+1"
         },
         {
           "title": "Новости НСА: охват страхованием сельхозземель существенно вырос в ряде регионов России - Korins",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTRpMWFVbHV4Qlh2Wlc0TFoyTkh5SWp1NDVMNlMwLWJhZ19GRy16bkd3MGJvaEg0N1JpZHhuMFoxUndFUFJ5aFJkb0dkZFlxamFMeUhHWS1UYVFxZDZFSEE0cGl0UHZfejVqZ3V5REdfM0xfZXFBNW5YTF9fYlJFY3R4SUZjX0pscVRid3ZqemFXSTdacmpwVlJTYzZzV0RqSUtaOGxSalJxM29pbGJNenVR?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 09:04:58 GMT",
           "sourceName": "Korins"
-        },
-        {
-          "title": "Итоги дня: новый и.о. замглавы Тамбовской области, низкий охват вакцинацией от гриппа, проект реставрации дома мещанина Котова - Онлайн Тамбов.ру",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUpSQTkyc2hOdE1JaHpXcUZuc1lHbXh3c3I5V3o5TldndE8wX2x3R3RmOEpOSmpvUGVKUkpndVB1S243b2ZvRjdJd0JDMFRRekExMDgyU2R4d25NLS1lWlZlRFJJaHZVMFcyU2ltVTZUdVM4U0c4MlpiaVBjUGRFaTRRWWlhSVRfcUVQam1zRU9hLUs2MFdQeUZveEZNcDc1RzJyaHFjbmJCR3lqT1otU3EtMmtJR25BaE9vTW0zUGE5M1dON1NpZzIzRk5ES216OEhQV01YVW1qZw?oc=5",
-          "publishedAt": "Mon, 21 Dec 2026 17:44:58 GMT",
-          "sourceName": "Онлайн Тамбов.ру"
-        },
-        {
-          "title": "Федеральный охват без федерального бюджета. Возможно ли это? - NEWS.ru",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ09kRTRiWWk3WWNZbmZDYjlQNUlWWHBYZ2RVZDNsMlpmOHhpMnRQeGJUa1d5WHdWVTJkNnd2UXMzT1k0VnZzMVJsMER6TV9YNFRLVGNxakFZTDJVa0VYNVBfNHAtU1VzcGpPckpqZjR4TW9WTk44VkFlRkpDYUlEeFU2TVY5RTE2SEJB0gGQAUFVX3lxTE5MaGczbGtPeS04aVJvVm5aM0tTX0d5ZlQ1dnFxbnMzZF9MOFNGQTY5d1NpTm9BYm1PZXFvQWUzM04wYnJlR1VPWHN1LVJtcHEwaEZOSVlwd194TU1nbTlzQ2xLZnpZZ3VLcFdxOWRyV01ublpEczdxQ1p0Zjk0eXVmRm5SSHJZZXVidGp0cFBOSg?oc=5",
-          "publishedAt": "Mon, 21 Dec 2026 08:00:00 GMT",
-          "sourceName": "NEWS.ru"
-        },
-        {
-          "title": "В Коми расширяется сеть охвата Интернетом и сотовой связью 2026 | Телеканал «Юрган - ВКонтакте",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBjSHB4Y3NPN0lVYk9yT1loVWlDYjhoMlNDemhVTmFkV2VvTmt6RTZtN09zaTloSlJjYWUyWXExUUoySVlPZUZQWE1B?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 20:34:26 GMT",
-          "sourceName": "ВКонтакте"
         }
       ]
     },
