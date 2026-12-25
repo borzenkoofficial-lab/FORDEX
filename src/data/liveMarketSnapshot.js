@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-25T12:44:26.477Z",
+  "generatedAt": "2026-12-25T20:18:03.646Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,17 +24,23 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount30d": 2,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sun, 20 Dec 2026 07:48:00 GMT",
-      "latestTitle": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
-      "latestSourceName": "www1.ru",
+      "latestPublishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
+      "latestTitle": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
+      "latestUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
+      "latestSourceName": "Клуб DNS",
       "sources": [
+        {
+          "title": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
+          "sourceName": "Клуб DNS"
+        },
         {
           "title": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
@@ -228,16 +234,22 @@ export const liveMarketSnapshot = {
       "companyId": "neiry",
       "companyName": "Neiry",
       "sourceCount30d": 4,
-      "sourceCount7d": 0,
-      "fundingMentions": 0,
+      "sourceCount7d": 1,
+      "fundingMentions": 1,
       "dealMentions": 0,
-      "launchMentions": 2,
+      "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sun, 13 Dec 2026 08:00:00 GMT",
-      "latestTitle": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности - 3DNews",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFVbldYOVBtcmFETVAxU2xzYjdLdW9sakRjQVpwLUtBcldpdjNHUUJRb1pScXBoeDFDSWFtY0FLQVB2UW10d0o1RFpmaUVtVjdKaE1tS1dhT1J2dXBKeW1PcWFfVHlRQWhLZVo2R1dtRVZ6ckxDTEdVM3l2b1RUU0J0bTItUWRweHZFUWVERlBwMXlwYldSLWQ4S0tYWWNKYnNad3B5Z0VVT05CemdvWWd5SXJjMy1yZHfSAb8BQVVfeXFMUGctcEdpSkRhdGpPRlJlYjJ4S1BNSHIwVXB2ZWNIbWdKWEQ3R0xhTGlUVHNhaVJMXzRtalF4cHRycXhEOWNUbFUtNndtSnpLSXhEOTh6MldneFdXSFVWVFYyZTRfak5PMTFhLW1uOFZ4NXF0bnZNVG0zNzNqdmFWejZFelJ2dm1SYWpJVENZQUF6YTdRZk5GSlNZQ1Ytb1VGN29qRnBFNFdkU2dQOXczMUxVdFF5NDVQbTlOTWZ6M3M?oc=5",
-      "latestSourceName": "3DNews",
+      "latestPublishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+      "latestTitle": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
+      "latestSourceName": "Shopper’s",
       "sources": [
+        {
+          "title": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+          "sourceName": "Shopper’s"
+        },
         {
           "title": "Голуби-биодроны Neiry оказались под вопросом — учёные усомнились в характеристиках и этичности - 3DNews",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNmFVbldYOVBtcmFETVAxU2xzYjdLdW9sakRjQVpwLUtBcldpdjNHUUJRb1pScXBoeDFDSWFtY0FLQVB2UW10d0o1RFpmaUVtVjdKaE1tS1dhT1J2dXBKeW1PcWFfVHlRQWhLZVo2R1dtRVZ6ckxDTEdVM3l2b1RUU0J0bTItUWRweHZFUWVERlBwMXlwYldSLWQ4S0tYWWNKYnNad3B5Z0VVT05CemdvWWd5SXJjMy1yZHfSAb8BQVVfeXFMUGctcEdpSkRhdGpPRlJlYjJ4S1BNSHIwVXB2ZWNIbWdKWEQ3R0xhTGlUVHNhaVJMXzRtalF4cHRycXhEOWNUbFUtNndtSnpLSXhEOTh6MldneFdXSFVWVFYyZTRfak5PMTFhLW1uOFZ4NXF0bnZNVG0zNzNqdmFWejZFelJ2dm1SYWpJVENZQUF6YTdRZk5GSlNZQ1Ytb1VGN29qRnBFNFdkU2dQOXczMUxVdFF5NDVQbTlOTWZ6M3M?oc=5",
@@ -255,19 +267,13 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUVOMU15NWZuRzhUWGc0UHdfNm1JeXdVRWRUZEJkMGZrN29zS0ljN0VOQmY5NG1VNDQtOXBMc0ZZbzR4d0JKLVM4Yk1KT1c4dE9UYnBxWWR4azg0TUIxUEhxS3doTVZ6U2RZeHEwU21kUE55ZS1XX0pJcFBrX0JENmJJaHdWYjgyTTJSUU9ja3pHS0lnZXU5VVpYUXNpUkJ5aGJmTzEyZGd1a3VxbldxMEtQNUc?oc=5",
           "publishedAt": "Fri, 04 Dec 2026 08:00:00 GMT",
           "sourceName": "INVOLTA TECHNOLOGIES"
-        },
-        {
-          "title": "Neiry запустила в РФ первую в мире коммерческую съемку с голубями-биодронами - Techora.ru",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QS2tlTTRBSFBFMFpBN184ODJVNW1KLTVoZUEzY2FMcm1PazZUUnNuWGRmOWlBNlhBQTRzX2p0RFh6R2tCMFdxdXl6ODVQeEV3bzlFUzZUc3VGWFE3ZHpyOE52SUVDeVFPN005NEZtNTN1TUE?oc=5",
-          "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
-          "sourceName": "Techora.ru"
         }
       ]
     },
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 5,
+      "sourceCount30d": 6,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -291,6 +297,12 @@ export const liveMarketSnapshot = {
           "sourceName": "Runet.news"
         },
         {
+          "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
+          "sourceName": "Runet.news"
+        },
+        {
           "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
@@ -301,12 +313,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
           "sourceName": "AKM.RU"
-        },
-        {
-          "title": "На заводе SJ-100 внедрили ИИ для контроля техники безопасности - Компьютерра",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWG1RWGFsY2FMNlZ1aDRtRy1CeTZhZlNWZ1ByX1ZvUjFxNUQteEdERmt5a05kTUpEOGtFZFplbmpQcWh2RHVYTUxaMFliX1QwNkk5SlV5RGRKS0ppb1VrWFQ3NlhtalN5QzlrLU50N0ZleFpxa2lna0hKN2FCTHlNODAwNzdTeG0yWkNoOTB6NUd3TWs2Z2FwNWlZRzV5a0k?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Компьютерра"
         }
       ]
     },
@@ -375,15 +381,15 @@ export const liveMarketSnapshot = {
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-      "latestTitle": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - shoppers.media",
+      "latestTitle": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
       "latestUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
-      "latestSourceName": "shoppers.media",
+      "latestSourceName": "www.shoppers.media",
       "sources": [
         {
-          "title": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - shoppers.media",
+          "title": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-          "sourceName": "shoppers.media"
+          "sourceName": "www.shoppers.media"
         }
       ]
     },
@@ -405,13 +411,13 @@ export const liveMarketSnapshot = {
     "smart-engines": {
       "companyId": "smart-engines",
       "companyName": "Smart Engines",
-      "sourceCount30d": 7,
+      "sourceCount30d": 6,
       "sourceCount7d": 5,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 1,
       "tractionMentions": 1,
-      "latestPublishedAt": "Fri, 25 Dec 2026 09:31:23 GMT",
+      "latestPublishedAt": "Fri, 25 Dec 2026 14:12:39 GMT",
       "latestTitle": "Smart Engines выпустила новую версию антифрода «Шерлок» - ITSpeaker",
       "latestUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1dRNTFadDFwT252ZTI4S3dJbEZaTEkzVjdWQVhfS0Jxc1ZISXp5UVByakxWMzNmcWRlTHpLZUhKT1BjRUgtcUtOYnNqS2xPMWVUdnE1NHB2V2dLZy1yYU85eFFGTEJ4WTZfeU9mZ3p0azNxMEt5M01oNmNUa1BjM2ZWcDdYZWQ4Y0Jv?oc=5",
       "latestSourceName": "ITSpeaker",
@@ -419,7 +425,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Smart Engines выпустила новую версию антифрода «Шерлок» - ITSpeaker",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1dRNTFadDFwT252ZTI4S3dJbEZaTEkzVjdWQVhfS0Jxc1ZISXp5UVByakxWMzNmcWRlTHpLZUhKT1BjRUgtcUtOYnNqS2xPMWVUdnE1NHB2V2dLZy1yYU85eFFGTEJ4WTZfeU9mZ3p0azNxMEt5M01oNmNUa1BjM2ZWcDdYZWQ4Y0Jv?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 09:31:23 GMT",
+          "publishedAt": "Fri, 25 Dec 2026 14:12:39 GMT",
           "sourceName": "ITSpeaker"
         },
         {
@@ -510,21 +516,21 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 9,
+      "sourceCount30d": 8,
       "sourceCount7d": 5,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 25 Dec 2026 07:35:33 GMT",
+      "latestPublishedAt": "Fri, 25 Dec 2026 13:26:07 GMT",
       "latestTitle": "ИИ-помощники интегрируются непосредственно в электронную медкарту пациента - Webiomed",
-      "latestUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91Q2tNLTJuSXRVZ2VuN2dpcWVZcGxYb1g1bjFmcFdmY1VHUkdVLWl1SkI5ejJ1VHlXNk4wcEtETkRmQzBCNUlYX2RKV1pUclNtcWo1SHl2WVNZeEZkNTN2cTVjSURXdXBOS0IxTVU5bUhFYm8?oc=5",
+      "latestUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTDJubXhuQWhPcWlIZUJLTENFeXhtNFNzemZuTjRGYjN6VXY1WUgzVXN6Um1WY3l5Z3RLalVVWE5vYVFLdWJKdzY3NDJ5STlrWDA5ZUdCWWozdFlZeVpMN21FUEpQRWtrS3ZlR0RDV3R0WjQ?oc=5",
       "latestSourceName": "Webiomed",
       "sources": [
         {
           "title": "ИИ-помощники интегрируются непосредственно в электронную медкарту пациента - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91Q2tNLTJuSXRVZ2VuN2dpcWVZcGxYb1g1bjFmcFdmY1VHUkdVLWl1SkI5ejJ1VHlXNk4wcEtETkRmQzBCNUlYX2RKV1pUclNtcWo1SHl2WVNZeEZkNTN2cTVjSURXdXBOS0IxTVU5bUhFYm8?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 07:35:33 GMT",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTDJubXhuQWhPcWlIZUJLTENFeXhtNFNzemZuTjRGYjN6VXY1WUgzVXN6Um1WY3l5Z3RLalVVWE5vYVFLdWJKdzY3NDJ5STlrWDA5ZUdCWWozdFlZeVpMN21FUEpQRWtrS3ZlR0RDV3R0WjQ?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 13:26:07 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -912,24 +918,17 @@ export const liveMarketSnapshot = {
     "milo": {
       "companyId": "milo",
       "companyName": "M.I.L.O.",
-      "sourceCount30d": 1,
-      "sourceCount7d": 1,
+      "sourceCount30d": 0,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 21 Dec 2026 11:46:15 GMT",
-      "latestTitle": "Nestlé инвестирует в производственные площадки в ЮАР и Нигерии - Milknews",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ2ducHpFNl90LWZOdzRNaGFwR2lFdTl3UzUycDBwdGVsa2VaYVE2Q1NPTloxVUdRLUJSTkJLMUVxTEFzM0xfYmtfdTMxRVE5R21XeU5lazM1cGkzN1czbQ?oc=5",
-      "latestSourceName": "Milknews",
-      "sources": [
-        {
-          "title": "Nestlé инвестирует в производственные площадки в ЮАР и Нигерии - Milknews",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQ2ducHpFNl90LWZOdzRNaGFwR2lFdTl3UzUycDBwdGVsa2VaYVE2Q1NPTloxVUdRLUJSTkJLMUVxTEFzM0xfYmtfdTMxRVE5R21XeU5lazM1cGkzN1czbQ?oc=5",
-          "publishedAt": "Mon, 21 Dec 2026 11:46:15 GMT",
-          "sourceName": "Milknews"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "mnogoreels": {
       "companyId": "mnogoreels",
@@ -1418,7 +1417,7 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 10,
-      "sourceCount7d": 9,
+      "sourceCount7d": 10,
       "fundingMentions": 0,
       "dealMentions": 1,
       "launchMentions": 0,
