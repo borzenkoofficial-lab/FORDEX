@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-24T22:27:34.860Z",
+  "generatedAt": "2026-12-25T03:36:55.249Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -227,7 +227,7 @@ export const liveMarketSnapshot = {
     "neiry": {
       "companyId": "neiry",
       "companyName": "Neiry",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -261,12 +261,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QS2tlTTRBSFBFMFpBN184ODJVNW1KLTVoZUEzY2FMcm1PazZUUnNuWGRmOWlBNlhBQTRzX2p0RFh6R2tCMFdxdXl6ODVQeEV3bzlFUzZUc3VGWFE3ZHpyOE52SUVDeVFPN005NEZtNTN1TUE?oc=5",
           "publishedAt": "Sun, 29 Nov 2026 08:00:00 GMT",
           "sourceName": "Techora.ru"
-        },
-        {
-          "title": "Издевательство над животными. Российские «исследователи» превращают голубей в биологические дроны - NV Техно",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTGZvaFlQSFU0alF1dHgwa0VDUUdqZjJSUjh6SkY5UVNHbFN6NUU2c1BCODVBQnNDLUNXZW5GNC1rRFU5MnN1Q0pxYzNhcGx1V3ZHakR4S05ORk9KdmsyZUQ5YnVreFFzd0h4a1VNV1p5RDhVM3BaZTFIcWViS3l4Z1NYczkwWkc5VksxT2FKOG5oOXhoSjJzcHJ3UXFsdUNWeWRLZFdKeXJ5a0JBNGU0ZEpLUlJxWjl1LTk5cTlVNHF4RjFqcC1j0gG8AUFVX3lxTE9FXzBzdG5sQTVqY2V1eVoxSktwLU5zWWJTbFBfRGFlZ3dWVzJVZXRvUFJJYWlmRVd2THZxTlI4YkYxcDVNa2xfY3dMVEpPUk1LMGhiV08wemd4Q1dxY1BXaVJ6ZmlQamo1UXdhRzlVNnB0czNUVkhsQ3JGeUItdzUyVFI5NGFBNzZXbjcyZWxnQ2NRTlF6NjJWdkhQaTUtbkU3dV9scU83WHZ6T3hmUDNiNEhXSVgwMVpWVXV1?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "sourceName": "NV Техно"
         }
       ]
     },
@@ -509,8 +503,8 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 8,
-      "sourceCount7d": 5,
+      "sourceCount30d": 7,
+      "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -545,9 +539,9 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPam01Y3kzRmo5eHNKSE5sU0p5WGV2MDAya3NTcjV0TDlZMjY3d0VObjZ2RDB6ZUMxZElSaDdzaG94QnlKbU1ybkpmWGhXUWxrY1QyNmtmSDNSN3BpNTFOSzRFQy0yUE5nZnE4YUw1UjdIQ195OHRhandfUFJWZkV6QXJNMnk4ZTlKdlVTdjJ3?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 14:23:50 GMT",
+          "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEM0JBZEV3a2pQdG1XWmJuZkxPMk80cW1BQmlaZ0Mtc05hNWpnLVFtcnVHcHFIenRORHZ5b05qTU02X282MlcyclQxbEFzS2YzSW94bndleHdmV3NwT05sSTlGTlk3bFdEQlFkTGRacGh4VzVqVndweQ?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -1113,7 +1107,7 @@ export const liveMarketSnapshot = {
     "reels-boss": {
       "companyId": "reels-boss",
       "companyName": "Reels Boss",
-      "sourceCount30d": 2,
+      "sourceCount30d": 3,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -1134,6 +1128,12 @@ export const liveMarketSnapshot = {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 05:04:40 GMT",
+          "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "🔥 Новое за неделю Reels Boss - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOajRNU0xCMFhXQzJyaXMwcEZOejk2S1NpQnBKZjRyTk9NZWhJUWRrdHZObEdfaTgyS0NtcWdBeFN5RGoxUnE3bjFfZzJRVm5renJz?oc=5",
+          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Sostav.ru"
         }
       ]
@@ -1424,9 +1424,9 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 10,
-      "sourceCount7d": 8,
+      "sourceCount7d": 9,
       "fundingMentions": 0,
-      "dealMentions": 0,
+      "dealMentions": 1,
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Thu, 24 Dec 2026 15:28:00 GMT",
@@ -1459,10 +1459,10 @@ export const liveMarketSnapshot = {
           "sourceName": "БИЗНЕС ЖУРНАЛ. ЦЕНТР"
         },
         {
-          "title": "Запрет отвода по религиозным причинам сменил снижение охвата вакцинацией на рост - N+1",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hVjcyVFpmSlNmTm5sQVZOUjMxWldaREE3eTVyRzNZbXY4VUxLbUZuWGRSVC02cWdjRnRMa2hNMXY5UDlNUEV4ckVsMjQ2dEhkSDlRNnV1UjZDRXR0MnNiaFVhUlR5d0lu0gFuQVVfeXFMTVBOekpuTGpXWjlSU0RETncwa3hNM2V3LXVTVmY2QVFYeENxOVNvWURiQmJfeDhwcGItWjFuSTlZYURpR094Tkh5a2FiMjBtYWtxazFabGg2TnVxT1FKWnAtc0RmM2pNWGpKVldWZFE?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 16:00:00 GMT",
-          "sourceName": "N+1"
+          "title": "ИИ в недвижимости в 2027 году: 5 кейсов от органического охвата до сделки - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTW5YQ1NBQmtpR3Z0QTV4cmkwQldPdE5jc0RXNDl4VzRiOWV0c1BPc1FFZlN3eHdYSk5ockJwUWhYZWdENkFvdld1V3VqNWo2WGVB?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 23:56:42 GMT",
+          "sourceName": "Sostav.ru"
         }
       ]
     },
