@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-26T00:42:35.347Z",
+  "generatedAt": "2026-12-26T21:08:45.424Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -120,20 +120,38 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 7,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 25 Dec 2026 04:48:19 GMT",
-      "latestTitle": "Как устроен и работает климат-контроль LADA Iskra - Лада.Онлайн",
-      "latestUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0RXM2RiY3JVMWs5RngxOF9oOHcxaWNlZ2ZMeVBGcDJoLXFtOGRjdHFTYWJucW1mVndoUmxOVlhKbVNxeWNMQnUzZTFtN1RQT0gyV3FRcFFzOGtwdFhfV2FBeWQyTVBCOUxieV9NZW5kNG0wWllUTTg1NzJ2X1daSm9TTEhLT0tlWTBtRDZBeWNZazBoMFZiajZOOVZvMTdHLUw4dVgxYjFDOTFUb0pN?oc=5",
-      "latestSourceName": "Лада.Онлайн",
+      "latestPublishedAt": "Sat, 26 Dec 2026 09:36:09 GMT",
+      "latestTitle": "LADA Iskra обновят дистанционно: Enjoy EVO получит 3D-навигацию и новый медиараздел - CenyAvto.com",
+      "latestUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQank2TE9NU0NYaDA3cXljZll2M05WbWJYTE5Qa3daNU1VR1h2SFM1aG5xTmZldzBxUHF1TmpCcU02TjZDV3FLdG9WQ250SDZXZTdHNU4yejA0b1VMU2ZIYVRIZ2s5ZmFyNVNOU1VBVzJoS2pZNDl4SHFVYTByaE96bWgwTQ?oc=5",
+      "latestSourceName": "CenyAvto.com",
       "sources": [
         {
-          "title": "Как устроен и работает климат-контроль LADA Iskra - Лада.Онлайн",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0RXM2RiY3JVMWs5RngxOF9oOHcxaWNlZ2ZMeVBGcDJoLXFtOGRjdHFTYWJucW1mVndoUmxOVlhKbVNxeWNMQnUzZTFtN1RQT0gyV3FRcFFzOGtwdFhfV2FBeWQyTVBCOUxieV9NZW5kNG0wWllUTTg1NzJ2X1daSm9TTEhLT0tlWTBtRDZBeWNZazBoMFZiajZOOVZvMTdHLUw4dVgxYjFDOTFUb0pN?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 04:48:19 GMT",
+          "title": "LADA Iskra обновят дистанционно: Enjoy EVO получит 3D-навигацию и новый медиараздел - CenyAvto.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQank2TE9NU0NYaDA3cXljZll2M05WbWJYTE5Qa3daNU1VR1h2SFM1aG5xTmZldzBxUHF1TmpCcU02TjZDV3FLdG9WQ250SDZXZTdHNU4yejA0b1VMU2ZIYVRIZ2s5ZmFyNVNOU1VBVzJoS2pZNDl4SHFVYTByaE96bWgwTQ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 09:36:09 GMT",
+          "sourceName": "CenyAvto.com"
+        },
+        {
+          "title": "АвтоВАЗ перетряхнул мультимедиа LADA Iskra: обновление доберётся и до старых машин - www1.ru",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUFSWlhTLS0zLU9pOFNQa28tcENDSW5XQmlXamV0X05PLUV1djhDNGRoWE1sU1BQbnBNNWkxcUNod2xMYllsZzRNTGdlTUhRVFJXYnlfa2hlVF91cEdWSTBfMzB1Y2N0eVJrVDVXN2RKd294Qnhqck4tZk11cWZWcEs2TWM3QkFxNVJtSUNfcFlBUFdvR0dJd21qTTVTZk1CWUt0LVR2b2lyNDljdkhiOW9FMTVsYUZWWDhR0gHAAUFVX3lxTE9SR1UtdUNIWVRYNEpuNERFM1I5dThHNXd2UENCa2NRX0p2dFhVYnlTRE12M3BHU3I0QWZKRFdlUEZvQ0ZTZVhBY0NBdEd2c3hnaTNlc3d6LXR3MEVBaC1kTUxUeGtTNGlZRnlDd3pLUnhyb01uR2tVR2ltTDdxMlgtaWpwMEV2Q0NiN0FUV3AyOU9McUdPQ1Nxcld3djdsdnpPRXVSOXZpRjZvMDhLX0s4VGtGRFQtanl3VkJGZ2JreQ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 09:26:00 GMT",
+          "sourceName": "www1.ru"
+        },
+        {
+          "title": "LADA Iskra, Tenet, Senat 900 и Jeland: что выпускают петербургские автозаводы - https://turpiter.ru/",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalNWYlcxTk1mdl9UVXc5V3gwNkoxRVJDUkVPdzVJeW9wMVZHQUNxSVF0bGtCNkhRZFpITU5DMEFORlpPZU1PSDVfLVVIOGlLUDVNR3RHZFFHMlZOcDJiaVg4bXJEOHZiU3hDNllObm9QSGstWWhKaWFoZGVpMFJoRW52N1dSZjVGTXEwOHBPQ085eDFNV1JqcEkwYnhsQQ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 08:04:36 GMT",
+          "sourceName": "https://turpiter.ru/"
+        },
+        {
+          "title": "АВТОВАЗ рассказал про обновление мультимедийной системы LADA Enjoy EVO для LADA Iskra - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYXluRGc2YXNxTG5RVWY4TG80R3luTGowMWRqLWhWcGY0a1NiZjhSZ0J3azc1eDNCU3pHLWJKMWJIMmRBZ1FJTFhPSkFhZ1h6b1I5OVhsVlhmeDRaczE2RkVlTWZhdXcwcXhCdWFwYTRXV0VvQzRUcnE4QWIwRVdjVWU4V0lfU0g3OXh2SDlHM3V2S0dPZUV2OVBrYTl2OHQ3eXBNZ1RHTFo4cEFGbGthTm1Ib2kxaE56TFJlOVJuNGxkY0RfZUx1SHhPblFleG5Ya255SG5PRWhBNkk4SHJKZg?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 04:23:30 GMT",
           "sourceName": "Лада.Онлайн"
         },
         {
@@ -141,24 +159,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MMVhQb0s2N2lkY0dSaTdsZUdPbVNqQllfSDY0X21lTXR1cmFXbXZhdTFiWGxkU2hxalBpTENBd2tWRnBEd3RtYXN5SkRnVERKS2dfRjBtejhlLVp6WW840gFkQVVfeXFMUERFQUt2bmY0czYtUDJMXzlBNlNwMEVIa2VIWFRaZUJaV2RQN0sxbE1iU3h1aWZvemZMbnh4ZmhsaTcxSk9rMkw1aEdsbERHU2xPazd4VGdwaHU2YmZaQUJ4Y2hKSQ?oc=5",
           "publishedAt": "Wed, 23 Dec 2026 00:25:09 GMT",
           "sourceName": "BBC"
-        },
-        {
-          "title": "Хабаровские футболисты взяли три золота на Iskra Cup (ФОТО) - Новости Хабаровска",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84VjVmdjFjSjZyTHU4VHdjVmZyczRiVUlFTzdWVS1uNF9CbERNOE5SNUVhX1JmbU5UelFzM3pvcXJWTFZBUllVYTQtNWJmaV9QQ2xSdjdUUUxPN1Z0UXc?oc=5",
-          "publishedAt": "Tue, 22 Dec 2026 09:27:00 GMT",
-          "sourceName": "Новости Хабаровска"
-        },
-        {
-          "title": "Как изменилась Lada Iskra: обновлённую модель показали со всех сторон - www1.ru",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMHZsZGlLcDJiZmFqRnB5WTdWWnJ2cHFkZ0d2LWc4cENqd0d3czlkZGozdDBZRzlIMnRPb1JoNzdfclBEM3lRTlNKVDdJX2VoYkFybVJqdXdnMXY4LXpmNlQ1aFIwdkMwMXM5YVJpOWxJaU5TZ2dZaDZhNEd4V3FHOTFVVHZxa2ZWc0pxSGQzYjhqeVBZRXJIU3hleHdJajB2X29DVFczc9IBrAFBVV95cUxNaEpIQzZuRHFYUFZEd1lVMW9oNmJFaGFjb2l6SmZ2TldoTm8yMzdxSXlPa3NLVkY2MUhfLWRFdzRlUWVZNGNPeGZ2YnljX2FsSVRDU3FhNDF5a2NmUFJmR1FrOHFYckQ2eWlqWnBUV2cxTWFPaXA1Y2IteENjUl9XZ0ZtTlJ4MWoxWXhNd25idGNoY0xaUXhrZVlDY2p5XzlxWFJFMUxfYUU4Q3Bk?oc=5",
-          "publishedAt": "Mon, 21 Dec 2026 05:13:00 GMT",
-          "sourceName": "www1.ru"
-        },
-        {
-          "title": "Lada Iskra получила мотор на 120 сил - itzine.ru",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSV9rN01ybHZxVzBnWlF3dUxPOVdJekFGTW4tVDh4NVFnV19vZktJbktxUlQyeTBzNVY4YzVHVjhCRHp4d0F5TGI1b0pNQkJSUU8zc244VWsySTcxbDBOSTEzQXZxenVVRlVTT2lCTHk1SmdCb2g4eDV5XzJmZ3dxdlp30gGKAUFVX3lxTE1fVllMMkR0NFkySmdkcnluejRjc3l6Qm9RRTlRRnBJZU5FOHZTaTd5LVl6bFNTU2lsc0pfeDlfaVN6SUgtckp1a0VhVmp1S1FNNDZ1QmphSk5PYmVneFFGS010VWhlMHJCRTRKc05Ub1g4QW02WVdlWlpiTnl1clZaWFhzUGlzcWhWZw?oc=5",
-          "publishedAt": "Sun, 20 Dec 2026 19:42:49 GMT",
-          "sourceName": "itzine.ru"
         }
       ]
     },
@@ -183,10 +183,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Informat.ro"
         },
         {
-          "title": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - itweek.ru",
+          "title": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - PC Week/RE",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zeDNwVXdPVGRtTUxBMm1DNUtwaVB3SGh6b2d6eVltSTVzYU1YWDE5ODh5VndHLS1kOEg2UHZMRnB6UUJKaDJadWZQbGN3dGIxTXJiS2lWVGk2SmtkSDVHRVFLWU1JQTVUM3Nr?oc=5",
           "publishedAt": "Tue, 15 Dec 2026 21:00:00 GMT",
-          "sourceName": "itweek.ru"
+          "sourceName": "PC Week/RE"
         },
         {
           "title": "Инструменты ИИ для бизнеса — как помочь бизнесу с помощью искусственного интеллекта - Business FM Санкт-Петербург",
@@ -239,7 +239,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+      "latestPublishedAt": "Fri, 25 Dec 2026 17:21:58 GMT",
       "latestTitle": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
       "latestUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
       "latestSourceName": "Shopper’s",
@@ -247,7 +247,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+          "publishedAt": "Fri, 25 Dec 2026 17:21:58 GMT",
           "sourceName": "Shopper’s"
         },
         {
@@ -273,17 +273,23 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 6,
-      "sourceCount7d": 0,
+      "sourceCount30d": 7,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "latestTitle": "От ИИ не скрыться: более 15 тысяч преступников нашли в странах БРИКС благодаря NtechLab - www1.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXZ4dGlZMWIyQjRiSzJLMVR4dTZlclBObGNuU29PQVVzX3dIZE1qc2dyVmFHY0FfNVNLeXp2VVVpeE5hdDFRX2ktWmJQM2gwNDlwTVczUndjR0YtMHlTaXhxY25YT0pnd2NjSGFLUzhveXBCbjYwNkxhWHpwQWtOU0NndXQ5T0k5a3NlNHlNRzl6Si1EVFFYODVKU1JXM2M0cTVjbjNKRm90U2F0VDV1c3VLbVR0ZVBxYVFYN3QwSEtFZTDSAcgBQVVfeXFMTnVfbmZCVGgzM1B1eE9NUWo3NVNoUnNBb0pvMGlIbDlyVU9iM3MxbDlFOTMzcFUwWVRXcG1SaElzRHM4dDBwX1lHTWFtM0Q3Q24xLVY0d0JJYUVlQjZ0WmhJSENkTWhiaXc4a3FrTHFZcW43c09OeWhPNWZTMWNhamZrOC1raE5qSngyUGVtV1BtRDRYZWRhT1h5RTExVWQ2ZXkyNnItbjg0RVNEZ2hmR1NpMGxKTG1aMU1PTldlaUZmbW83VFptbXc?oc=5",
-      "latestSourceName": "www1.ru",
+      "latestPublishedAt": "Tue, 22 Dec 2026 03:55:34 GMT",
+      "latestTitle": "Технология распознавания лиц российской компании NtechLab появится в такси в Саудовской Аравии - Клуб DNS",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkJycGVJRzNjeVFhVTFrR1VTcFlSVHgxcWt4Q1ZoTGgxU3VLODc3WXh2dGEyeUc3aXVGSUs4V2hfNV9hR0FxcEMyT3pPRU5ISWNpQVB1Ym9BNExlNVduOUYwbjhrTDJxWFNHQVVQTVRBSmxUWVBoNGY1QUhUOUJYWEM3d0kwc2NfY2R3NW92elVuaTRWYWpKdE5JR1NpRnYzUEhWOXBiWDR5NWt2NVJNUU11NzZZYzVYMEJyLWF4R25iRS1DakN6VdIBzgFBVV95cUxPYUdkWHZZQVppYjd0eXU5Y2lpelk1MnlSN2U4bzN0cUFLRVJqLVduMnF0LWdtdFVzbnJrYTFjekVkNm5hd0pOeS1panFvQVU3bU9iWVVXOXc5MlBJNjNVQzdwUl9GTTM5QlBtQmNoNEp4eWpBeXh3RUJsWGpvR3lza0hkd2xwX0lmNDRqNGZtOWx0eVcyU1U0VGdIaXhZVHhieDJmVnRDcE5XcU53dERQbm5tbmRlV3dWN25wRmJhN2xtTzNUdDdfZnVpRVVGdw?oc=5",
+      "latestSourceName": "Клуб DNS",
       "sources": [
+        {
+          "title": "Технология распознавания лиц российской компании NtechLab появится в такси в Саудовской Аравии - Клуб DNS",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSkJycGVJRzNjeVFhVTFrR1VTcFlSVHgxcWt4Q1ZoTGgxU3VLODc3WXh2dGEyeUc3aXVGSUs4V2hfNV9hR0FxcEMyT3pPRU5ISWNpQVB1Ym9BNExlNVduOUYwbjhrTDJxWFNHQVVQTVRBSmxUWVBoNGY1QUhUOUJYWEM3d0kwc2NfY2R3NW92elVuaTRWYWpKdE5JR1NpRnYzUEhWOXBiWDR5NWt2NVJNUU11NzZZYzVYMEJyLWF4R25iRS1DakN6VdIBzgFBVV95cUxPYUdkWHZZQVppYjd0eXU5Y2lpelk1MnlSN2U4bzN0cUFLRVJqLVduMnF0LWdtdFVzbnJrYTFjekVkNm5hd0pOeS1panFvQVU3bU9iWVVXOXc5MlBJNjNVQzdwUl9GTTM5QlBtQmNoNEp4eWpBeXh3RUJsWGpvR3lza0hkd2xwX0lmNDRqNGZtOWx0eVcyU1U0VGdIaXhZVHhieDJmVnRDcE5XcU53dERQbm5tbmRlV3dWN25wRmJhN2xtTzNUdDdfZnVpRVVGdw?oc=5",
+          "publishedAt": "Tue, 22 Dec 2026 03:55:34 GMT",
+          "sourceName": "Клуб DNS"
+        },
         {
           "title": "От ИИ не скрыться: более 15 тысяч преступников нашли в странах БРИКС благодаря NtechLab - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcXZ4dGlZMWIyQjRiSzJLMVR4dTZlclBObGNuU29PQVVzX3dIZE1qc2dyVmFHY0FfNVNLeXp2VVVpeE5hdDFRX2ktWmJQM2gwNDlwTVczUndjR0YtMHlTaXhxY25YT0pnd2NjSGFLUzhveXBCbjYwNkxhWHpwQWtOU0NndXQ5T0k5a3NlNHlNRzl6Si1EVFFYODVKU1JXM2M0cTVjbjNKRm90U2F0VDV1c3VLbVR0ZVBxYVFYN3QwSEtFZTDSAcgBQVVfeXFMTnVfbmZCVGgzM1B1eE9NUWo3NVNoUnNBb0pvMGlIbDlyVU9iM3MxbDlFOTMzcFUwWVRXcG1SaElzRHM4dDBwX1lHTWFtM0Q3Q24xLVY0d0JJYUVlQjZ0WmhJSENkTWhiaXc4a3FrTHFZcW43c09OeWhPNWZTMWNhamZrOC1raE5qSngyUGVtV1BtRDRYZWRhT1h5RTExVWQ2ZXkyNnItbjg0RVNEZ2hmR1NpMGxKTG1aMU1PTldlaUZmbW83VFptbXc?oc=5",
@@ -307,12 +313,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
           "sourceName": "Ростех"
-        },
-        {
-          "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "AKM.RU"
         }
       ]
     },
@@ -337,15 +337,15 @@ export const liveMarketSnapshot = {
           "sourceName": "prospect.com.ru"
         },
         {
-          "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "title": "Сбербанк и Минтруд будут развивать ИИ для повышения доступности мер соцподдержки - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDhXZ1ppWkxDQ2dXQm9lVUo2bHBHbHA0dXJtdmUydUtXMEEtWnItdm9iQjBvOUMwYklDQy03NDdFbDkwcG9kM2VlNGxXMGwwMmtmem9sUGtDOXJCM1U1ZWtfNkRqQ242MmxCcGp2NHA0dlV1ZU1YMTJqLUpLRUtZbHpDd2dkQUozc05mb0hqcnVNTFN2RlRXdDRmb0ZQSDAzUHpfX3NkeVdZcVdkNXVGMWNzajRPRDRveHJOQ2o5c0JTamM?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
+          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -824,34 +824,28 @@ export const liveMarketSnapshot = {
     "health-hero": {
       "companyId": "health-hero",
       "companyName": "Health Hero",
-      "sourceCount30d": 3,
+      "sourceCount30d": 2,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 05 Dec 2026 05:20:51 GMT",
-      "latestTitle": "Юлия Чумачева из Челябинска выиграла премию «Молодой предприниматель России» - zur-chelyabinsk.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHZiT1Y1Mk4xZF82bmFlZlY4eGt4QnE3eDlITS0zbGlic2FhQXdPWVBaX2lVUm1KQktSRlhMWkZUeUVvWFliVThLRmd4TEVPNklIY2QyYjlkdkRxWGhMQXg1MkwzZ3RyQUtONm9Hb3V6b3AyWW0yLUdvVi1wVktYeEpxSE9IZWw2bW52N09VWjR4UHkyT0gxM2VNWVpLLXlSZTJlV3dMcF8tcC1JOGpkSTRETmpmcjBkdDl6bWRuRTZ3VGx1Wm9R?oc=5",
-      "latestSourceName": "zur-chelyabinsk.ru",
+      "latestPublishedAt": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Юлия Чумачева: «Я полностью пересобрала внутреннюю модель стартапа Health Hero» - BFM74",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
+      "latestSourceName": "BFM74",
       "sources": [
+        {
+          "title": "Юлия Чумачева: «Я полностью пересобрала внутреннюю модель стартапа Health Hero» - BFM74",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
+          "publishedAt": "Sat, 05 Dec 2026 08:00:00 GMT",
+          "sourceName": "BFM74"
+        },
         {
           "title": "Юлия Чумачева из Челябинска выиграла премию «Молодой предприниматель России» - zur-chelyabinsk.ru",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHZiT1Y1Mk4xZF82bmFlZlY4eGt4QnE3eDlITS0zbGlic2FhQXdPWVBaX2lVUm1KQktSRlhMWkZUeUVvWFliVThLRmd4TEVPNklIY2QyYjlkdkRxWGhMQXg1MkwzZ3RyQUtONm9Hb3V6b3AyWW0yLUdvVi1wVktYeEpxSE9IZWw2bW52N09VWjR4UHkyT0gxM2VNWVpLLXlSZTJlV3dMcF8tcC1JOGpkSTRETmpmcjBkdDl6bWRuRTZ3VGx1Wm9R?oc=5",
           "publishedAt": "Sat, 05 Dec 2026 05:20:51 GMT",
           "sourceName": "zur-chelyabinsk.ru"
-        },
-        {
-          "title": "Юлия Чумачева: «Я полностью пересобрала внутреннюю модель стартапа Health Hero» - BFM74",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmxCUk1PQmRDQ25PMlhZajZOdWp4cFJvUlNXMnItYnJTZDZRSE5mMUMyYnBtaGJGY2xkWDYwYWNuT3hRbDdiaDVaY2FrTVlkQzRWOGR2N1lrdnQyMG93M01CbzRCc0JJWkVnRWRZM0M5YzdBYTVXQ092ZEtjUWJXdzBWMXVNaWt0VXk5TWxXS0VLaTRNR3BpV0FIYTBMZjM5VjJLd1htNHJnSnJDakdvSldNbHNJbFhn?oc=5",
-          "publishedAt": "Sat, 05 Dec 2026 05:12:00 GMT",
-          "sourceName": "BFM74"
-        },
-        {
-          "title": "Челябинку признали одним из лучших молодых предпринимателей России - 1obl.ru",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTNLVTNkSHM5blVpZE9pQVlRek83bTBpQWF3aXkxY1BSREJnRkpPYTJ4RW91QnJLeHF6aDdBUExBMWszY0MxV2IyZV83RXUwUlBJSXBoSUgtemRzem5EaWR3dkQyc1IwZ2R0NEdrWjhDcVFLZGtJMHIyNmlOX29JUzFJWHVLeW82LTBCOHBjRVZBY0hEVnB2ZmdmTlp2WVBPZi1URnBfbVVlc2RIM05YVThBdw?oc=5",
-          "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "sourceName": "1obl.ru"
         }
       ]
     },
@@ -1127,7 +1121,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 08:21:40 GMT",
+          "publishedAt": "Fri, 25 Dec 2026 06:28:26 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1424,7 +1418,7 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 10,
-      "sourceCount7d": 10,
+      "sourceCount7d": 9,
       "fundingMentions": 0,
       "dealMentions": 1,
       "launchMentions": 0,
