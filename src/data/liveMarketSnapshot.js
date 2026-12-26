@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-25T20:18:03.646Z",
+  "generatedAt": "2026-12-26T00:42:35.347Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -381,15 +381,15 @@ export const liveMarketSnapshot = {
       "launchMentions": 0,
       "tractionMentions": 0,
       "latestPublishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-      "latestTitle": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
+      "latestTitle": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - shoppers.media",
       "latestUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
-      "latestSourceName": "www.shoppers.media",
+      "latestSourceName": "shoppers.media",
       "sources": [
         {
-          "title": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - www.shoppers.media",
+          "title": "Фудтех-стартап из Краснодара Qummy привлек $3,6 млн на экспансию в ОАЭ и США - shoppers.media",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVRDZEhOc05CRmhlODU5X0wtM2xyc0cxbEliZnV6ZlBCMmtKY2o0ZTJlS0hwMUU0VTZEMXd3anR0c041cGZDcHQ0WHlxVGdlWlVJRXFLeDdqRkd3U3MwSTJIUE16TUprcWdXaGdLd3U4QS0xc2VydHBWdlRKQ2dHYUJOVFI3MUJGeHlTX3ZhaXBydHMwSHo3SE9BMENjZWdMdFFfbVJUT0lkN3h2?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 05:10:39 GMT",
-          "sourceName": "www.shoppers.media"
+          "sourceName": "shoppers.media"
         }
       ]
     },
@@ -918,17 +918,24 @@ export const liveMarketSnapshot = {
     "milo": {
       "companyId": "milo",
       "companyName": "M.I.L.O.",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Sat, 19 Dec 2026 00:06:25 GMT",
+      "latestTitle": "Клаус Мило Серенсен (Claus Milo Sørensen) - Фильмы и сериалы - Film.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tc0p1NEM5ZjdYc1kxMS1IclJoOGtuUW9RWFFJbnFoV2cybVR5UjdKVzh3LVRXQ0xRNDd0UDdyeXlxbTVVY0hOWm1fdl9vcXI5b3I4WXd4MlRRUQ?oc=5",
+      "latestSourceName": "Film.ru",
+      "sources": [
+        {
+          "title": "Клаус Мило Серенсен (Claus Milo Sørensen) - Фильмы и сериалы - Film.ru",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tc0p1NEM5ZjdYc1kxMS1IclJoOGtuUW9RWFFJbnFoV2cybVR5UjdKVzh3LVRXQ0xRNDd0UDdyeXlxbTVVY0hOWm1fdl9vcXI5b3I4WXd4MlRRUQ?oc=5",
+          "publishedAt": "Sat, 19 Dec 2026 00:06:25 GMT",
+          "sourceName": "Film.ru"
+        }
+      ]
     },
     "mnogoreels": {
       "companyId": "mnogoreels",
