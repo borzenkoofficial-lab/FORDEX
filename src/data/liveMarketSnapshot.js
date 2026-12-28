@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-26T21:08:45.424Z",
+  "generatedAt": "2026-12-28T10:30:40.884Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,23 +24,17 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 2,
-      "sourceCount7d": 2,
+      "sourceCount30d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
-      "latestTitle": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
-      "latestUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
-      "latestSourceName": "Клуб DNS",
+      "latestPublishedAt": "Sun, 20 Dec 2026 07:48:00 GMT",
+      "latestTitle": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
+      "latestSourceName": "www1.ru",
       "sources": [
-        {
-          "title": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
-          "sourceName": "Клуб DNS"
-        },
         {
           "title": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
@@ -67,24 +61,17 @@ export const liveMarketSnapshot = {
     "dbrain": {
       "companyId": "dbrain",
       "companyName": "Dbrain",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 17 Dec 2026 05:05:53 GMT",
-      "latestTitle": "Как мы автоматизировали развертывание Kubernetes на виртуальных машинах - Хабр",
-      "latestUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVdm16c0hqdHBULUdaYWlSVkltT0x5ZWIxU3Y4OXVrWnZqdVVHMlhrT0NYNXJLcWtsbzJKYmFrdGJFVUxCT0lpM21KWGItN2pQdzd6dWZwM09zWi15NUZkSEM2SmQ2RWVnRUhR0gFYQVVfeXFMT0ZzRUFkOFRYUmlJT0tWQ0tuQWNjbUt5UnoyRkhNVlVZVnNfaWJOck9KUnJMRWEzcnVjRGFkVzhuSnhHOUs1d0R3V2ZjSDFpRk12VEtGUUE2dw?oc=5",
-      "latestSourceName": "Хабр",
-      "sources": [
-        {
-          "title": "Как мы автоматизировали развертывание Kubernetes на виртуальных машинах - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVdm16c0hqdHBULUdaYWlSVkltT0x5ZWIxU3Y4OXVrWnZqdVVHMlhrT0NYNXJLcWtsbzJKYmFrdGJFVUxCT0lpM21KWGItN2pQdzd6dWZwM09zWi15NUZkSEM2SmQ2RWVnRUhR0gFYQVVfeXFMT0ZzRUFkOFRYUmlJT0tWQ0tuQWNjbUt5UnoyRkhNVlVZVnNfaWJOck9KUnJMRWEzcnVjRGFkVzhuSnhHOUs1d0R3V2ZjSDFpRk12VEtGUUE2dw?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 05:05:53 GMT",
-          "sourceName": "Хабр"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "dresscode-ai": {
       "companyId": "dresscode-ai",
@@ -120,16 +107,34 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 7,
+      "sourceCount7d": 8,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 26 Dec 2026 09:36:09 GMT",
-      "latestTitle": "LADA Iskra обновят дистанционно: Enjoy EVO получит 3D-навигацию и новый медиараздел - CenyAvto.com",
-      "latestUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQank2TE9NU0NYaDA3cXljZll2M05WbWJYTE5Qa3daNU1VR1h2SFM1aG5xTmZldzBxUHF1TmpCcU02TjZDV3FLdG9WQ250SDZXZTdHNU4yejA0b1VMU2ZIYVRIZ2s5ZmFyNVNOU1VBVzJoS2pZNDl4SHFVYTByaE96bWgwTQ?oc=5",
-      "latestSourceName": "CenyAvto.com",
+      "latestPublishedAt": "Mon, 28 Dec 2026 05:14:37 GMT",
+      "latestTitle": "Lada Iskra с мотором 120 л.с.: старт живых продаж, цены и прогноз спроса - Carexpo.ru_ все авто на одном сайте",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlg5dnV3NktkX05nVzdTNkZTOWVjalNibE84N2JkTFViN184MkgyTXp6ZG1uSnhRMjNWY1JpR2hpbk5Jdm9PaFRVSXUtM0ZSOVFCcUFBRi1RLW5SYzBKcmR3QmpTSnVlWnBSbHVfWWJ1VW1HdFN5c1BPWWxTYUNCZV9lREo0N2tNS1BKdFZhTkhWTktSd0J4UjNtaDZNd2laYnc?oc=5",
+      "latestSourceName": "Carexpo.ru_ все авто на одном сайте",
       "sources": [
+        {
+          "title": "Lada Iskra с мотором 120 л.с.: старт живых продаж, цены и прогноз спроса - Carexpo.ru_ все авто на одном сайте",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYlg5dnV3NktkX05nVzdTNkZTOWVjalNibE84N2JkTFViN184MkgyTXp6ZG1uSnhRMjNWY1JpR2hpbk5Jdm9PaFRVSXUtM0ZSOVFCcUFBRi1RLW5SYzBKcmR3QmpTSnVlWnBSbHVfWWJ1VW1HdFN5c1BPWWxTYUNCZV9lREo0N2tNS1BKdFZhTkhWTktSd0J4UjNtaDZNd2laYnc?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 05:14:37 GMT",
+          "sourceName": "Carexpo.ru_ все авто на одном сайте"
+        },
+        {
+          "title": "Обновленные версии LADA Iskra появились у дилеров - Аналитическое агентство АВТОСТАТ",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwcWxVNEdzR0s5VFlEVXEwR21lNGExdU42eWNWbVdvRW83cS1tTF9nbWpoTnJZSDVxWV9Oc1FhRWdZYXJUMThFQUdGcw?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 05:10:59 GMT",
+          "sourceName": "Аналитическое агентство АВТОСТАТ"
+        },
+        {
+          "title": "В Сербии сбили дрон рядом с заводом Prva Iskra, где накануне произошел взрыв - NV",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJhR282eTdoMDBCWDBzb1pmMl9jRkdjVkhucEMxZE85ZENPYjNWVXAzTW90YmZfV29LR3RmSWhxMGdpbXktTkYyd19qRTh1T3pTMThxQUVrWmJwakNoS1lrcUE1ZFluakw3OVdVanJ4TGVWLTJLd0hUZHA1VGxVQ2xYdHo2bDk4ZWE5X3lfR0dDR0d2eWlCS2V5MEpJNDJBQXZCNmVyd3A0TXFBUUpTNTJHdVnSAaQBQVVfeXFMTTlhSmJESHRnX0FZdF9tX3FWTHlOZ1BLS1pHbkdmellWVUEwMmpNekVrS0lLNkpuVDV3bTNUYXpnZTRFY3BjSGtaenZJaEo0Q3htS0ZBYUVnenpvYjZQWUpyRk81VDZFYlFtUWdONXlLZlFEaFMtVGY2LTFLSlJtVUtCaVhDbTJqeEs1NFVKQWZjUGhhRjNzNFloemJpUEdsMG4xRUg?oc=5",
+          "publishedAt": "Sun, 27 Dec 2026 02:00:00 GMT",
+          "sourceName": "NV"
+        },
         {
           "title": "LADA Iskra обновят дистанционно: Enjoy EVO получит 3D-навигацию и новый медиараздел - CenyAvto.com",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQank2TE9NU0NYaDA3cXljZll2M05WbWJYTE5Qa3daNU1VR1h2SFM1aG5xTmZldzBxUHF1TmpCcU02TjZDV3FLdG9WQ250SDZXZTdHNU4yejA0b1VMU2ZIYVRIZ2s5ZmFyNVNOU1VBVzJoS2pZNDl4SHFVYTByaE96bWgwTQ?oc=5",
@@ -141,24 +146,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUFSWlhTLS0zLU9pOFNQa28tcENDSW5XQmlXamV0X05PLUV1djhDNGRoWE1sU1BQbnBNNWkxcUNod2xMYllsZzRNTGdlTUhRVFJXYnlfa2hlVF91cEdWSTBfMzB1Y2N0eVJrVDVXN2RKd294Qnhqck4tZk11cWZWcEs2TWM3QkFxNVJtSUNfcFlBUFdvR0dJd21qTTVTZk1CWUt0LVR2b2lyNDljdkhiOW9FMTVsYUZWWDhR0gHAAUFVX3lxTE9SR1UtdUNIWVRYNEpuNERFM1I5dThHNXd2UENCa2NRX0p2dFhVYnlTRE12M3BHU3I0QWZKRFdlUEZvQ0ZTZVhBY0NBdEd2c3hnaTNlc3d6LXR3MEVBaC1kTUxUeGtTNGlZRnlDd3pLUnhyb01uR2tVR2ltTDdxMlgtaWpwMEV2Q0NiN0FUV3AyOU9McUdPQ1Nxcld3djdsdnpPRXVSOXZpRjZvMDhLX0s4VGtGRFQtanl3VkJGZ2JreQ?oc=5",
           "publishedAt": "Sat, 26 Dec 2026 09:26:00 GMT",
           "sourceName": "www1.ru"
-        },
-        {
-          "title": "LADA Iskra, Tenet, Senat 900 и Jeland: что выпускают петербургские автозаводы - https://turpiter.ru/",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalNWYlcxTk1mdl9UVXc5V3gwNkoxRVJDUkVPdzVJeW9wMVZHQUNxSVF0bGtCNkhRZFpITU5DMEFORlpPZU1PSDVfLVVIOGlLUDVNR3RHZFFHMlZOcDJiaVg4bXJEOHZiU3hDNllObm9QSGstWWhKaWFoZGVpMFJoRW52N1dSZjVGTXEwOHBPQ085eDFNV1JqcEkwYnhsQQ?oc=5",
-          "publishedAt": "Sat, 26 Dec 2026 08:04:36 GMT",
-          "sourceName": "https://turpiter.ru/"
-        },
-        {
-          "title": "АВТОВАЗ рассказал про обновление мультимедийной системы LADA Enjoy EVO для LADA Iskra - Лада.Онлайн",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYXluRGc2YXNxTG5RVWY4TG80R3luTGowMWRqLWhWcGY0a1NiZjhSZ0J3azc1eDNCU3pHLWJKMWJIMmRBZ1FJTFhPSkFhZ1h6b1I5OVhsVlhmeDRaczE2RkVlTWZhdXcwcXhCdWFwYTRXV0VvQzRUcnE4QWIwRVdjVWU4V0lfU0g3OXh2SDlHM3V2S0dPZUV2OVBrYTl2OHQ3eXBNZ1RHTFo4cEFGbGthTm1Ib2kxaE56TFJlOVJuNGxkY0RfZUx1SHhPblFleG5Ya255SG5PRWhBNkk4SHJKZg?oc=5",
-          "publishedAt": "Sat, 26 Dec 2026 04:23:30 GMT",
-          "sourceName": "Лада.Онлайн"
-        },
-        {
-          "title": "New York Times пишет, что завод взрывчатки в Сербии, вероятно, подорвали дроны ГРУ. Число жертв выросло до 20 - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MMVhQb0s2N2lkY0dSaTdsZUdPbVNqQllfSDY0X21lTXR1cmFXbXZhdTFiWGxkU2hxalBpTENBd2tWRnBEd3RtYXN5SkRnVERKS2dfRjBtejhlLVp6WW840gFkQVVfeXFMUERFQUt2bmY0czYtUDJMXzlBNlNwMEVIa2VIWFRaZUJaV2RQN0sxbE1iU3h1aWZvemZMbnh4ZmhsaTcxSk9rMkw1aEdsbERHU2xPazd4VGdwaHU2YmZaQUJ4Y2hKSQ?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 00:25:09 GMT",
-          "sourceName": "BBC"
         }
       ]
     },
@@ -239,7 +226,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 25 Dec 2026 17:21:58 GMT",
+      "latestPublishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
       "latestTitle": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
       "latestUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
       "latestSourceName": "Shopper’s",
@@ -247,7 +234,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 17:21:58 GMT",
+          "publishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
           "sourceName": "Shopper’s"
         },
         {
@@ -273,7 +260,7 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 7,
+      "sourceCount30d": 6,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -303,23 +290,23 @@ export const liveMarketSnapshot = {
           "sourceName": "Runet.news"
         },
         {
-          "title": "«Яковлев» внедрил ИИ-видеоаналитику NtechLab на производстве SJ-100 - Runet.news",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE02ZnVMZ2dYVVF1Y3J4T3BkZjNzcUp6SUNXQ2RDa1ZaQVdFWEo1eDBYM3BfR19pbHhwS3lwNVNxTld6Z3c?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 10:10:05 GMT",
-          "sourceName": "Runet.news"
-        },
-        {
           "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
           "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
           "sourceName": "Ростех"
+        },
+        {
+          "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
+          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "sourceName": "AKM.RU"
         }
       ]
     },
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -346,6 +333,12 @@ export const liveMarketSnapshot = {
           "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "sourceName": "prospect.com.ru"
+        },
+        {
+          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -396,23 +389,30 @@ export const liveMarketSnapshot = {
     "rubbles": {
       "companyId": "rubbles",
       "companyName": "Rubbles",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
-      "dealMentions": 0,
+      "dealMentions": 1,
       "launchMentions": 0,
-      "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "tractionMentions": 1,
+      "latestPublishedAt": "Tue, 15 Dec 2026 06:52:28 GMT",
+      "latestTitle": "Metro выбрала для управления клиентскими коммуникациями платформу Rubbles - CNews.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZQjhyMTlVS3BBTGc5OVU5bDU3Q05BaGd4UWg0VkJLMXdLekl4UExHVUNwWllVbU9jZEI5OTdsLTNnWjJ1Q2NPS2k1d2hvWUxDOGo4ZXZCdHJOQWRrbGlMbDdHdmU3d3EyUmJTYml3ZnBYYnpHZEs3Um14elY?oc=5",
+      "latestSourceName": "CNews.ru",
+      "sources": [
+        {
+          "title": "Metro выбрала для управления клиентскими коммуникациями платформу Rubbles - CNews.ru",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZQjhyMTlVS3BBTGc5OVU5bDU3Q05BaGd4UWg0VkJLMXdLekl4UExHVUNwWllVbU9jZEI5OTdsLTNnWjJ1Q2NPS2k1d2hvWUxDOGo4ZXZCdHJOQWRrbGlMbDdHdmU3d3EyUmJTYml3ZnBYYnpHZEs3Um14elY?oc=5",
+          "publishedAt": "Tue, 15 Dec 2026 06:52:28 GMT",
+          "sourceName": "CNews.ru"
+        }
+      ]
     },
     "smart-engines": {
       "companyId": "smart-engines",
       "companyName": "Smart Engines",
       "sourceCount30d": 6,
-      "sourceCount7d": 5,
+      "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 1,
@@ -457,24 +457,17 @@ export const liveMarketSnapshot = {
     "syntelly": {
       "companyId": "syntelly",
       "companyName": "Syntelly",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "latestTitle": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
-      "latestUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
-      "latestSourceName": "Webiomed",
-      "sources": [
-        {
-          "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
-          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
-          "sourceName": "Webiomed"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "targetai": {
       "companyId": "targetai",
@@ -516,8 +509,8 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 8,
-      "sourceCount7d": 5,
+      "sourceCount30d": 5,
+      "sourceCount7d": 4,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -546,15 +539,15 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "Webiomed протестировала решение Yandex B2B Tech для обезличивания медицинских данных на базе LLM - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ1lUaVZYeGtTUmtVVkFpd3lyVDVpdzRhZ0ZDVUYxNE5TNXF6TkVuS2lhRHFRVHlPMkI1RGlPYjNscEhnVXItUG5vcFV0a005N1hjM2lNb2NiaEVkSzRfVTVYWjdJMEhDektKMUVma2N1MDhZV0Z4ZnBVMTRRWXRJRm5qSQ?oc=5",
-          "publishedAt": "Tue, 22 Dec 2026 14:05:14 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
           "title": "Рынок искусственного интеллекта для здравоохранения России - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcW5RQlZzaEo4Ymo0cENLQ0N1aUcxX3VTM1NjZ2JlUWxSNGlwcU5oUi1NRHp4NjRlM29id0NtckVINU9YR0VJNHlvTUF5d2ZpOThGNEFNbmhUejVvVG9PaTlHV1c5WTJZazRwQ2p1OU1HS3RXdjhrS3NlWnQwTFhfUDkwX3FpeGNyejhPVUVHWVU?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
+          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
       ]
@@ -793,7 +786,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 18 Dec 2026 06:19:00 GMT",
+      "latestPublishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
       "latestTitle": "«ИИ делает всё менее особенным». Программист признался в разочаровании - iXBT.games",
       "latestUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEhyQjVkZm14bE51VV9xZFZ6czdCcnFIMEwtODBCbllUQ1djaEEtZW56N010VzJES0Nrc2g1bTBMNXVOZWo2dEUyZGlBb3V6Wm9fN2JDS0pKcGtvMkM4YmtWenkyeEZxeXVQV1pJRDVWSHMxaG5OZnpGa2JXRWNfV2pSTU9vRzYzWkpfQWNSNXpqeGw5LUp5dkFEalNwNmJlR0xGa2hoRllNWGJI0gGyAUFVX3lxTE9mYlc1Wl9uQ25HM0FfZlJBS1dZLVZEd1BZTENrOFRWQkh5OHNXU3ZUcGJoSlpQcllGbEIzcEpSMXBrRTBWYUVqRlM3cy1KMUhKd3Q2RFU3dFhhMkx4WTh3WmEydkN5TllSMVlpUms0Yy1rUS10UGJNRWR3NDI0dEp2U2dsTHRtVnEyV0NBOGFZTG5jSkxtZXU5ZWJzMVYwRk44RExBRnJOb1A0NWdZUGs4b1E?oc=5",
       "latestSourceName": "iXBT.games",
@@ -801,7 +794,7 @@ export const liveMarketSnapshot = {
         {
           "title": "«ИИ делает всё менее особенным». Программист признался в разочаровании - iXBT.games",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEhyQjVkZm14bE51VV9xZFZ6czdCcnFIMEwtODBCbllUQ1djaEEtZW56N010VzJES0Nrc2g1bTBMNXVOZWo2dEUyZGlBb3V6Wm9fN2JDS0pKcGtvMkM4YmtWenkyeEZxeXVQV1pJRDVWSHMxaG5OZnpGa2JXRWNfV2pSTU9vRzYzWkpfQWNSNXpqeGw5LUp5dkFEalNwNmJlR0xGa2hoRllNWGJI0gGyAUFVX3lxTE9mYlc1Wl9uQ25HM0FfZlJBS1dZLVZEd1BZTENrOFRWQkh5OHNXU3ZUcGJoSlpQcllGbEIzcEpSMXBrRTBWYUVqRlM3cy1KMUhKd3Q2RFU3dFhhMkx4WTh3WmEydkN5TllSMVlpUms0Yy1rUS10UGJNRWR3NDI0dEp2U2dsTHRtVnEyV0NBOGFZTG5jSkxtZXU5ZWJzMVYwRk44RExBRnJOb1A0NWdZUGs4b1E?oc=5",
-          "publishedAt": "Fri, 18 Dec 2026 06:19:00 GMT",
+          "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
           "sourceName": "iXBT.games"
         }
       ]
@@ -935,16 +928,22 @@ export const liveMarketSnapshot = {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
       "sourceCount30d": 4,
-      "sourceCount7d": 1,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 10:59:26 GMT",
-      "latestTitle": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDZyTnpZY3VWWWJjcGYzV2NUMjBZWFRMRl9VOVVJaEZFWENSMFpLRDFXRU1HVWNWVUFUb1ctV3RWazdFMEVVcGRybEMySklRaWQ4?oc=5",
+      "latestPublishedAt": "Sat, 26 Dec 2026 03:36:00 GMT",
+      "latestTitle": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82MTNWNU5nWkpRYkVYUHMzalpOMlFEWjY4dlBCOTh6d3o4R0RZdVJDZnhfMHNLZ0dmMFdlOGctRWpLaVluWVBGdGE3V1M1VlozTXlz?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
+        {
+          "title": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82MTNWNU5nWkpRYkVYUHMzalpOMlFEWjY4dlBCOTh6d3o4R0RZdVJDZnhfMHNLZ0dmMFdlOGctRWpLaVluWVBGdGE3V1M1VlozTXlz?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 03:36:00 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDZyTnpZY3VWWWJjcGYzV2NUMjBZWFRMRl9VOVVJaEZFWENSMFpLRDFXRU1HVWNWVUFUb1ctV3RWazdFMEVVcGRybEMySklRaWQ4?oc=5",
@@ -962,12 +961,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5SMWI0R0NOaWYxbVY5a2VEQ3E4M3RaMWxGNXcyY0diWURrR0tmUl9BX18wUmFwU2JGTi1Qbi1iQmk0MGtPX09qWlZGX3JtYW5keXNV?oc=5",
           "publishedAt": "Wed, 16 Dec 2026 20:50:47 GMT",
           "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Купил GTA 6, начал стримить и полез разбираться, что нейросети реально делают с видео - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbVM3Q0hQaURHQ2JmYkNEalI1QjM5MElmMmhWSU9ETzdwZzNSbERBa1B0dnlFc3ZRU0pzWU5BT3d4ZW1JVF9XYVJ3Y0M5Z9IBWEFVX3lxTE1uTXBkUHZOVU00MnBRbm9tVE82YW1rbzFkekpheGZZV0NTY0hxdmQ2S0ZId3p4NWN6YTZsQnBMcHB1cndQNTRnWjZCWVNETE9mdnVvaEtKSUg?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "sourceName": "Хабр"
         }
       ]
     },
@@ -1102,12 +1095,12 @@ export const liveMarketSnapshot = {
       "companyId": "reels-boss",
       "companyName": "Reels Boss",
       "sourceCount30d": 3,
-      "sourceCount7d": 2,
+      "sourceCount7d": 3,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 25 Dec 2026 09:14:23 GMT",
+      "latestPublishedAt": "Sat, 26 Dec 2026 00:58:36 GMT",
       "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
       "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
@@ -1115,19 +1108,19 @@ export const liveMarketSnapshot = {
         {
           "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 09:14:23 GMT",
+          "publishedAt": "Sat, 26 Dec 2026 00:58:36 GMT",
+          "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "Русский ИИ против западных: как новая нейросеть наконец-то научилась читать смыслы между строк (а не просто субтитры) - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50Y2NXMjB1QnlxOG14TFZYQUV4ZHd1UW9RM3lRZGR1VlltbF9TNE9vOTd6aVlkbVpxMmRIdzJLaUpiNml5SnpJYjlUYVZnakdyRWc?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 21:45:39 GMT",
           "sourceName": "Sostav.ru"
         },
         {
           "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
           "publishedAt": "Fri, 25 Dec 2026 06:28:26 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "🔥 Новое за неделю Reels Boss - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOajRNU0xCMFhXQzJyaXMwcEZOejk2S1NpQnBKZjRyTk9NZWhJUWRrdHZObEdfaTgyS0NtcWdBeFN5RGoxUnE3bjFfZzJRVm5renJz?oc=5",
-          "publishedAt": "Fri, 27 Nov 2026 08:00:00 GMT",
           "sourceName": "Sostav.ru"
         }
       ]
@@ -1343,46 +1336,32 @@ export const liveMarketSnapshot = {
     "integram-ai": {
       "companyId": "integram-ai",
       "companyName": "Интеграм",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "latestTitle": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
-      "latestSourceName": "Хабр",
-      "sources": [
-        {
-          "title": "После хайпа ИИ‑агенты оставят рутину коду / Хабр - Хабр",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqZy1Na2JpUk1HZ1AxbkNmbS10bzJUc1NBX3lCbGJiN2dzZWxWbVExNkEtSTFDb3h5TU9kaF96Y1JLZG1TY2F3d05iT0dPZw?oc=5",
-          "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-          "sourceName": "Хабр"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "metranpazh": {
       "companyId": "metranpazh",
       "companyName": "Метранпаж",
-      "sourceCount30d": 1,
+      "sourceCount30d": 0,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-      "latestTitle": "Спектакль \"Провинциальные анекдоты\" - Piter.tv",
-      "latestUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLWMyTUo2TV9pbzZDX21FZzRRbDdPRktRU0NuZFlZT2ctMkl5alNKR1NzUldPNE9YOHZpMUpCeFFtY3ZvTWpZTUgwNlBMdHl5NHh5UGUxS0s1ZWNqbnFENzVHRm1EWW5BVzJr?oc=5",
-      "latestSourceName": "Piter.tv",
-      "sources": [
-        {
-          "title": "Спектакль \"Провинциальные анекдоты\" - Piter.tv",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sLWMyTUo2TV9pbzZDX21FZzRRbDdPRktRU0NuZFlZT2ctMkl5alNKR1NzUldPNE9YOHZpMUpCeFFtY3ZvTWpZTUgwNlBMdHl5NHh5UGUxS0s1ZWNqbnFENzVHRm1EWW5BVzJr?oc=5",
-          "publishedAt": "Sat, 28 Nov 2026 08:00:00 GMT",
-          "sourceName": "Piter.tv"
-        }
-      ]
+      "latestPublishedAt": null,
+      "latestTitle": null,
+      "latestUrl": null,
+      "latestSourceName": null,
+      "sources": []
     },
     "navstreche": {
       "companyId": "navstreche",
@@ -1418,7 +1397,7 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 10,
-      "sourceCount7d": 9,
+      "sourceCount7d": 7,
       "fundingMentions": 0,
       "dealMentions": 1,
       "launchMentions": 0,
@@ -1441,12 +1420,6 @@ export const liveMarketSnapshot = {
           "sourceName": "Sostav.ru"
         },
         {
-          "title": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - http://vladimirnews.ru/",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EZnZTd3Y3TEV1U24tY0lpU1pVbUxVRURuWmNmMnRzQUVhcDRNZXQ5WUZ0RHdBRXFQOENGY2JFakZBcXNEVVkySml6LTJZeTZh?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 09:14:45 GMT",
-          "sourceName": "http://vladimirnews.ru/"
-        },
-        {
           "title": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - БИЗНЕС ЖУРНАЛ. ЦЕНТР",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyMWktR01UNmVweEFEN291dDZVUHlWTXZFWkRzRUt0bFpWQlBIWDN2QXVodnczVWdDV3IyMnUwcGJGRlBoVzM3eGpldTBXVjUxbzVSSnFGVHMtTGRDS0dzT1k4U2FuZw?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 08:15:51 GMT",
@@ -1457,6 +1430,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUZKN1hPeEctd293M0RCOVhTbHczXzBMUlNsMlJadHp5amd6cUhrLURCbU1xcDl3TmhGNEhoVktQWFc1LUE2MFZjUVBZSWlRTDRpYWdMM2o3eV9yV2JZcVBocWdRdmMwdS1neUV1ZF9wVTJneF9yWnlFSlZVOTc4N1dPM21xTVdZQWljNndQdDVkT3o0ek1nS2Q3T0NqWm1nUmhTYjFoZnFIYUtucjNldQ?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 06:33:11 GMT",
           "sourceName": "RUБЕЖ"
+        },
+        {
+          "title": "ИИ в недвижимости в 2027 году: 5 кейсов от органического охвата до сделки - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zTW5YQ1NBQmtpR3Z0QTV4cmkwQldPdE5jc0RXNDl4VzRiOWV0c1BPc1FFZlN3eHdYSk5ockJwUWhYZWdENkFvdld1V3VqNWo2WGVB?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 23:56:42 GMT",
+          "sourceName": "Sostav.ru"
         }
       ]
     },
