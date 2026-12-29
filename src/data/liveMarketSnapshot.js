@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-29T14:04:49.966Z",
+  "generatedAt": "2026-12-29T21:38:30.769Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -108,7 +108,7 @@ export const liveMarketSnapshot = {
       "companyName": "ISKRA",
       "sourceCount30d": 10,
       "sourceCount7d": 8,
-      "fundingMentions": 1,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
@@ -153,7 +153,7 @@ export const liveMarketSnapshot = {
       "companyId": "just-ai",
       "companyName": "Just AI",
       "sourceCount30d": 4,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -300,7 +300,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 5,
+      "sourceCount30d": 4,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -327,12 +327,6 @@ export const liveMarketSnapshot = {
           "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "sourceName": "prospect.com.ru"
-        },
-        {
-          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
-          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -927,33 +921,27 @@ export const liveMarketSnapshot = {
     "mnogoreels": {
       "companyId": "mnogoreels",
       "companyName": "MnogoReels",
-      "sourceCount30d": 4,
+      "sourceCount30d": 3,
       "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Sat, 26 Dec 2026 03:36:00 GMT",
+      "latestPublishedAt": "Tue, 29 Dec 2026 08:52:22 GMT",
       "latestTitle": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82MTNWNU5nWkpRYkVYUHMzalpOMlFEWjY4dlBCOTh6d3o4R0RZdVJDZnhfMHNLZ0dmMFdlOGctRWpLaVluWVBGdGE3V1M1VlozTXlz?oc=5",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
         {
           "title": "Нейросети для нарезки видео на Shorts и Reels: сравниваем MnogoReels с OpusClip, Submagic, Vizard и Klap - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82MTNWNU5nWkpRYkVYUHMzalpOMlFEWjY4dlBCOTh6d3o4R0RZdVJDZnhfMHNLZ0dmMFdlOGctRWpLaVluWVBGdGE3V1M1VlozTXlz?oc=5",
-          "publishedAt": "Sat, 26 Dec 2026 03:36:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBib2dNeG5ZeFZEZ0ZkOVlodDlPSFphRDV4Wnl5UW0xcUZ1TTdRMXZNWmdmUEp5Y1ZYYk1zUEQ5OFpqY1U1amJKbVlHMy1CQndKVGJz?oc=5",
+          "publishedAt": "Tue, 29 Dec 2026 08:52:22 GMT",
           "sourceName": "Sostav.ru"
         },
         {
           "title": "Как превратить час видео в контент на неделю: тест MnogoReels и сравнение с зарубежными AI-сервисами - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCeDZyTnpZY3VWWWJjcGYzV2NUMjBZWFRMRl9VOVVJaEZFWENSMFpLRDFXRU1HVWNWVUFUb1ctV3RWazdFMEVVcGRybEMySklRaWQ4?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 10:59:26 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "ОТ РУЧНОЙ НАРЕЗКИ К КОНВЕЙЕРУ или: КАК Я ИСКАЛ АВТОМАТИЗАЦИЮ - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwVk12S3RxYlBuMU4wWjUwY0lYakxKYzlYcmZkUTR0a1hOX2c5S0VfN0Q4RzVNQUw3cWREQ1NnSkdQYzNWeVl4blZ4bHJFc2dIR25z?oc=5",
-          "publishedAt": "Thu, 17 Dec 2026 21:00:43 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1100,21 +1088,21 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Mon, 28 Dec 2026 03:17:00 GMT",
-      "latestTitle": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
+      "latestPublishedAt": "Mon, 28 Dec 2026 13:58:08 GMT",
+      "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
+        {
+          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
+          "publishedAt": "Mon, 28 Dec 2026 13:58:08 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
           "publishedAt": "Mon, 28 Dec 2026 03:17:00 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Sat, 26 Dec 2026 00:58:36 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1396,34 +1384,22 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 10,
-      "sourceCount7d": 8,
-      "fundingMentions": 1,
+      "sourceCount30d": 9,
+      "sourceCount7d": 6,
+      "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Tue, 29 Dec 2026 11:03:06 GMT",
-      "latestTitle": "227,1 млрд тенге на образование и рост охвата дошкольным воспитанием: итоги развития системы образования - Ratel.kz",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnU3V0dNMTZDbDBQalVwV1FESW1vZlBXZmRsU2F5a2dRa2J3OENSeEMxVXp6enBmMlE3ZjhISkwtaGd5ZFhiN3RPdGQ4aUQ3bVdPWWlmdE42LURRYVJ3WExXaC1ZSy1sNXNvXy1zc25jQWRUdnQzd0U2eXFnQUdTWEx2LV90VWZxTEdabk1yRlpKWGRsOG5mYmhLODQ5TXdxRmhxS2FCX2MybktEdUFJWWFLZGNNaGxaNVBoZF9WWFRaOFU?oc=5",
-      "latestSourceName": "Ratel.kz",
+      "latestPublishedAt": "Tue, 29 Dec 2026 07:34:57 GMT",
+      "latestTitle": "Алиса AI опережает конкурентов по аудитории, но российский рынок ИИ-поиска не ограничивается одной нейросетью - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxaDQwS2x0dnJIRE8yWDZjZlhYQ0M4dk5XUE0yZXpZbkw5dk5TckhmeXNuNFl4SXFBcXQzSW5KV3BTSWFPQ1ZDams1c1ZEaHV0WE0w?oc=5",
+      "latestSourceName": "Sostav.ru",
       "sources": [
-        {
-          "title": "227,1 млрд тенге на образование и рост охвата дошкольным воспитанием: итоги развития системы образования - Ratel.kz",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcnU3V0dNMTZDbDBQalVwV1FESW1vZlBXZmRsU2F5a2dRa2J3OENSeEMxVXp6enBmMlE3ZjhISkwtaGd5ZFhiN3RPdGQ4aUQ3bVdPWWlmdE42LURRYVJ3WExXaC1ZSy1sNXNvXy1zc25jQWRUdnQzd0U2eXFnQUdTWEx2LV90VWZxTEdabk1yRlpKWGRsOG5mYmhLODQ5TXdxRmhxS2FCX2MybktEdUFJWWFLZGNNaGxaNVBoZF9WWFRaOFU?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 11:03:06 GMT",
-          "sourceName": "Ratel.kz"
-        },
         {
           "title": "Алиса AI опережает конкурентов по аудитории, но российский рынок ИИ-поиска не ограничивается одной нейросетью - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxaDQwS2x0dnJIRE8yWDZjZlhYQ0M4dk5XUE0yZXpZbkw5dk5TckhmeXNuNFl4SXFBcXQzSW5KV3BTSWFPQ1ZDams1c1ZEaHV0WE0w?oc=5",
           "publishedAt": "Tue, 29 Dec 2026 07:34:57 GMT",
           "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "Президент РФС Дюков: интерес к сборной России растёт, увеличиваются количество просмотров и охваты - Советский спорт",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRDh4eF94TlhBUXdjWW40NWh4OWRKODVGOUNvZU55M2hTMkx3b0U1OC1SRGJkQWR2NzBzNlZxbGxJdFh5TEhqNFAxbjRaSVJ2Z1hJdDZqTFpaWm9adnFnQ3piNXVYQ2I4eENVNFBwd2t1a01JeVp1T0ZETTVyS0hFUk5EVmJ2Nnl4SXpocHdBdnNIS3pOYi1yRmx4S1Z4WkdzTTFqemFsS1JkVllWQzZnNm9hd29sV013NVFoaFVuXzRHQV9zbFRiSlBwSy1uR2Uxb095dHQ1UQ?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 17:16:01 GMT",
-          "sourceName": "Советский спорт"
         },
         {
           "title": "Зачем индекс качества жизни «Развивай.РФ» расширил охват до 530 городов - Эксперт",
@@ -1436,6 +1412,18 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XeWNQaE9POEFwVEZaTl9vbHhXSDd0anJhQVdWeThtSVVPN1B5RHRRNkJVU29ad1p6Yk9yd0dZQm83bFZ3alg5QkoyeWlia1EwOXRZ?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 10:26:37 GMT",
           "sourceName": "Sostav.ru"
+        },
+        {
+          "title": "От Telegram к MAX: как меняется карта рекламных каналов и почему охват важнее подписчиков - http://vladimirnews.ru/",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1EZnZTd3Y3TEV1U24tY0lpU1pVbUxVRURuWmNmMnRzQUVhcDRNZXQ5WUZ0RHdBRXFQOENGY2JFakZBcXNEVVkySml6LTJZeTZh?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 09:14:45 GMT",
+          "sourceName": "http://vladimirnews.ru/"
+        },
+        {
+          "title": "Райкевич оценил охват системы идентификации беспилотников примерно в 40% - RUБЕЖ",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUUZKN1hPeEctd293M0RCOVhTbHczXzBMUlNsMlJadHp5amd6cUhrLURCbU1xcDl3TmhGNEhoVktQWFc1LUE2MFZjUVBZSWlRTDRpYWdMM2o3eV9yV2JZcVBocWdRdmMwdS1neUV1ZF9wVTJneF9yWnlFSlZVOTc4N1dPM21xTVdZQWljNndQdDVkT3o0ek1nS2Q3T0NqWm1nUmhTYjFoZnFIYUtucjNldQ?oc=5",
+          "publishedAt": "Thu, 24 Dec 2026 06:33:11 GMT",
+          "sourceName": "RUБЕЖ"
         }
       ]
     },
