@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2026-12-29T21:38:30.769Z",
+  "generatedAt": "2026-12-30T03:53:44.141Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -107,8 +107,8 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 8,
-      "fundingMentions": 0,
+      "sourceCount7d": 7,
+      "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
@@ -122,12 +122,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1WUlrYWNwa2xvMC1Bb2xPWjBxaFprV0dYOUpyazRkUm1ITTgwU3Nuby1BUWMzbGhQMEc2T3Q2ZWZIR3RLdlRxXzBYUEpFbnYtVjFZ?oc=5",
           "publishedAt": "Mon, 28 Dec 2026 11:26:25 GMT",
           "sourceName": "Neva.Today"
-        },
-        {
-          "title": "Lada Iskra с новым мотором на 120 сил добралась до дилеров - www1.ru",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWZRanlsMy1FOEhpQWMwVzVUdnhmRFVEOHJsT283WWJyOEE5ZER6YjhBVzd4M0FJXzdsemdWdmZsNnFsdTAzb01Xb2FDX1p3U1Nqby1mYnlMeFpNNDNwN3VfQllCYnR4X0Z4VWJ2bGc0RHRkVk5BaU9SQ3g1YkNmblJvTGgwLUJqb3JnbjlJT1RPVEU1SDdXQUFR0gGfAUFVX3lxTE1WdE1UbnNFeGwtZng4RGZmbndmVktSZHZGN0RYSV9NNV8ya19rY29uRUVwamYyY3p6Qm9hWXB3czZaWjY1U0tpVlpwU3RhNjBOUzlIeVlpeTh5NHFpTmlDVXVxZU1JS1JrcnJBelhLcGZkYnY0bUY3WkFqZjdKT0lWRUwxM2hlRlJQbElTRGFybUZkYUhqNVBsT3ZHcVlBNA?oc=5",
-          "publishedAt": "Mon, 28 Dec 2026 09:29:00 GMT",
-          "sourceName": "www1.ru"
         },
         {
           "title": "Обновленные версии LADA Iskra появились у дилеров - Аналитическое агентство АВТОСТАТ",
@@ -146,6 +140,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQank2TE9NU0NYaDA3cXljZll2M05WbWJYTE5Qa3daNU1VR1h2SFM1aG5xTmZldzBxUHF1TmpCcU02TjZDV3FLdG9WQ250SDZXZTdHNU4yejA0b1VMU2ZIYVRIZ2s5ZmFyNVNOU1VBVzJoS2pZNDl4SHFVYTByaE96bWgwTQ?oc=5",
           "publishedAt": "Sat, 26 Dec 2026 09:36:09 GMT",
           "sourceName": "CenyAvto.com"
+        },
+        {
+          "title": "АвтоВАЗ перетряхнул мультимедиа LADA Iskra: обновление доберётся и до старых машин - www1.ru",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUFSWlhTLS0zLU9pOFNQa28tcENDSW5XQmlXamV0X05PLUV1djhDNGRoWE1sU1BQbnBNNWkxcUNod2xMYllsZzRNTGdlTUhRVFJXYnlfa2hlVF91cEdWSTBfMzB1Y2N0eVJrVDVXN2RKd294Qnhqck4tZk11cWZWcEs2TWM3QkFxNVJtSUNfcFlBUFdvR0dJd21qTTVTZk1CWUt0LVR2b2lyNDljdkhiOW9FMTVsYUZWWDhR0gHAAUFVX3lxTE9SR1UtdUNIWVRYNEpuNERFM1I5dThHNXd2UENCa2NRX0p2dFhVYnlTRE12M3BHU3I0QWZKRFdlUEZvQ0ZTZVhBY0NBdEd2c3hnaTNlc3d6LXR3MEVBaC1kTUxUeGtTNGlZRnlDd3pLUnhyb01uR2tVR2ltTDdxMlgtaWpwMEV2Q0NiN0FUV3AyOU9McUdPQ1Nxcld3djdsdnpPRXVSOXZpRjZvMDhLX0s4VGtGRFQtanl3VkJGZ2JreQ?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 09:26:00 GMT",
+          "sourceName": "www1.ru"
         }
       ]
     },
@@ -220,7 +220,7 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 1,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+      "latestPublishedAt": "Fri, 25 Dec 2026 16:30:43 GMT",
       "latestTitle": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
       "latestUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
       "latestSourceName": "Shopper’s",
@@ -228,7 +228,7 @@ export const liveMarketSnapshot = {
         {
           "title": "Разработчик нейроимплантов для голубей и коров Neiry привлек 400 млн руб. - Shopper’s",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNlg3ZkhfVno0LTc0cE5sOGZRR1IxMWw5V0FBU09zWWcxQjVmcHRIanRBdmhqTGgzM1lVQVFTNU1rbk5oTUhqbFdhYnZaV3ZBZnh4YTl4TFg0Z1lwTG5peFZQb3M4MGZMMkh3Tjdtc3dTbDhFc2d3OGRjaFVNTkFGQzVkLWNqM25halRaamxMWmdRRnFUdlFpcmx4elBHRkJNRGFNMVp1VGExSUE?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 16:30:43 GMT",
+          "publishedAt": "Fri, 25 Dec 2026 16:30:43 GMT",
           "sourceName": "Shopper’s"
         },
         {
@@ -300,7 +300,7 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 4,
+      "sourceCount30d": 5,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -327,6 +327,12 @@ export const liveMarketSnapshot = {
           "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
           "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "sourceName": "prospect.com.ru"
+        },
+        {
+          "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2s5VHc2dWRvUWJ2ZHhjRnhpVUJ6Z1M5cUFDRFFLcjYtazV2ZmFSWmxHc1loeklJZ1pJNzJpN0c2MFhYMTRsb1REdnJGX2hpYi1NRllSMUNaQ0RneXhYVm5FWjJDeHpzaVJ2aHRYVHN3OVVHQlhFWExRdWRGWnJudXl2RDJUNER0UmtfWXRfWTJKOERiMWQzMmwyd1ZPWlV0T2lPMEdtTFRoUlB0VUM2aGloZEhOYXJlNklzc0k3bGxBLTlkT3Nz?oc=5",
+          "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -445,17 +451,24 @@ export const liveMarketSnapshot = {
     "syntelly": {
       "companyId": "syntelly",
       "companyName": "Syntelly",
-      "sourceCount30d": 0,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": null,
-      "latestTitle": null,
-      "latestUrl": null,
-      "latestSourceName": null,
-      "sources": []
+      "latestPublishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
+      "latestUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
+      "latestSourceName": "Webiomed",
+      "sources": [
+        {
+          "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "sourceName": "Webiomed"
+        }
+      ]
     },
     "targetai": {
       "companyId": "targetai",
@@ -503,7 +516,7 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 5,
+      "sourceCount30d": 6,
       "sourceCount7d": 3,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -539,8 +552,8 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
+          "title": "Обзор Российских систем искусственного интеллекта для здравоохранения - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONWxzc0p3b0k2WTVJTlpWeU5OUnY0c1BNT0NyMF8zZmRpeDQzZ1oyTWdmV0I4cGFuc2VaYmxnazR1ZXI1aThZdktBRGtWaUdHR1JIdGNuNl9BeWZLSnlTUzY5OEJhWThlMUIzajJXZHI1cTNJb2pUbzNBOE9yQjlrWWx0NVJyd051ZW8wdTJxLXNHR2Vkbk9DMEMtWmFtS0Zs?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
@@ -1384,7 +1397,7 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 9,
+      "sourceCount30d": 10,
       "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
