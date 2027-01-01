@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2027-01-01T01:43:22.727Z",
+  "generatedAt": "2027-01-01T10:23:40.664Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -113,7 +113,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 7,
+      "sourceCount7d": 6,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -158,7 +158,7 @@ export const liveMarketSnapshot = {
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 7,
+      "sourceCount30d": 6,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -266,7 +266,7 @@ export const liveMarketSnapshot = {
     "ntechlab": {
       "companyId": "ntechlab",
       "companyName": "NtechLab",
-      "sourceCount30d": 6,
+      "sourceCount30d": 3,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -294,18 +294,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBELVNCbEdZc3VoMk5ZV2gxVTR0dlFBLTJTTml6aWhoUTMtaklCZURwQzVETklGVjlmX2xBNy1XenRBalE?oc=5",
           "publishedAt": "Fri, 04 Dec 2026 14:50:29 GMT",
           "sourceName": "Runet.news"
-        },
-        {
-          "title": "Искусственный интеллект NtechLab помог найти около 5 тысяч пропавших без вести в странах БРИКС - Ростех",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1RyR2tYcExQcndiU251UWVnOHNHRFdTNjZIbFJYT29MbmJCUFdRdnBrdlBfMmhDcDljdTUzQUpRZU0xMmkzVW5QR3VhUzQ4Y1poS3MxdlFuQ3ZHSmdLejR2S1pod2pZSnViZURmVjk4aGNuR2tucU1yN2hzTXNJaFFoMTFTVVhORjFGMThHUmRqR2hLODdqdl9lc3R2OG1tVTVsRTMzTl9vVWVsZS1meDI0U2JGTWtYOFoyMFk1NWV4dDZQUU1KVw?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "Ростех"
-        },
-        {
-          "title": "«Яковлев» внедрил видеоаналитику на базе ИИ NtechLab - AKM.RU",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNclM0UkxiRXZnazNnQ1ZYNHJFRWQ3eHM0VGlQNmh0REVLakJRZmFzRkJQRkstdTNOWEItS2ltbTBqdVBQZFlfYnJHbmtUY0dHZkJ1LTJrNERZbE8yZF9lVXk2blBCbU0ySEdGOFhqUXNob2xCYzVYUjJGMjRpN2hqTVR3?oc=5",
-          "publishedAt": "Wed, 02 Dec 2026 08:00:00 GMT",
-          "sourceName": "AKM.RU"
         }
       ]
     },
@@ -411,7 +399,7 @@ export const liveMarketSnapshot = {
       "companyId": "smart-engines",
       "companyName": "Smart Engines",
       "sourceCount30d": 5,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -446,10 +434,10 @@ export const liveMarketSnapshot = {
           "sourceName": "Хабр"
         },
         {
-          "title": "ИИ-агенты могут искать утечки для поддельных кредитных заявок - ГИПОРТ",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTS1LVkJ4a1diQ0hMckthVVdPTjR2b0cxVlk3QkxQQTJBc1Ayb3RTTWFXS0NJUC1IWUVwMjFXOVpoU0lPMEdHbWcyaVF4cUtGWld5X2NMU0Q1aW9jSW1KTWVJbGhVUG04ZGZZWU9qR1RJUzY3VjZYZnp6dzhGamdrakN4RVBpRkludm42N2ZzVnZzdTctV3UxODhWeDQ4YXI1UTY1YlZ1OUtZS3hRMFpn?oc=5",
-          "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT",
-          "sourceName": "ГИПОРТ"
+          "title": "В России создали ИИ для обнаружения поддельных финансовых документов - Национальная Служба Новостей",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSzNwMGtLVHppMjhrbXlrcy1EVS1wMi1Mb3RreU5KWTdQeWN6WWR4VnRTSjI1UjNhVlVtbGEzUDNqWWh5bU9Pano4TWs5YWRrT2pIbG00d3NzcFNMQWtqQUo5eVZuaGc2c2RSRVpDNnpGa1Y2OEJVWXdlLUhFcUNjTFU4SlhERGpXdHl5c3p6WFVSVWNURVozRzg4bWNyMUdwWnhSU0FvTdIBrAFBVV95cUxOa3dHUm1FbUJVZlBLaVpnRklXaXVIWkdSWmJnT0RzWVN4bFdrQjZFUVJWQWllMndhZUVDajhvS1VJU05JRVlZcEJqQi1zb1VPbEFmR0J5c2FKWThGQjhBNzI0TXdSanFkbXFsbHQtSjZsN2xxSm5NcGNMNjJtZHNtSEZuLUY0czBNalBFelp3UjA3TnpCQWtmMGtyOGFZUEJsOG1OeGVLdFgyTmxk?oc=5",
+          "publishedAt": "Mon, 14 Dec 2026 08:00:00 GMT",
+          "sourceName": "Национальная Служба Новостей"
         }
       ]
     },
@@ -515,7 +503,7 @@ export const liveMarketSnapshot = {
     "webiomed": {
       "companyId": "webiomed",
       "companyName": "Webiomed",
-      "sourceCount30d": 6,
+      "sourceCount30d": 5,
       "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -533,12 +521,6 @@ export const liveMarketSnapshot = {
           "sourceName": "Webiomed"
         },
         {
-          "title": "К платформе Webiomed подключено 56 регионов: итоги 2026 года - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqM0RvaVdpVmw4SzZEcmlQTlZYUk1xU0FURGFPaGhCOEUwZUJwSURISEZJVlR5c0tmSURJeURHbWh5eGdrR09aMlp5Z3VIS3B6M0Ewd2tHbFlrRkFMTlpCa0pNSQ?oc=5",
-          "publishedAt": "Wed, 23 Dec 2026 17:53:35 GMT",
-          "sourceName": "Webiomed"
-        },
-        {
           "title": "Рынок искусственного интеллекта для здравоохранения России - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcW5RQlZzaEo4Ymo0cENLQ0N1aUcxX3VTM1NjZ2JlUWxSNGlwcU5oUi1NRHp4NjRlM29id0NtckVINU9YR0VJNHlvTUF5d2ZpOThGNEFNbmhUejVvVG9PaTlHV1c5WTJZazRwQ2p1OU1HS3RXdjhrS3NlWnQwTFhfUDkwX3FpeGNyejhPVUVHWVU?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 08:00:00 GMT",
@@ -553,6 +535,12 @@ export const liveMarketSnapshot = {
         {
           "title": "Зарегистрированные медицинские изделия, использующие технологии искусственного интеллекта - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jVWpvcDBVWVRXMmFkZGxQcjlOZk8yYkppRmNiaV9iQktzekFGaVU3czVWcVNpR0ZlWUtWWHJlUnJLZ0ZqX0k4MzU0U1JoVTJDUjZRek81bUg2RjVLaHdCTmxMWV85UGtVenpteXc3RUM3UmJlbU85NA?oc=5",
+          "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
+          "title": "Компания К-Скай выпустила обновление СППВР с использованием ускоренной процедуры внесения изменений в регудостоверение Росздравнадзора - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT29tdjhmenNEdV9DdjEyMzBEYXZuOGZISmdUaGw4eFYxSmM4d3E4N2loNjN5X0ctLXJIUWwzVFdXVHc3VnZRcmk0UjMwQ3BiMW1Mcm5vUlh5cHlkdWlwcTZ1aXAySjFrNXdEVTRXR1ZPcFpQekg3Wl9tNm54SmFHc01ETlJxRlNlMEhv?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Webiomed"
         }
@@ -1099,21 +1087,21 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 30 Dec 2026 14:06:29 GMT",
-      "latestTitle": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
+      "latestPublishedAt": "Thu, 31 Dec 2026 04:50:24 GMT",
+      "latestTitle": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
       "latestSourceName": "Sostav.ru",
       "sources": [
+        {
+          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 04:50:24 GMT",
+          "sourceName": "Sostav.ru"
+        },
         {
           "title": "Нейросеть для нарезки видео на шортсы бесплатно: топ-7 ИИ-сервисов для создания рилсов на 2026 год - Sostav.ru",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ybzRzanhvT0tIREtnNjVoV29yVkZsazROY00zVF9wcFlxWXpBWlhnN0FERTR4aGZyQ1FLRy1HdnJ6aUhNWGduc2pGcTdoVEZHY2c?oc=5",
           "publishedAt": "Wed, 30 Dec 2026 14:06:29 GMT",
-          "sourceName": "Sostav.ru"
-        },
-        {
-          "title": "ИИ для создания рилсов: топ-7 нейросетей для монтажа на 2026 год - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSEU2bU1UQVhfMDdWTU5pZmE0OU5heWdkZWVhV0pMLVRZSnR6engtSTlrZ1hJcG5LYmhhU0RUdm9rMFlDbWFwaC0wNE9hNW5ubHc?oc=5",
-          "publishedAt": "Mon, 28 Dec 2026 13:58:08 GMT",
           "sourceName": "Sostav.ru"
         },
         {
@@ -1395,7 +1383,7 @@ export const liveMarketSnapshot = {
     "ohvat": {
       "companyId": "ohvat",
       "companyName": "Охват",
-      "sourceCount30d": 8,
+      "sourceCount30d": 9,
       "sourceCount7d": 5,
       "fundingMentions": 0,
       "dealMentions": 0,
