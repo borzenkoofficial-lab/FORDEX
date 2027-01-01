@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2027-01-01T10:23:40.664Z",
+  "generatedAt": "2027-01-01T19:09:12.842Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -113,7 +113,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 6,
+      "sourceCount7d": 4,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -148,17 +148,17 @@ export const liveMarketSnapshot = {
           "sourceName": "Аналитическое агентство АВТОСТАТ"
         },
         {
-          "title": "В Сербии сбили дрон рядом с заводом Prva Iskra, где накануне произошел взрыв - NV",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJhR282eTdoMDBCWDBzb1pmMl9jRkdjVkhucEMxZE85ZENPYjNWVXAzTW90YmZfV29LR3RmSWhxMGdpbXktTkYyd19qRTh1T3pTMThxQUVrWmJwakNoS1lrcUE1ZFluakw3OVdVanJ4TGVWLTJLd0hUZHA1VGxVQ2xYdHo2bDk4ZWE5X3lfR0dDR0d2eWlCS2V5MEpJNDJBQXZCNmVyd3A0TXFBUUpTNTJHdVnSAaQBQVVfeXFMTTlhSmJESHRnX0FZdF9tX3FWTHlOZ1BLS1pHbkdmellWVUEwMmpNekVrS0lLNkpuVDV3bTNUYXpnZTRFY3BjSGtaenZJaEo0Q3htS0ZBYUVnenpvYjZQWUpyRk81VDZFYlFtUWdONXlLZlFEaFMtVGY2LTFLSlJtVUtCaVhDbTJqeEs1NFVKQWZjUGhhRjNzNFloemJpUEdsMG4xRUg?oc=5",
-          "publishedAt": "Sun, 27 Dec 2026 02:00:00 GMT",
-          "sourceName": "NV"
+          "title": "Как устроен и работает климат-контроль LADA Iskra - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0RXM2RiY3JVMWs5RngxOF9oOHcxaWNlZ2ZMeVBGcDJoLXFtOGRjdHFTYWJucW1mVndoUmxOVlhKbVNxeWNMQnUzZTFtN1RQT0gyV3FRcFFzOGtwdFhfV2FBeWQyTVBCOUxieV9NZW5kNG0wWllUTTg1NzJ2X1daSm9TTEhLT0tlWTBtRDZBeWNZazBoMFZiajZOOVZvMTdHLUw4dVgxYjFDOTFUb0pN?oc=5",
+          "publishedAt": "Fri, 25 Dec 2026 04:48:19 GMT",
+          "sourceName": "Лада.Онлайн"
         }
       ]
     },
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 6,
+      "sourceCount30d": 5,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -174,12 +174,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16LWxFbFA1VEpPQ3JSRi1menFZME42UUwzc2M5YlZVbExaQlAwenhkajA5OHVyVFF3ZDhkaGcxSTBpZWh1bENaNEtmNkZDVHduRS1Ma3dkWVNuclh6Q0RjaUphTFNSNkxONnc?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 12:27:05 GMT",
           "sourceName": "Т—Ж"
-        },
-        {
-          "title": "Администрация президента запускает Just.AI — национальную платформу для ответственной интеграции искусственного интеллекта в систему правосудия - Informat.ro",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1JnWi1jY0IwWW9YUVF1WTBxeEoyOW5fTlVmMkk3dTVQaUJKVEFBRHRvWlNFdHVONkVlOFZSa3o2NVpiZ3FqUWw4NHRvN3FDOS1PUEJDdjh1bDFyOUtESGpUbHcyVnZTY3h1VWd0c1YzQmVjSkhEWVdFRThTaE44ZUREekF4dTRPTHRWLVFMSXRiWEJOUEd1ZHB0S0xYbGJKR24tRDlXYw?oc=5",
-          "publishedAt": "Tue, 22 Dec 2026 17:15:27 GMT",
-          "sourceName": "Informat.ro"
         },
         {
           "title": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - PC Week/RE",
@@ -198,6 +192,12 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVkpqSHR0MjRlaXJlelNjZlNYbHh0aG81MGVmVXBBY0Y0ZzNObDlvYUNtNkRackZGb09ocG9XbEtBUFV1b1hXWTZJU2xaWXpmeXBQWHRFaHZBakZBVUFNRFdNV3hCMzZyTmdsb1BzZjQ4VzVISER0MHdpN1VzMWk2S0x4VkIyRTZMcHVJNTgza2JIQ2pEdW5qWjV1am5iUERMZzd4akxNUFVVMlZZ?oc=5",
           "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT",
           "sourceName": "Business FM Санкт-Петербург"
+        },
+        {
+          "title": "Российская Just AI представила платформу для создания голосовых ИИ-агентов - Компьютерра",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUTlnQmFPZGJfT0htb2M4LUU4UVl2QTBuUEx0OVRacUpqNTI5TW93bmFlZnc4VzdiUUlXbWNqWlI1ZEpncmd2cmtid1pXblBlT2toZjY2VDZWZWVpTlNNSmtjWWFxQm9vSGFrdTFtekRYZHRCVTdpcDN0Wm95TzE4NWJkVk40cTFKTy01a1RWOU9fR3VNRHc5WVllYnBjWkhPMWh0MFF6LUpRYVBPOWt5LQ?oc=5",
+          "publishedAt": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "sourceName": "Компьютерра"
         }
       ]
     },
@@ -227,7 +227,7 @@ export const liveMarketSnapshot = {
       "companyId": "neiry",
       "companyName": "Neiry",
       "sourceCount30d": 4,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 1,
@@ -300,27 +300,21 @@ export const liveMarketSnapshot = {
     "piklema": {
       "companyId": "piklema",
       "companyName": "Piklema",
-      "sourceCount30d": 5,
-      "sourceCount7d": 2,
+      "sourceCount30d": 4,
+      "sourceCount7d": 1,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 31 Dec 2026 05:14:42 GMT",
-      "latestTitle": "Студенты СПбГМТУ завершили обучение на базовой кафедре «Комплексные цифровые технологии» - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSGdJRzB2UmFFWVdUenNYSHpzekJlelRoM0J4aDdlcXZOMWF4WGZFb1JvcWpyNWZfdUNReV9EaFU5MjZuRUtaSHJsYkpSeXFOQmlGV1hlWFh0dkU0Nm4wcjBXMjZhN3h3b1VielVRazVtMkZLNWVIbUFBemJRSHpULVhEcUY3QWRlNWxoQmhQMldwYXp2NkFvTWdYdGNDT2ZaZXpFNlZkUUgxekYxT1FFUVNLYUVmXzBXT3JmM1BHQkpHYkRlZkE0bGU4UQ?oc=5",
+      "latestPublishedAt": "Thu, 31 Dec 2026 12:00:15 GMT",
+      "latestTitle": "Марафоны и триатлоны помогают развивать спортивную инфраструктуру российских городов - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEoxLUc4WEh4dk9oYWNHZjJXZXBqTmliRFVBSEJoLXo3UEQwaEZXeVVRd3JOcGZFVXB0MHotcGRmQlJrUkdMZkN4bWE5RU1zZzEwSGVKeXRHenZwTXRaUWFvNllLaTA0OXI1UVB2ZExyS21PRW5oTEhYeVhWMWZMVHNKRDBZbkZQZkNWYkE2WnlBeW1vRzdJeVZRZFNqYUJIQUJUa09aS1lhcl9IZi1JYTVTRkJndUF2NGxtMXlqRHZqVnFha0E?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
         {
-          "title": "Студенты СПбГМТУ завершили обучение на базовой кафедре «Комплексные цифровые технологии» - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSGdJRzB2UmFFWVdUenNYSHpzekJlelRoM0J4aDdlcXZOMWF4WGZFb1JvcWpyNWZfdUNReV9EaFU5MjZuRUtaSHJsYkpSeXFOQmlGV1hlWFh0dkU0Nm4wcjBXMjZhN3h3b1VielVRazVtMkZLNWVIbUFBemJRSHpULVhEcUY3QWRlNWxoQmhQMldwYXp2NkFvTWdYdGNDT2ZaZXpFNlZkUUgxekYxT1FFUVNLYUVmXzBXT3JmM1BHQkpHYkRlZkE0bGU4UQ?oc=5",
-          "publishedAt": "Thu, 31 Dec 2026 05:14:42 GMT",
-          "sourceName": "prospect.com.ru"
-        },
-        {
-          "title": "Ростех и Минприроды будут развивать системы экологического контроля - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2VhaHFPZE95aWRYUm5FM2w3OElwRzF2ZFZaWW5DeDI5MjFXTUo2ZjJrckUtNjNEUG5ORnltQmVvVndSN1dFU0JnTWtPSTBTNVhrQk85bE5NVHA3cGRZampfaEJWYW9mR2FmTURTX2VUNGpmYm1ReHhJTmF4YjJtVjBaWkhpNVRJNzV3eUxYME5LUzFfVWtDcUZUUVB6STFua0hqd25kM0N1SmcxSEVn?oc=5",
-          "publishedAt": "Wed, 30 Dec 2026 10:12:40 GMT",
+          "title": "Марафоны и триатлоны помогают развивать спортивную инфраструктуру российских городов - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEoxLUc4WEh4dk9oYWNHZjJXZXBqTmliRFVBSEJoLXo3UEQwaEZXeVVRd3JOcGZFVXB0MHotcGRmQlJrUkdMZkN4bWE5RU1zZzEwSGVKeXRHenZwTXRaUWFvNllLaTA0OXI1UVB2ZExyS21PRW5oTEhYeVhWMWZMVHNKRDBZbkZQZkNWYkE2WnlBeW1vRzdJeVZRZFNqYUJIQUJUa09aS1lhcl9IZi1JYTVTRkJndUF2NGxtMXlqRHZqVnFha0E?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 12:00:15 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -504,26 +498,26 @@ export const liveMarketSnapshot = {
       "companyId": "webiomed",
       "companyName": "Webiomed",
       "sourceCount30d": 5,
-      "sourceCount7d": 1,
+      "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Fri, 25 Dec 2026 13:26:07 GMT",
-      "latestTitle": "ИИ-помощники интегрируются непосредственно в электронную медкарту пациента - Webiomed",
-      "latestUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTDJubXhuQWhPcWlIZUJLTENFeXhtNFNzemZuTjRGYjN6VXY1WUgzVXN6Um1WY3l5Z3RLalVVWE5vYVFLdWJKdzY3NDJ5STlrWDA5ZUdCWWozdFlZeVpMN21FUEpQRWtrS3ZlR0RDV3R0WjQ?oc=5",
+      "latestPublishedAt": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Рынок искусственного интеллекта для здравоохранения России - Webiomed",
+      "latestUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcW5RQlZzaEo4Ymo0cENLQ0N1aUcxX3VTM1NjZ2JlUWxSNGlwcU5oUi1NRHp4NjRlM29id0NtckVINU9YR0VJNHlvTUF5d2ZpOThGNEFNbmhUejVvVG9PaTlHV1c5WTJZazRwQ2p1OU1HS3RXdjhrS3NlWnQwTFhfUDkwX3FpeGNyejhPVUVHWVU?oc=5",
       "latestSourceName": "Webiomed",
       "sources": [
-        {
-          "title": "ИИ-помощники интегрируются непосредственно в электронную медкарту пациента - Webiomed",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hTDJubXhuQWhPcWlIZUJLTENFeXhtNFNzemZuTjRGYjN6VXY1WUgzVXN6Um1WY3l5Z3RLalVVWE5vYVFLdWJKdzY3NDJ5STlrWDA5ZUdCWWozdFlZeVpMN21FUEpQRWtrS3ZlR0RDV3R0WjQ?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 13:26:07 GMT",
-          "sourceName": "Webiomed"
-        },
         {
           "title": "Рынок искусственного интеллекта для здравоохранения России - Webiomed",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcW5RQlZzaEo4Ymo0cENLQ0N1aUcxX3VTM1NjZ2JlUWxSNGlwcU5oUi1NRHp4NjRlM29id0NtckVINU9YR0VJNHlvTUF5d2ZpOThGNEFNbmhUejVvVG9PaTlHV1c5WTJZazRwQ2p1OU1HS3RXdjhrS3NlWnQwTFhfUDkwX3FpeGNyejhPVUVHWVU?oc=5",
           "publishedAt": "Tue, 22 Dec 2026 08:00:00 GMT",
+          "sourceName": "Webiomed"
+        },
+        {
+          "title": "Пострегистрационный мониторинг медицинского изделия с искусственным интеллектом: как это устроено в Webiomed - Webiomed",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeDBFSm9JNmxBVzdrNjFhMjRYRDloTDlmaVZ4NmptWnFmdkZKYmgtVnFqYUlhVmV0RHpZNXBTc2hGNXAyaVZpQnRGcXFDTnhVejRUWUdINllDUkVoRTNkTTRuYWgyV0h3Z05kRDZtZEhxNzdIUmJHdEVWMTNJZ3FKUlFsVTBSYzlQM0dJNEVqREpmaF80dVNUOFhiMkpZbGN2Q2hLX0RhVFpmWnFNNUtIRWxWV3hISFljcVoyR0pseUFaSEZia2lROXB2T1hLMHdlb0E?oc=5",
+          "publishedAt": "Thu, 17 Dec 2026 16:54:37 GMT",
           "sourceName": "Webiomed"
         },
         {
@@ -1384,16 +1378,22 @@ export const liveMarketSnapshot = {
       "companyId": "ohvat",
       "companyName": "Охват",
       "sourceCount30d": 9,
-      "sourceCount7d": 5,
+      "sourceCount7d": 6,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
-      "tractionMentions": 0,
-      "latestPublishedAt": "Wed, 30 Dec 2026 20:56:18 GMT",
-      "latestTitle": "Алексей Руденко: Почему маркетинг застройщика всё ещё разделён на охваты и лидогенерацию - Движение.ру",
-      "latestUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQdTBFWDl6ajVhOGpnMVpnT25sNldXeWZ4aWRFdHh0VmRFRjJ1Yk9UZW9IWEVQZ1lXSnd3dmJNdEUwR252ZkVhVldKVV80aWs?oc=5",
-      "latestSourceName": "Движение.ру",
+      "tractionMentions": 1,
+      "latestPublishedAt": "Fri, 01 Jan 2027 08:00:00 GMT",
+      "latestTitle": "Главное: LiveOne погасила часть долга, прогнозирует рост выручки и расширяет охват B2B - TradingView",
+      "latestUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tOXFRRWpJdW42cG5NeUcyZjh2X1ZQVjlqVjFRWHdQdVFsb2c3RHhfSVdtZG9BVkRlSzF6bGFIdWUwREtScmdMbXdWQzNwdVgwMldIZTdvNWQ2OTNBU2d2cldVSy1vMzVYQTVicg?oc=5",
+      "latestSourceName": "TradingView",
       "sources": [
+        {
+          "title": "Главное: LiveOne погасила часть долга, прогнозирует рост выручки и расширяет охват B2B - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tOXFRRWpJdW42cG5NeUcyZjh2X1ZQVjlqVjFRWHdQdVFsb2c3RHhfSVdtZG9BVkRlSzF6bGFIdWUwREtScmdMbXdWQzNwdVgwMldIZTdvNWQ2OTNBU2d2cldVSy1vMzVYQTVicg?oc=5",
+          "publishedAt": "Fri, 01 Jan 2027 08:00:00 GMT",
+          "sourceName": "TradingView"
+        },
         {
           "title": "Алексей Руденко: Почему маркетинг застройщика всё ещё разделён на охваты и лидогенерацию - Движение.ру",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQdTBFWDl6ajVhOGpnMVpnT25sNldXeWZ4aWRFdHh0VmRFRjJ1Yk9UZW9IWEVQZ1lXSnd3dmJNdEUwR252ZkVhVldKVV80aWs?oc=5",
@@ -1417,12 +1417,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVJhbk02THJMS2ZsZkVobzNxUGs0S01QRnJqYTVfcHpTaTBKUk9MbzQzZ3E3YTRoSjA1UXBJYWlaeldoVTljOWo0YWtELVFEWUxpcERtcW1PRzV0bHpiQzNOSWNtMk5UMkNndjZWblZ2UjVWR3EwdUJUV2hpMVRRN0dUOV93U1k3VUhRbmlOSnRCa0dMYjBEVnBKVlc?oc=5",
           "publishedAt": "Tue, 29 Dec 2026 20:16:09 GMT",
           "sourceName": "Движение.ру"
-        },
-        {
-          "title": "Алиса AI опережает конкурентов по аудитории, но российский рынок ИИ-поиска не ограничивается одной нейросетью - Sostav.ru",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxaDQwS2x0dnJIRE8yWDZjZlhYQ0M4dk5XUE0yZXpZbkw5dk5TckhmeXNuNFl4SXFBcXQzSW5KV3BTSWFPQ1ZDams1c1ZEaHV0WE0w?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 07:34:57 GMT",
-          "sourceName": "Sostav.ru"
         }
       ]
     },
