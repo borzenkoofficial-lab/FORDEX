@@ -2,7 +2,7 @@
 export const LIVE_MARKET_SNAPSHOT_VERSION = '1.0';
 
 export const liveMarketSnapshot = {
-  "generatedAt": "2027-01-01T19:09:12.842Z",
+  "generatedAt": "2027-01-02T01:44:31.916Z",
   "windowDays": 30,
   "source": "Google News RSS discovery",
   "companies": {
@@ -24,23 +24,17 @@ export const liveMarketSnapshot = {
     "cognitive-pilot": {
       "companyId": "cognitive-pilot",
       "companyName": "Cognitive Pilot",
-      "sourceCount30d": 2,
+      "sourceCount30d": 1,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
-      "latestTitle": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
-      "latestUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
-      "latestSourceName": "Клуб DNS",
+      "latestPublishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "latestTitle": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
+      "latestSourceName": "www1.ru",
       "sources": [
-        {
-          "title": "Представлен бескабинный и полностью беспилотный трактор Cognitive Pilot - Клуб DNS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmlhZGF4SGwzNnplSXpZelBodHNBQS01M0g2SjcxOFhMMGVHRmF0TDhBMHc0QkxPQkYzOXlZMDFLd3ZQQ0ctUjYwUWFjUWpmQ291eHNXVmRHUFQ0TDdoZk9IUldOQ0pmSHgwaVQ2c1Z5bExhNzUwYjdyT0J1RmtNc3c5SnBYMWJZVHU2bVJuSEJwNWs0TzY0bUVzTGdCNnUyd2ZIUlBoYTBTd3FncGIyTkY4WEo1TTlhQU5iSlBB0gHDAUFVX3lxTE5nSlQ0Y0w4RWE2emR0ZjMwbGdrazR6TzdFZ2szeWlaQ25kVmpvQUF0ZUNVc1VGdkJQTHNaNmNfdUhaUERMN2NvSE5NS256WTRGanJsZlJmd0VrdDh2TTJJLTZlNjQ5eTM3WVc5eDdKb0N2bTdzZHRWNjBwM29FTVlpNG1yc1MyVm9HSmVKN1RuZUJxY0pfTDNLWUltQUQwNjZCSmF4TEFwMGpjV0laYVJ0SWt0VGdCZWdFU3Q3VnJnRkF1bw?oc=5",
-          "publishedAt": "Thu, 24 Dec 2026 18:56:35 GMT",
-          "sourceName": "Клуб DNS"
-        },
         {
           "title": "Россию назвали мировым лидером по роботизированным системам - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPREZMdU5WWmtNMzJ5dUtMbjh2TEVGRXg4RElTdExHUW5Sb1Q4SUE5TDVsdHM4T1J1OVVIUkFuenE4YWlMRE9oVzloY1BZMks1ck80RDg0VHE0empDa2VnYWh4S1ZWVzE5M3V0RmVsbTZrUjREX00zekZDSnNUT1VPMDhfMXA5alRhYUNGT2JwT2NfT0ZuZGZ5NW90eWpFUdIBowFBVV95cUxNQndjQjlUd0JHRXJfNnNBZms4RElBcVQzcXhsMjM3QlVHS3M3VktDc3hpVVBsNlBoTFNqdjgwbENOckxGZ0g1N2M5ZG5kU2xQUDR0LXJQRUZoRjhMZTcwVFBUUWt4azRUV3FXOWRnYllKd3dQZTVuN0N3M3YwQ3NrdXZFNW40Y1lReDNLTHI5dDNiUmRmNTBWd0o5N2pSanZjZU1V?oc=5",
@@ -113,7 +107,7 @@ export const liveMarketSnapshot = {
       "companyId": "iskra",
       "companyName": "ISKRA",
       "sourceCount30d": 10,
-      "sourceCount7d": 4,
+      "sourceCount7d": 3,
       "fundingMentions": 1,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -130,35 +124,35 @@ export const liveMarketSnapshot = {
           "sourceName": "Авто.ру"
         },
         {
-          "title": "В Петербурге стартовали продажи Lada Iskra с мотором 1,6 л - Neva.Today",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1WUlrYWNwa2xvMC1Bb2xPWjBxaFprV0dYOUpyazRkUm1ITTgwU3Nuby1BUWMzbGhQMEc2T3Q2ZWZIR3RLdlRxXzBYUEpFbnYtVjFZ?oc=5",
-          "publishedAt": "Mon, 28 Dec 2026 11:26:25 GMT",
-          "sourceName": "Neva.Today"
-        },
-        {
           "title": "Lada Iskra с новым мотором на 120 сил добралась до дилеров - www1.ru",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWZRanlsMy1FOEhpQWMwVzVUdnhmRFVEOHJsT283WWJyOEE5ZER6YjhBVzd4M0FJXzdsemdWdmZsNnFsdTAzb01Xb2FDX1p3U1Nqby1mYnlMeFpNNDNwN3VfQllCYnR4X0Z4VWJ2bGc0RHRkVk5BaU9SQ3g1YkNmblJvTGgwLUJqb3JnbjlJT1RPVEU1SDdXQUFR0gGfAUFVX3lxTE1WdE1UbnNFeGwtZng4RGZmbndmVktSZHZGN0RYSV9NNV8ya19rY29uRUVwamYyY3p6Qm9hWXB3czZaWjY1U0tpVlpwU3RhNjBOUzlIeVlpeTh5NHFpTmlDVXVxZU1JS1JrcnJBelhLcGZkYnY0bUY3WkFqZjdKT0lWRUwxM2hlRlJQbElTRGFybUZkYUhqNVBsT3ZHcVlBNA?oc=5",
           "publishedAt": "Mon, 28 Dec 2026 09:29:00 GMT",
           "sourceName": "www1.ru"
         },
         {
-          "title": "Обновленные версии LADA Iskra появились у дилеров - Аналитическое агентство АВТОСТАТ",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwcWxVNEdzR0s5VFlEVXEwR21lNGExdU42eWNWbVdvRW83cS1tTF9nbWpoTnJZSDVxWV9Oc1FhRWdZYXJUMThFQUdGcw?oc=5",
-          "publishedAt": "Mon, 28 Dec 2026 05:10:59 GMT",
-          "sourceName": "Аналитическое агентство АВТОСТАТ"
+          "title": "АВТОВАЗ рассказал про обновление мультимедийной системы LADA Enjoy EVO для LADA Iskra - Лада.Онлайн",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYXluRGc2YXNxTG5RVWY4TG80R3luTGowMWRqLWhWcGY0a1NiZjhSZ0J3azc1eDNCU3pHLWJKMWJIMmRBZ1FJTFhPSkFhZ1h6b1I5OVhsVlhmeDRaczE2RkVlTWZhdXcwcXhCdWFwYTRXV0VvQzRUcnE4QWIwRVdjVWU4V0lfU0g3OXh2SDlHM3V2S0dPZUV2OVBrYTl2OHQ3eXBNZ1RHTFo4cEFGbGthTm1Ib2kxaE56TFJlOVJuNGxkY0RfZUx1SHhPblFleG5Ya255SG5PRWhBNkk4SHJKZg?oc=5",
+          "publishedAt": "Sat, 26 Dec 2026 04:23:30 GMT",
+          "sourceName": "Лада.Онлайн"
         },
         {
-          "title": "Как устроен и работает климат-контроль LADA Iskra - Лада.Онлайн",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU0RXM2RiY3JVMWs5RngxOF9oOHcxaWNlZ2ZMeVBGcDJoLXFtOGRjdHFTYWJucW1mVndoUmxOVlhKbVNxeWNMQnUzZTFtN1RQT0gyV3FRcFFzOGtwdFhfV2FBeWQyTVBCOUxieV9NZW5kNG0wWllUTTg1NzJ2X1daSm9TTEhLT0tlWTBtRDZBeWNZazBoMFZiajZOOVZvMTdHLUw4dVgxYjFDOTFUb0pN?oc=5",
-          "publishedAt": "Fri, 25 Dec 2026 04:48:19 GMT",
-          "sourceName": "Лада.Онлайн"
+          "title": "New York Times пишет, что завод взрывчатки в Сербии, вероятно, подорвали дроны ГРУ. Число жертв выросло до 20 - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MMVhQb0s2N2lkY0dSaTdsZUdPbVNqQllfSDY0X21lTXR1cmFXbXZhdTFiWGxkU2hxalBpTENBd2tWRnBEd3RtYXN5SkRnVERKS2dfRjBtejhlLVp6WW840gFkQVVfeXFMUERFQUt2bmY0czYtUDJMXzlBNlNwMEVIa2VIWFRaZUJaV2RQN0sxbE1iU3h1aWZvemZMbnh4ZmhsaTcxSk9rMkw1aEdsbERHU2xPazd4VGdwaHU2YmZaQUJ4Y2hKSQ?oc=5",
+          "publishedAt": "Wed, 23 Dec 2026 08:00:00 GMT",
+          "sourceName": "BBC"
+        },
+        {
+          "title": "Что такое обновленная Lada Iskra? Новинку АвтоВАЗа показали в деталях - iXBT.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcVJPNjNxNmVkRXZ5WGh4c0dtV2RSTW83aHMzbV9oZGZjNmhXNlFOand6dnQtc0ZoSmZqUjAwTzYyNnc2YksteDFFdzRWWnRwWC16YnY2R0FPRUJXUFpJUG1CM0ZUa3R1Y3MyQlF4NVc4TVpBWEstWjhobm4yYTFEZUx0OVNzbm5iaEVxRnN3Zm9lc2Y0QWZrYS1SQlVQN21KOHlNY1NBUlA1M2xOM0NrVERn0gG3AUFVX3lxTE1oMDJza0gzQThVMl9VMkNQd21qZE5qQVh0Uk56SS1mSFp4S1pUTTlqZUZBcGRVU1VBaEhEU29GTUtRbVlPWW43LXRlbXBRZUVvV25tZXp2RTJCdXZJcExpRkZETWpXQ0JsOXVFWFhsU0IyUTNVZjd4YWxlWFVvSUtpS0dZT1dJVWdtYTAyeTNNcUdhVlZ3R3QwRjdtSUJSblIzWjVzdU5ZYXRmVmgtZGI5NjBWZEJBMA?oc=5",
+          "publishedAt": "Sun, 20 Dec 2026 08:00:00 GMT",
+          "sourceName": "iXBT.com"
         }
       ]
     },
     "just-ai": {
       "companyId": "just-ai",
       "companyName": "Just AI",
-      "sourceCount30d": 5,
+      "sourceCount30d": 3,
       "sourceCount7d": 0,
       "fundingMentions": 0,
       "dealMentions": 0,
@@ -174,18 +168,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16LWxFbFA1VEpPQ3JSRi1menFZME42UUwzc2M5YlZVbExaQlAwenhkajA5OHVyVFF3ZDhkaGcxSTBpZWh1bENaNEtmNkZDVHduRS1Ma3dkWVNuclh6Q0RjaUphTFNSNkxONnc?oc=5",
           "publishedAt": "Thu, 24 Dec 2026 12:27:05 GMT",
           "sourceName": "Т—Ж"
-        },
-        {
-          "title": "На конференции Conversations эксперты обсудили экономику ИИ-агентов, новые роли в командах и будущее голосовых ассистентов - PC Week/RE",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zeDNwVXdPVGRtTUxBMm1DNUtwaVB3SGh6b2d6eVltSTVzYU1YWDE5ODh5VndHLS1kOEg2UHZMRnB6UUJKaDJadWZQbGN3dGIxTXJiS2lWVGk2SmtkSDVHRVFLWU1JQTVUM3Nr?oc=5",
-          "publishedAt": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "sourceName": "PC Week/RE"
-        },
-        {
-          "title": "Conversations 2026: разработчики – о переходе от ИИ-экспериментов к работе с агентами - ICT-Online.ru",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWVpLZU9IbF9GcnhXLVB5My1saC0tMndSTTNCSXRqa0tZczhFYlAtd2dIaHVkZno2T3NHaURSb2lnQjJGbnJkc3kyZnVuRmxFNDZEV1ZKTU10MVp6b2NuQTFOMjNCU3RIWkRBQVNCcmtaQWYwMWFnMWJrTmcyYTRRUVloYjVCUEtNNE1iYmdkbzZzc0dBektkLVNzVFRIaDh4RFFxYkwwWkFYZ0hER1RLYkh6TFZaYXpmeWc?oc=5",
-          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
-          "sourceName": "ICT-Online.ru"
         },
         {
           "title": "Инструменты ИИ для бизнеса — как помочь бизнесу с помощью искусственного интеллекта - Business FM Санкт-Петербург",
@@ -306,15 +288,15 @@ export const liveMarketSnapshot = {
       "dealMentions": 0,
       "launchMentions": 0,
       "tractionMentions": 0,
-      "latestPublishedAt": "Thu, 31 Dec 2026 12:00:15 GMT",
-      "latestTitle": "Марафоны и триатлоны помогают развивать спортивную инфраструктуру российских городов - prospect.com.ru",
-      "latestUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEoxLUc4WEh4dk9oYWNHZjJXZXBqTmliRFVBSEJoLXo3UEQwaEZXeVVRd3JOcGZFVXB0MHotcGRmQlJrUkdMZkN4bWE5RU1zZzEwSGVKeXRHenZwTXRaUWFvNllLaTA0OXI1UVB2ZExyS21PRW5oTEhYeVhWMWZMVHNKRDBZbkZQZkNWYkE2WnlBeW1vRzdJeVZRZFNqYUJIQUJUa09aS1lhcl9IZi1JYTVTRkJndUF2NGxtMXlqRHZqVnFha0E?oc=5",
+      "latestPublishedAt": "Thu, 31 Dec 2026 05:14:42 GMT",
+      "latestTitle": "Студенты СПбГМТУ завершили обучение на базовой кафедре «Комплексные цифровые технологии» - prospect.com.ru",
+      "latestUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSGdJRzB2UmFFWVdUenNYSHpzekJlelRoM0J4aDdlcXZOMWF4WGZFb1JvcWpyNWZfdUNReV9EaFU5MjZuRUtaSHJsYkpSeXFOQmlGV1hlWFh0dkU0Nm4wcjBXMjZhN3h3b1VielVRazVtMkZLNWVIbUFBemJRSHpULVhEcUY3QWRlNWxoQmhQMldwYXp2NkFvTWdYdGNDT2ZaZXpFNlZkUUgxekYxT1FFUVNLYUVmXzBXT3JmM1BHQkpHYkRlZkE0bGU4UQ?oc=5",
       "latestSourceName": "prospect.com.ru",
       "sources": [
         {
-          "title": "Марафоны и триатлоны помогают развивать спортивную инфраструктуру российских городов - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEoxLUc4WEh4dk9oYWNHZjJXZXBqTmliRFVBSEJoLXo3UEQwaEZXeVVRd3JOcGZFVXB0MHotcGRmQlJrUkdMZkN4bWE5RU1zZzEwSGVKeXRHenZwTXRaUWFvNllLaTA0OXI1UVB2ZExyS21PRW5oTEhYeVhWMWZMVHNKRDBZbkZQZkNWYkE2WnlBeW1vRzdJeVZRZFNqYUJIQUJUa09aS1lhcl9IZi1JYTVTRkJndUF2NGxtMXlqRHZqVnFha0E?oc=5",
-          "publishedAt": "Thu, 31 Dec 2026 12:00:15 GMT",
+          "title": "Студенты СПбГМТУ завершили обучение на базовой кафедре «Комплексные цифровые технологии» - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSGdJRzB2UmFFWVdUenNYSHpzekJlelRoM0J4aDdlcXZOMWF4WGZFb1JvcWpyNWZfdUNReV9EaFU5MjZuRUtaSHJsYkpSeXFOQmlGV1hlWFh0dkU0Nm4wcjBXMjZhN3h3b1VielVRazVtMkZLNWVIbUFBemJRSHpULVhEcUY3QWRlNWxoQmhQMldwYXp2NkFvTWdYdGNDT2ZaZXpFNlZkUUgxekYxT1FFUVNLYUVmXzBXT3JmM1BHQkpHYkRlZkE0bGU4UQ?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 05:14:42 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
@@ -324,15 +306,15 @@ export const liveMarketSnapshot = {
           "sourceName": "prospect.com.ru"
         },
         {
-          "title": "Сбербанк и Минтруд будут развивать ИИ для повышения доступности мер соцподдержки - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDhXZ1ppWkxDQ2dXQm9lVUo2bHBHbHA0dXJtdmUydUtXMEEtWnItdm9iQjBvOUMwYklDQy03NDdFbDkwcG9kM2VlNGxXMGwwMmtmem9sUGtDOXJCM1U1ZWtfNkRqQ242MmxCcGp2NHA0dlV1ZU1YMTJqLUpLRUtZbHpDd2dkQUozc05mb0hqcnVNTFN2RlRXdDRmb0ZQSDAzUHpfX3NkeVdZcVdkNXVGMWNzajRPRDRveHJOQ2o5c0JTamM?oc=5",
+          "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
           "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         },
         {
-          "title": "red_mad_robot и Европейский университет договорились о сотрудничестве в сфере науки и образования - prospect.com.ru",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkVQNUkyNE10ODJsUGpqUjdyRWplTE5kM010Vk9aQ1FmS1AwMjJGZ3BBU19rNkZiNkM1MjZMaGZPYU42YmdzZWRxMVNqVHNqSGdBTHduWDJVS1ltRDhVR3hSSjB3Y05FM3dCRWpES3p0aXo4YzRJVHNpNlRWazlJaVhhdVVlZWY4a20wZnhiNE55b0I0ZldGQnAxd2VDelVEU184Q2s4dEw1amhlbG1ZT285NEMxdUNac0VDZGdKVng1ODJqUE9LRVJJLWU0OWxSc1Z2TQ?oc=5",
-          "publishedAt": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "title": "Сбербанк и Минтруд будут развивать ИИ для повышения доступности мер соцподдержки - prospect.com.ru",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDhXZ1ppWkxDQ2dXQm9lVUo2bHBHbHA0dXJtdmUydUtXMEEtWnItdm9iQjBvOUMwYklDQy03NDdFbDkwcG9kM2VlNGxXMGwwMmtmem9sUGtDOXJCM1U1ZWtfNkRqQ242MmxCcGp2NHA0dlV1ZU1YMTJqLUpLRUtZbHpDd2dkQUozc05mb0hqcnVNTFN2RlRXdDRmb0ZQSDAzUHpfX3NkeVdZcVdkNXVGMWNzajRPRDRveHJOQ2o5c0JTamM?oc=5",
+          "publishedAt": "Thu, 10 Dec 2026 08:00:00 GMT",
           "sourceName": "prospect.com.ru"
         }
       ]
@@ -1076,7 +1058,7 @@ export const liveMarketSnapshot = {
       "companyId": "reels-boss",
       "companyName": "Reels Boss",
       "sourceCount30d": 3,
-      "sourceCount7d": 3,
+      "sourceCount7d": 2,
       "fundingMentions": 0,
       "dealMentions": 0,
       "launchMentions": 0,
@@ -1395,6 +1377,12 @@ export const liveMarketSnapshot = {
           "sourceName": "TradingView"
         },
         {
+          "title": "Алиса AI опережает конкурентов по аудитории, но российский рынок ИИ-поиска не ограничивается одной нейросетью - Sostav.ru",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxaDQwS2x0dnJIRE8yWDZjZlhYQ0M4dk5XUE0yZXpZbkw5dk5TckhmeXNuNFl4SXFBcXQzSW5KV3BTSWFPQ1ZDams1c1ZEaHV0WE0w?oc=5",
+          "publishedAt": "Thu, 31 Dec 2026 18:40:37 GMT",
+          "sourceName": "Sostav.ru"
+        },
+        {
           "title": "Алексей Руденко: Почему маркетинг застройщика всё ещё разделён на охваты и лидогенерацию - Движение.ру",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQdTBFWDl6ajVhOGpnMVpnT25sNldXeWZ4aWRFdHh0VmRFRjJ1Yk9UZW9IWEVQZ1lXSnd3dmJNdEUwR252ZkVhVldKVV80aWs?oc=5",
           "publishedAt": "Wed, 30 Dec 2026 20:56:18 GMT",
@@ -1411,12 +1399,6 @@ export const liveMarketSnapshot = {
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNOXY3M3pmVXNwYWptb0ZzcWFQTW45NnVGME05RjBGOC1PYk9xWWg2RXBZM3pCZmtsU21YZkxRWFduSUxjai10QQ?oc=5",
           "publishedAt": "Wed, 30 Dec 2026 05:50:23 GMT",
           "sourceName": "AsiaRussia"
-        },
-        {
-          "title": "Алексей Руденко: Застройщику нужен контент-продакшн или новый канал продаж? - Движение.ру",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYVJhbk02THJMS2ZsZkVobzNxUGs0S01QRnJqYTVfcHpTaTBKUk9MbzQzZ3E3YTRoSjA1UXBJYWlaeldoVTljOWo0YWtELVFEWUxpcERtcW1PRzV0bHpiQzNOSWNtMk5UMkNndjZWblZ2UjVWR3EwdUJUV2hpMVRRN0dUOV93U1k3VUhRbmlOSnRCa0dMYjBEVnBKVlc?oc=5",
-          "publishedAt": "Tue, 29 Dec 2026 20:16:09 GMT",
-          "sourceName": "Движение.ру"
         }
       ]
     },
